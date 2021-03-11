@@ -26,3 +26,8 @@ Se necessário, é possível alterar o tipo validação sempre que desejar, pela
 Ou seja, após configurado na plataforma, a consulta será feita apenas na primeira vez que os novos usuários cadastrarem o cartão de crédito, ou para os casos de usuários "antigos", a consulta será na primeira vez que for utilizar o cartão após o antifraude estar configurado.  
 Se o mesmo usuário cadastrar outros cartões após isso, a consulta não será realizada.  
 
+**Atenção:** O sistema Antifraude, verifica apenas os cadastros dos Passageiros, não afeta os Prestadores.
+
+Caso o admin da plataforma, queira liberar o antifraude para algum determinado cliente, ele poderá acessar o cadastro desse cliente e marcar a opção ("flag") "Cliente Verificado". Dessa forma esse cliente, será considerado "já verificado" e vai poder adicionar cartões com titular de outras pessoas
+
+

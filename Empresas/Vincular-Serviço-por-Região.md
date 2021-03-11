@@ -7,7 +7,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/Lz
 # **Vincular Serviço por Região**
 
 O sistema permite Vincular um Serviço por Região. Para realizar o Vínculo, clique no menu "Empresas > Vincular Serviço por Região".
-- Atenção: para fazer esse procedimento, primeiramente é necessário ter a empresa cadastrada (veja tópico [Cadastrar Empresa](/Empresas/Cadastrar-Empresa)), e também um serviço cadastrado (veja tópico [SERVIÇOS](/SERVIÇOS)).
+- Atenção: para fazer esse procedimento, primeiramente é necessário ter a empresa cadastrada (veja tópico [Cadastrar Empresa](https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Empresa)), e também um serviço cadastrado (veja tópico [SERVIÇOS](https://github.com/devbasetecnologia/devmobility/wiki/SERVI%C3%87OS)).
 
 <img src="./.attachments/image-05e06329-2f20-48be-a590-0b8bb7a47722.png">
 

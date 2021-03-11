@@ -17,7 +17,7 @@ Antes de realizar o acerto, é importante escolher o **tipo** de pagamento que �
 
 No vídeo abaixo, encontra-se um exemplo da utilização desta tela:  
 
-![Vcy7q9V6FX.gif](/.attachments/Vcy7q9V6FX-89c6dbf7-e25e-4da1-b19d-a071e0e079f5.gif)  
+<img src="./.attachments/Vcy7q9V6FX-89c6dbf7-e25e-4da1-b19d-a071e0e079f5.gif"> 
 
 Note que o período já foi preenchido ao carregar a tela. É possível alterar o período (e isso alterará o valor) ou apagar o período, permitindo que o valor seja editado.
-Quando há período, todas as movimentações do histórico de saldo que estão no período e também a movimentação do histórico de saldo que será gerada com o acerto serão marcadas com **Confirmadas**(clique [aqui](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/36/Hist%C3%B3rico-de-Saldo?anchor=marcar-movimenta%C3%A7%C3%B5es-do-prestador-como-confirmadas) para mais detalhes)
+Quando há período, todas as movimentações do histórico de saldo que estão no período e também a movimentação do histórico de saldo, que será gerada com o acerto, serão marcadas como [**Confirmadas (Sim)**, clique aqui para mais detalhes](https://github.com/devbasetecnologia/devmobility/wiki/Hist%C3%B3rico-de-Saldo#marcar-movimenta%C3%A7%C3%B5es-do-prestador-como-confirmadas).

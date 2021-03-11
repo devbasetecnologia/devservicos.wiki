@@ -8,7 +8,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/VW
 
 O sistema permite Vincular um Cliente a uma Empresa. Para realizar o Vínculo, clique no menu "Empresas > Vincular Clientes/Empresas".
 
-- Atenção: para fazer esse procedimento, primeiramente é necessário ter a empresa cadastrada (veja tópico [Cadastrar Empresa](/Empresas/Cadastrar-Empresa)), e também um cliente.
+- Atenção: para fazer esse procedimento, primeiramente é necessário ter a empresa cadastrada (veja tópico [Cadastrar Empresa](https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Empresa)), e também um cliente.
 
 <img src="./.attachments/image-07209531-7e9b-445f-b310-7437eec6a568.png">
 
