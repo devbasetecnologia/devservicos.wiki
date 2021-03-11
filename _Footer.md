@@ -1,0 +1,1 @@
+Copyright © 2020 DevBase Tecnologia. Todos os direitos reservados.

@@ -1,0 +1,73 @@
+- [**Parcerias / Convênios**](#parcerias--convênios)
+    + [**Tipo de Parceiros**](#tipo-de-parceiros)
+    + [**Como criar uma nova Parceria / Listar Parceiros**](#como-criar-uma-nova-parceria--listar-parceiros)
+    + [**Tipos de imagens**](#tipos-de-imagens)
+    + [**Configuração Parcerias**](#configuração-parcerias)
+
+# **Parcerias / Convênios**
+
+O sistema permite a configuração de uma ou várias Parcerias (convênios ou benefícios). 
+O menu "Parceria" serve para cadastrar estabelecimentos conveniados que oferecem algum beneficio para os usuários em geral. Com isso é possível atrair mais clientes para a plataforma, cativando e fidelizando, através de incentivos, como por exemplo "descontos" nos estabelecimentos parceiros. Além dos clientes e prestadores, traz benefícios para a plataforma e para o parceiro cadastrado.
+
+- **Atenção:** atualmente as parcerias estão presentes **apenas nos apps android**. No iOS elas ainda não estão disponíveis. 
+A função será desenvolvida também no iOS, porém, sem previsão no momento.
+
+### **Tipo de Parceiros**
+Para criar um tipo de parceiro, basta acessar o menu "Parcerias > Tipo de Parceiros". Após isso, verificar se esse tipo já está disponivel, e caso não esteja, você pode criar um novo.
+
+<img src="./.attachments/image-7f772428-9707-4212-8462-333281d6c00b.png">
+
+Alguns tipos de parceiros por exemplo são:
+- Postos de Gasolina
+- Bares
+- Restaurantes
+- Sites
+
+
+Caso queira criar um novo, apenas escreva a descrição dele (no campo "Descrição") e clique no botão "Gravar".
+
+<img src="./.attachments/image-8f46b33f-ddc0-4c6d-8717-90c31c1db88e.png">
+
+Após isso acesse a opção "Listar Parceiros".
+
+### **Como criar uma nova Parceria / Listar Parceiros**
+
+Acesse a opção "Listar Parceiro".
+Além dessa tela listar os parceiros cadastrados, você pode criar um novo parceiro, para isso apenas clique no botão "Cadastrar Novo Parceiro".
+
+<img src="./.attachments/image-f1f233d0-8fc2-4ccc-9544-3ebf72287622.png">
+
+A seguir, basta preencher as informações constantes na tela e escolher as imagens de perfil (imagem pequena) e a Foto Capa (imagem maior, representa o Banner) nos locais solicitados.
+
+<img src="./.attachments/image-c2027090-af0e-4d2a-b231-e7ff29b9283c.png">
+
+### **Tipos de imagens**
+
+- **Essa é a Foto de Perfil (imagem menor)**
+Esse imagem (logo), trata-se da bolinha do meio da tela. É importante que seja uma imagem quadrada, com medidas iguais de todos os lados. 
+Ex: 600px por 600px
+
+
+<img src="./.attachments/image-1e8c45f7-f42f-4c63-b19a-165ce8af91ab.png" width="350">
+
+- **Essa é a Foto Capa (imagem maior, ou Banner)**
+Essa imagem da capa, precisa ser retangular, do tipo paisagem.
+Ex.: 750px de largura por 250px de altura. Ou na proporção 3 por 1.
+
+<img src="./.attachments/image-c18b4f73-a0db-49aa-b35e-e66dfdd0a74c.png" width="350">
+
+
+
+**Exemplo de como é apresentado no app do passageiro.**
+
+<img src="./.attachments/image-967f8213-a9a6-4c4b-8e7d-5bc03e86ccef.png" width="350">
+
+
+### **Configuração Parcerias**
+
+Na tela "Configuração Parcerias, você pode definir as regras das parcerias. Veja um exemplo abaixo para a parceria com o bar "João Gol".
+
+<img src="./.attachments/image-bbb6ff01-a641-4be0-8028-531425137f0a.png">
+
+
+

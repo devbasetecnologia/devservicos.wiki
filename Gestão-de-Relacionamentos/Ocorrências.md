@@ -1,0 +1,73 @@
+- [Introdução](#introdução)
+
+# Introdução
+
+O sistema possui a funcionalidade de relatar ocorrências, que permite que clientes (passageiros) e prestadores (motoristas) possam relatar algum fato ocorrido em alguma solicitação para os administradores da plataforma.
+
+Para relatar uma ocorrência tanto o cliente quanto o prestador podem seguir o mesmo caminho em seus aplicativos:
+**Menu > Histórico >**   
+
+<img src="./.attachments/image-b3f1f4f2-1ab8-43de-83c3-5f1bf89a786f.png" width="250">  
+
+
+**Selecionar a corrida que deseja relatar a ocorrência:**  
+
+<img src="./.attachments/image-c1556928-eb13-4855-ba88-18c03d6f56c5.png" width="250">  
+
+
+**Escolher o motivo, redigir um texto com o relato e até enviar uma imagem, caso deseje:**  
+
+<img src="./.attachments/image-f27a9054-11b0-4493-8483-318c0ae5b2c0.png" width="250">  
+
+<img src="./.attachments/image-13aa5e3c-1852-476f-8dcd-2681742f9bc0.png" width="250">
+  
+
+
+
+Quando uma ocorrência é relatada, o sistema envia um e-mail com os dados do usuário em questão, a solicitação do ocorrido, o motivo e o texto feito pelo usuário para a ocorrência para o e-mail cadastrado na tela **Menu > Configurações > Sistema > no campo**:  
+
+<img src="./.attachments/image-59b0854e-50ab-4d45-b824-3666dd74d95e.png">  
+
+
+O conteúdo do e-mail é enviado no modelo abaixo:  
+
+
+<img src="./.attachments/image-5d009944-c24d-4bf5-85a1-d0c7168303ff.png" width="400">  
+
+
+Os motivos listados nos aplicativos dos clientes e prestadores são cadastrados através da tela **Menu > Ocorrências > Cadastrar Motivos**  
+
+
+
+Além do e-mail enviado, um registro é gerado para verificação, análise e consulta e fica visível através da tela **Menu > Ocorrências > Listar**:  
+
+<img src="./.attachments/image-b8a5a61f-4bb0-4886-bea4-766cef74e0bf.png" width="500">  
+
+
+A partir desta tela é possível verificar quais os envolvidos, alterar o status da ocorrência para tratamento interno de resolução, e até mesmo responder a ocorrência para o usuário solicitante.  
+
+A tela para envio de resposta permite ao administrador redigir um texto que será enviado para o usuário solicitante na forma de alerta:  
+
+<img src="./.attachments/image-376afbcc-8983-4bb0-ac13-9bec67bd9a4f.png" width="500">  
+
+
+Quando a resposta é enviada, o usuário solicitante irá receber um alerta de notificação no "sino" localizado no canto superior direito do aplicativo, como nas imagens de exemplo abaixo:  
+
+
+<img src="./.attachments/image-5d263d88-7915-46f8-a69a-ea06f0b476d4.png" width="250">  
+
+
+E ao clicar na notificação, a tela de alertas é exibida:  
+
+
+<img src="./.attachments/image-46f84f4a-79ce-41e9-9f4f-6a792dd466d9.png" width="250">  
+
+
+E então é possível Ler o texto enviado pelo administrador:  
+
+
+<img src="./.attachments/image-b05201e0-1c5f-4b93-9616-56cbeb5dfcc0.png" width="250">
+
+
+
+
