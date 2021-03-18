@@ -18,3 +18,4 @@
 * No mapa do adm da empresa/cliente conveniado, mostrar somente o serviço da empresa em questão. E mostrar somente os pedidos dessa empresa.
 
 ## **Tela de Excução Função Em Lote**
+* Criado uma nova tela com algumas funções para facilitar algumas situações.
