@@ -7,6 +7,7 @@
 -  **SEM PREVISÃO DE LANÇAMENTO**.
 
 ## **Serviços Profissionais**
+
 ## **Melhorias Entregas**
 * Novo campo de "Documento Fiscal" para informa NFs.
 * Somente Finaliza entrega se o motorista estiver próximo ao local de destino, configurável a distância permitida.
@@ -15,3 +16,5 @@
 * Possibilitando duplicar a solicitação de Entrega.
 * Adicionado para admin poder fazer um novo pedido de entrega.
 * No mapa do adm da empresa/cliente conveniado, mostrar somente o serviço da empresa em questão. E mostrar somente os pedidos dessa empresa.
+
+## **Tela de Excução Função Em Lote**
