@@ -25,6 +25,9 @@ Se necessário, é possível alterar o tipo validação sempre que desejar, pela
 **Importante: A modalidade Antifraude, fará a consulta apenas 1 vez por usuário.**  
 Ou seja, após configurado na plataforma, a consulta será feita apenas na primeira vez que os novos usuários cadastrarem o cartão de crédito, ou para os casos de usuários "antigos", a consulta será na primeira vez que for utilizar o cartão após o antifraude estar configurado.  
 Se o mesmo usuário cadastrar outros cartões após isso, a consulta não será realizada.  
+Quando o antifraude está utilizando o modo "severo", o aplicativo só permite que o usuário, cadastre um cartão em mesmo nome desse usuário.
+Exemplo: quando o João cadastra o primeiro cartão, o sistema busca os dados na receita (nome completo, cpf, nome da mãe, data de nascimento) e armazena no sistema. Esse usuário pode apagar o cartão, e cadastrar outro, que o sistema não vai consultar de novo na receita, pois já tem os dados.
+O antifraude consiste em conferir se a pessoa que está informando os dados do cartão é realmente o dono.
 
 **Atenção:** O sistema Antifraude, verifica apenas os cadastros dos Passageiros, não afeta os Prestadores.
 
