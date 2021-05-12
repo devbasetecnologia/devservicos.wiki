@@ -36,6 +36,7 @@ Abaixo segue um resumo sobre os campos disponíveis nas dashboards.
 - Temos também na segunda Dashboard os Dados dos Serviços Profissionais :
 
 <img src="./.attachments/image-e7426a06-1ab0-4342-8ace-b1c48a80fda8.png" width="650">  
+
 ![image](https://user-images.githubusercontent.com/73498763/118034830-cdfb2800-b340-11eb-8389-1a98ed3b9443.png)
 
 - Ao clicar sobre o ícone .....:
