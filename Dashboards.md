@@ -45,7 +45,7 @@ Abaixo segue um resumo sobre os campos disponíveis nas dashboards.
 
 - Ao clicar sobre o ícone "i", será apresentado uma "caixinha" com a descrição mais detalhada sobre o campo escolhido. Veja imagem de exemplo abaixo:
 
-![image](https://user-images.githubusercontent.com/73498763/118039756-13baef00-b347-11eb-862f-7b3bde01799a.png)
+![image](https://user-images.githubusercontent.com/73498763/118040050-73b19580-b347-11eb-805b-4fa0c45f2ca1.png)
 
 
 ## **Gráficos**
