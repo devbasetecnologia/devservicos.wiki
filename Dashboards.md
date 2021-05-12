@@ -38,12 +38,12 @@ Abaixo segue um resumo sobre os campos disponíveis nas dashboards.
 
 ![image](https://user-images.githubusercontent.com/73498763/118034830-cdfb2800-b340-11eb-8389-1a98ed3b9443.png)
 
--Alguns campos, possuem um ícone "i", conforme imagem abaixo. Esse ícone contém mais informações sobre o campo em questão, para facilitar o entendimento:
+- Alguns campos, possuem um ícone "i", conforme imagem abaixo. Esse ícone contém mais informações sobre o campo em questão, para facilitar o entendimento:
 
 
 ![image](https://user-images.githubusercontent.com/73498763/118039530-d2c2da80-b346-11eb-8314-6389c2850b61.png)
 
--Ao clicar sobre o ícone "i", será apresentado uma "caixinha" com a descrição mais detalhada sobre o campo escolhido. Veja imagem de exemplo abaixo:
+- Ao clicar sobre o ícone "i", será apresentado uma "caixinha" com a descrição mais detalhada sobre o campo escolhido. Veja imagem de exemplo abaixo:
 
 ![image](https://user-images.githubusercontent.com/73498763/118039756-13baef00-b347-11eb-862f-7b3bde01799a.png)
 
