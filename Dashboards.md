@@ -3,7 +3,6 @@
   * [**Gráficos**](#gráficos)
 
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/ndmn5oxw1ic)
 
 
 - **Atenção: Menu - "Dashboard > (Ver submenus)"**
