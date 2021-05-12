@@ -13,7 +13,7 @@ O menu "Dashboards" tem 3 tipos diferentes de dashboards, com informações "sep
 
 - **Geral:** Overview sobre o sistema todo, focado em informações mais relacionadas à plataforma em si.
 - **Profissionais:** Informações mais relacionadas aos profissionais.
-- **Clientes: Informações focadas principalmente em clientes.
+- **Clientes:** Informações focadas principalmente em clientes.
 
 
 ## **Resumo dos campos das Dashboards**
