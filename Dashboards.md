@@ -10,11 +10,10 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/nd
 
 # **Dashboards**
 
-O menu "Dashboards" tem 3 tipos diferentes de dashboards, com informações "separadas", para facilitar a visualização e agilizar na identificação dos itens e números registrados na plataforma.
+O menu "Dashboards" tem 2 tipos diferentes de dashboards, com informações "separadas", para facilitar a visualização e agilizar na identificação dos itens e números registrados na plataforma.
 
 - **Geral:** Overview sobre o sistema todo, focado em informações mais relacionadas à plataforma em si.
-- **Prestadores:** Informações mais relacionadas aos prestadores.
-- **Clientes:** Informações focadas principalmente em clientes.
+- **Profissionais:** Informações mais relacionadas aos profissionais.
 
 
 ## **Resumo dos campos das Dashboards**
