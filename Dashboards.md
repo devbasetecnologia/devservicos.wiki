@@ -25,19 +25,19 @@ Abaixo segue um resumo sobre os campos disponíveis nas dashboards.
 
 
 
-1- **Filtros:** É possível filtrar por "Filial", "Região", e dependendo da Dashboard escolhida, também é possível filtrar por "Prestadores" ou "Clientes".
+1- **Filtros:** É possível filtrar por "Filial", "Região", e dependendo da Dashboard escolhida, também é possível filtrar por "Profissionais" ou "Clientes".
 
-2- **Período:** Todas as dashboards permitem utilizar um período ("De" / "Até"), para visualizar as informações.
+2- **Período:** Todas as Dashboards permitem utilizar um período ("De" / "Até"), para visualizar as informações.
 
 3- **Gráfico em Linha:** Somente disponível na Dashboard Geral.
 
 4- **Campos Informativos:** Cada dashboard possue uma quantidade de campos informativos relacionados ao tipo de dashboard escolhida. Os nomes desses campos trata-se da própria informação nele apresentada.
 
-- Alguns campos, possuem um ícone **"i"**, conforme imagem abaixo. Esse ícone contém mais informações sobre o campo em questão, para facilitar o entendimento:
+- Temos também na segunda Dashboard os Dados dos Serviços Profissionais :
 
 <img src="./.attachments/image-e7426a06-1ab0-4342-8ace-b1c48a80fda8.png" width="650">
 
-- Ao clicar sobre o ícone **"i"**, será apresentado uma "caixinha" com a descrição mais detalhada sobre o campo escolhido. Veja imagem de exemplo abaixo:
+- Ao clicar sobre o ícone .....:
 
 <img src="./.attachments/image-d373bfde-0bbb-4ef6-ba57-d946580b24fb.png" width="650">
 
