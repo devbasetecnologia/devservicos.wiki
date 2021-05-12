@@ -21,7 +21,6 @@ O menu "Dashboards" tem 2 tipos diferentes de dashboards, com informações "sep
 Cada Dashboard possue filtros (parte superior) e campos ("Caixinhas") diferentes, com informações referente ao dashboard escolhido. Verifique a informação que deseja consultar e escolha a dashboard que melhor atender.
 Abaixo segue um resumo sobre os campos disponíveis nas dashboards.
 
-**<img src="./.attachments/image-96ba90d9-85c7-41ce-81bf-58f0fb53471c.png">**  
 ![image](https://user-images.githubusercontent.com/73498763/118032991-a6a35b80-b33e-11eb-9e2a-b37df8b609e4.png)
 
 
