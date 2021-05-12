@@ -40,7 +40,6 @@ Abaixo segue um resumo sobre os campos disponíveis nas dashboards.
 
 - Além dos campos informativos, mais abaixo desses campos, é apresentado alguns gráficos no formato "Donut", para facilitar a visualização. Cada gráfico contém um tipo de informação devidamente identificada, tanto no nome do gráfico, como também nas "fatias" e no explicação de cada cor da fatia do gráfico. Veja imagem abaixo de exemplo:
 
-<img src="./.attachments/image-d373bfde-0bbb-4ef6-ba57-d946580b24fb.png" width="650">  
 
 ![image](https://user-images.githubusercontent.com/73498763/118035778-10713480-b342-11eb-971a-cc1031dbe31e.png)
 
