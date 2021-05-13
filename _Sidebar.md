@@ -11,8 +11,6 @@
 
 - [**Menu Emergência**](https://github.com/devbasetecnologia/devservicos/wiki/Menu-Emerg%C3%AAncia)  
 
-- [**Ver Mapa**](https://github.com/devbasetecnologia/devservicos/wiki/Ver-mapa)
-
 - [**DashBoards**](https://github.com/devbasetecnologia/devservicos/wiki/Dashboards)  
 
 - [**Cadastros**](https://github.com/devbasetecnologia/devservicos/wiki/Cadastros)  
