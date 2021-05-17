@@ -18,5 +18,5 @@ Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), confo
 - **Places:** veja tópico sobre [PLACES](https://github.com/devbasetecnologia/devmobility/wiki/PLACES)
 - **Tipos de Documento:** veja tópico sobre [Tipos de Documentos](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-Documentos)
 - **Grupos:** veja tópico sobre [Grupos](https://github.com/devbasetecnologia/devmobility/wiki/grupos)
-- **Feriados:** veja tópico sobre [Entregas](https://github.com/devbasetecnologia/devmobility/wiki/Feriados)
+- **Feriados:** veja tópico sobre [Feriados](https://github.com/devbasetecnologia/devmobility/wiki/Feriados)
 
