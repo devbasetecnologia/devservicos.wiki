@@ -41,7 +41,7 @@ Além dessa tela listar os parceiros cadastrados, você pode criar um novo parce
 <img src="./.attachments/image-f1f233d0-8fc2-4ccc-9544-3ebf72287622.png">  
 
 
-![image](https://user-images.githubusercontent.com/73498763/118879485-285b3200-b8c7-11eb-9616-f9d563b70a30.png)
+![image](https://user-images.githubusercontent.com/73498763/118880166-ef6f8d00-b8c7-11eb-8495-bb223510c99a.png)
 
 A seguir, basta preencher as informações constantes na tela e escolher as imagens de perfil (imagem pequena) e a Foto Capa (imagem maior, representa o Banner) nos locais solicitados.
 
