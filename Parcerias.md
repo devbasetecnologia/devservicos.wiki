@@ -38,8 +38,6 @@ Após isso acesse a opção "Listar Parceiros".
 Acesse a opção "Listar Parceiro".
 Além dessa tela listar os parceiros cadastrados, você pode criar um novo parceiro, para isso apenas clique no botão "Cadastrar Novo Parceiro".
 
-<img src="./.attachments/image-f1f233d0-8fc2-4ccc-9544-3ebf72287622.png">  
-
 
 ![image](https://user-images.githubusercontent.com/73498763/118880166-ef6f8d00-b8c7-11eb-8495-bb223510c99a.png)
 
