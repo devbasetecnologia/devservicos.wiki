@@ -8,7 +8,8 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/RP
 
 Menu destinado às funcionalidades e opções referente aos Prestadores.
 
-<img src="./.attachments/image-bc9b7805-da68-4ebc-ba3c-22e919f03a55.png" width="200">
+<img src="./.attachments/image-bc9b7805-da68-4ebc-ba3c-22e919f03a55.png" width="200">  
+![image](https://user-images.githubusercontent.com/73498763/118876797-0d3af300-b8c4-11eb-99b7-f36bc0274c81.png)
 
 Acesse o menu: "Prestadores", e escolha o submenu desejado.
 Verifique os tópicos referente a esse menu, no indice ao lado, conforme assunto desejado.
