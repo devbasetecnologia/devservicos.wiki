@@ -16,7 +16,10 @@ A função será desenvolvida também no iOS, porém, sem previsão no momento.
 Para criar um tipo de parceiro, basta acessar o menu "Parcerias > Tipo de Parceiros". Após isso, verificar se esse tipo já está disponivel, e caso não esteja, você pode criar um novo.
 
 
-![image](https://user-images.githubusercontent.com/73498763/118879087-ac60ea00-b8c6-11eb-973f-e2bc7fd367a3.png)
+![image](https://user-images.githubusercontent.com/73498763/118879087-ac60ea00-b8c6-11eb-973f-e2bc7fd367a3.png)  
+
+
+![image](https://user-images.githubusercontent.com/73498763/118879485-285b3200-b8c7-11eb-9616-f9d563b70a30.png)
 
 Alguns tipos de parceiros por exemplo são:
 - Postos de Gasolina
