@@ -23,7 +23,7 @@ O sistema possui um menu onde é possível realizar as configurações de vário
 
 - Template de Mensagens: Tela onde é possível verificar e alterar se necessário, os templates de mensagens que são enviadas pelo sistema. Ex.: Recibo, Entregas, Sac, etc.
 
-- Função em Lote: Trata-se de várias funções do sistema que são permitidas serem alteradas em lote (mais de uma função ao mesmo tempo).
+- Função em Lote: Trata-se de várias funções do sistema que são permitidas serem alteradas mais de uma função ao mesmo tempo.
 
 - Log Sistema: Nessa tela consta o log que é gerado pelo sistema, com as informações sobre as alterações e inclusões que são realizadas no sistema.
 
