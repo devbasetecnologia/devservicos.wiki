@@ -27,7 +27,10 @@ Alguns tipos de parceiros por exemplo são:
 
 Caso queira criar um novo, apenas escreva a descrição dele (no campo "Descrição") e clique no botão "Gravar".
 
-<img src="./.attachments/image-8f46b33f-ddc0-4c6d-8717-90c31c1db88e.png">
+<img src="./.attachments/image-8f46b33f-ddc0-4c6d-8717-90c31c1db88e.png">  
+
+
+![image](https://user-images.githubusercontent.com/73498763/118879485-285b3200-b8c7-11eb-9616-f9d563b70a30.png)
 
 Após isso acesse a opção "Listar Parceiros".
 
