@@ -14,7 +14,7 @@ Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), confo
 - **Avaliações:** veja tópico sobre [Avaliações](https://github.com/devbasetecnologia/devmobility/wiki/Avaliações).
 - **Black List:** veja tópico sobre [Blacklist](https://github.com/devbasetecnologia/devmobility/wiki/Blacklist).
 - **SAC:** veja tópico sobre [SAC](https://github.com/devbasetecnologia/devmobility/wiki/SAC).
-
+- **Template de Mensagens do Chat:** veja tópico sobre [TemplatedeMensagensdoChat](https://github.com/devbasetecnologia/devmobility/wiki/TemplatedeMensagensdoChat).
 
 .
 .
