@@ -1,18 +1,16 @@
-- [**Menu Prestadores**](#menu-prestadores)
+- [**Menu Profissionais**](#menu-Profissionais)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/RPWnob61o8Q)
 
-- **Atenção: Menu> "Prestadores > Listar"**
+- **Atenção: Menu> "Profissionais > Listar"**
 
-# **Menu Prestadores**
+# **Menu Profissionais**
 
-Menu destinado às funcionalidades e opções referente aos Prestadores.
+Menu destinado às funcionalidades e opções referente aos Profissionais.
 
-<img src="./.attachments/image-bc9b7805-da68-4ebc-ba3c-22e919f03a55.png" width="200">  
 
 ![image](https://user-images.githubusercontent.com/73498763/118876797-0d3af300-b8c4-11eb-99b7-f36bc0274c81.png)
 
-Acesse o menu: "Prestadores", e escolha o submenu desejado.
+Acesse o menu: "Profissionais", e escolha o submenu desejado.
 Verifique os tópicos referente a esse menu, no indice ao lado, conforme assunto desejado.
 
 - **Consulta de Documentos:** veja tópico sobre [Consulta de Documentos](https://github.com/devbasetecnologia/devmobility/wiki/Consulta-de-Documentos)
