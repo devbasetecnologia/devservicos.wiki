@@ -6,8 +6,6 @@
 O sistema possui um menu onde é possível realizar as configurações de vários itens. Acesse o menu "Configurações" e os submenus referentes conforme sua necessidade.
 - **Atenção:** As alterações nas configurações, podem mudar drásticamente o funcionamento do sistema e algumas funções. Recomendamos **somente alterar essas configurações se tiver certeza do que está sendo alterado** e como o sistema funcionará após isso.
 
-<img src="./.attachments/image-ec89c72b-50e5-4597-9613-cb9df5e8bb72.png">  
-
 
 ![image](https://user-images.githubusercontent.com/73498763/118881085-09f63600-b8c9-11eb-9bd8-e99111df7e0e.png)
 
