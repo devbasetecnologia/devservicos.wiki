@@ -19,4 +19,4 @@ Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), confo
 - **Tipos de Documento:** veja tópico sobre [Tipos de Documentos](https://github.com/devbasetecnologia/devservicos/wiki/Tipos-de-Documentos)
 - **Grupos:** veja tópico sobre [Grupos](https://github.com/devbasetecnologia/devservicos/wiki/grupos)
 - **Feriados:** veja tópico sobre [Feriados](https://github.com/devbasetecnologia/devservicos/wiki/Feriados)
-- **Ceps não atendidos:** veja tópico sobre [Ceps nao atendidos](https://github.com/devbasetecnologia/devservicos/wiki/ceps-nao-atendidos)
+- **Ceps não atendidos:** veja tópico sobre [Ceps nao atendidos](https://github.com/devbasetecnologia/devservicos/wiki/CEPs-N%C3%A3o-Atendidos-(-Cadastro-))
