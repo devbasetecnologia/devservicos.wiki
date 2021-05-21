@@ -10,11 +10,11 @@ Menu destinado às funcionalidades e opções referente a Gestão de Relacioname
 Acesse o menu: "Gestão de Relacionamentos", e escolha o submenu desejado.
 Verifique os tópicos referente a esse menu, no indice ao lado (esquerdo), conforme assunto desejado.
 
-- **Ocorrências:** veja tópico sobre [Ocorrências](https://github.com/devbasetecnologia/devmobility/wiki/Ocorrências).
-- **Avaliações:** veja tópico sobre [Avaliações](https://github.com/devbasetecnologia/devmobility/wiki/Avaliações).
-- **Black List:** veja tópico sobre [Blacklist](https://github.com/devbasetecnologia/devmobility/wiki/Blacklist).
-- **SAC:** veja tópico sobre [SAC](https://github.com/devbasetecnologia/devmobility/wiki/SAC).
-- **Template de Mensagens do Chat:** veja tópico sobre [TemplatedeMensagensdoChat](https://github.com/devbasetecnologia/devmobility/wiki/TemplatedeMensagensdoChat).
+- **Ocorrências:** veja tópico sobre [Ocorrências](https://github.com/devbasetecnologia/devservicos/wiki/Ocorrências).
+- **Avaliações:** veja tópico sobre [Avaliações](https://github.com/devbasetecnologia/devservicos/wiki/Avaliações).
+- **Black List:** veja tópico sobre [Blacklist](https://github.com/devbasetecnologia/devservicos/wiki/Blacklist).
+- **SAC:** veja tópico sobre [SAC](https://github.com/devbasetecnologia/devservicos/wiki/SAC).
+- **Template de Mensagens do Chat:** veja tópico sobre [TemplatedeMensagensdoChat](https://github.com/devbasetecnologia/devservicos/wiki/TemplatedeMensagensdoChat).
 
 .
 .

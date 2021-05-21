@@ -87,9 +87,9 @@ Através do menu **Financeiro > Configurar Acertos**, é possível acessar a tel
 
 - **Exemplo:** O prestador foi cadastrado como **Pós Pago - Quinzenal** no dia 13, e o **Acerto Primeira Quinzena** é dia 15. Se o **Vencimento Dias Depois Deixar Para Próximo** for 3, ele terá seu acerto cobrado apenas na **Segunda Quinzena**
 
-8- **Pós Pago - Tolerância Negativo:** A tolerância negativa faz com que se o prestador esteja devendo um valor que esteja entre a tolerância e zero tenha seu pagamento postergado para a próxima data de vencimento e não fique inadimplente. Este campo também pode ser usado como filtro na tela [**Prestadores > Financeiro Prestadores**](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Prestadores) para filtrar os prestadores que tem o valor a pagar abaixo desta tolerância.
+8- **Pós Pago - Tolerância Negativo:** A tolerância negativa faz com que se o prestador esteja devendo um valor que esteja entre a tolerância e zero tenha seu pagamento postergado para a próxima data de vencimento e não fique inadimplente. Este campo também pode ser usado como filtro na tela [**Prestadores > Financeiro Prestadores**](https://github.com/devbasetecnologia/devservicos/wiki/Financeiro-Prestadores) para filtrar os prestadores que tem o valor a pagar abaixo desta tolerância.
 
-9- **Pós Pago - Tolerância Positivo:** Este campo pode ser usado como filtro na tela [**Prestadores > Financeiro Prestadores**](https://github.com/devbasetecnologia/devmobility/wiki/Financeiro-Prestadores) para filtrar os prestadores que tem o valor a pagar a cima desta tolerância.
+9- **Pós Pago - Tolerância Positivo:** Este campo pode ser usado como filtro na tela [**Prestadores > Financeiro Prestadores**](https://github.com/devbasetecnologia/devservicos/wiki/Financeiro-Prestadores) para filtrar os prestadores que tem o valor a pagar a cima desta tolerância.
 
 10- **Pós Pago - Dias Tolerância:** Permite que o prestador pague a quantidade de dias configurada após a data de vencimento. Por exemplo: Se um prestador tem vencimento mensal para dia 20, e o campo **Pós Pago - Dias Tolerância** estiver com um valor de 3, o prestador poderá pagar até o dia 24.
 
@@ -110,11 +110,11 @@ Através do menu **Financeiro > Periodicidade de Acerto** é possível ver as Pe
 
 # Pagamentos Acerto
 ---
-Através do menu **Financeiro > Pagamentos Acerto** é possível ver os detalhes de cada acerto realizado pelo prestador, pelo cliente ou pelo administrador, e também para editar os acertos que ainda estão **pendentes**. Para mais detalhes da realização dos acertos veja as seguintes documentações: **[Recarga - Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-(-Cliente-)), [Acerto - Cliente](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Cliente), [Recarga - Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Recarga-e-Retirada-de-Saldo-(-Prestador-)), [Acerto - Prestador](https://github.com/devbasetecnologia/devmobility/wiki/Acerto-Prestador)**
+Através do menu **Financeiro > Pagamentos Acerto** é possível ver os detalhes de cada acerto realizado pelo prestador, pelo cliente ou pelo administrador, e também para editar os acertos que ainda estão **pendentes**. Para mais detalhes da realização dos acertos veja as seguintes documentações: **[Recarga - Cliente](https://github.com/devbasetecnologia/devservicos/wiki/Recarga-(-Cliente-)), [Acerto - Cliente](https://github.com/devbasetecnologia/devservicos/wiki/Acerto-Cliente), [Recarga - Prestador](https://github.com/devbasetecnologia/devservicos/wiki/Recarga-e-Retirada-de-Saldo-(-Prestador-)), [Acerto - Prestador](https://github.com/devbasetecnologia/devservicos/wiki/Acerto-Prestador)**
 
 # Históricos
 ---
-As telas acessadas através do menu **Financeiro** chamadas de **Hist. Saldo Prestador**, **Hist. Saldo Cliente**, **Hist. Saldo Pendente** e **Hist. Saldo Plataforma** são explicadas na documentação a seguir junto com um vídeo exemplificando sua utilização: **[Histórico de Saldo - Painel do Administrador](https://github.com/devbasetecnologia/devmobility/wiki//Hist%C3%B3rico-de-Saldo?anchor=painel-do-administrador)**
+As telas acessadas através do menu **Financeiro** chamadas de **Hist. Saldo Prestador**, **Hist. Saldo Cliente**, **Hist. Saldo Pendente** e **Hist. Saldo Plataforma** são explicadas na documentação a seguir junto com um vídeo exemplificando sua utilização: **[Histórico de Saldo - Painel do Administrador](https://github.com/devbasetecnologia/devservicos/wiki//Hist%C3%B3rico-de-Saldo?anchor=painel-do-administrador)**
 Na mesma página existe uma explicação detalhada sobre os motivos encontrados em cada registro de histórico.
 
 .

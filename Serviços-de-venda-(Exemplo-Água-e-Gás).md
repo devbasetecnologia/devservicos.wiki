@@ -17,7 +17,7 @@ Para configurar essas opções no sistema é necessário seguir alguns passos:
 
 <img src="./.attachments/image-61974972-083a-40cd-8af9-eede163ab4d0.png">
 
-### **Configurar o preço do produto ou serviço na tela [Serviços Por Região](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o)**  
+### **Configurar o preço do produto ou serviço na tela [Serviços Por Região](https://github.com/devbasetecnologia/devservicos/wiki/Servi%C3%A7os-Por-Regi%C3%A3o)**  
 
 <img src="./.attachments/image-49bd9998-0dd6-4fa1-ad97-3a2cc17fb8de.png">
 

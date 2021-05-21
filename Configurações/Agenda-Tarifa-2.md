@@ -19,7 +19,7 @@ Nesse caso é necessário que a hora início seja sempre maior que a hora fim.**
 
 <img src="./.attachments/image-e8ed327a-51ec-4fab-9d08-080a4bd955a2.png">
 
-Para que a tarifa 2 funcione adequadamente, é necessário configurar os fatores nos campos de Tarifa 2 Sobre (Tarifa mínima, preço base, km e minuto) na tela > Menu > [Serviços Por Região](https://github.com/devbasetecnologia/devmobility/wiki/Serviços-Por-Região):  
+Para que a tarifa 2 funcione adequadamente, é necessário configurar os fatores nos campos de Tarifa 2 Sobre (Tarifa mínima, preço base, km e minuto) na tela > Menu > [Serviços Por Região](https://github.com/devbasetecnologia/devservicos/wiki/Serviços-Por-Região):  
 
 
 <img src="./.attachments/image-48d78cbb-c68e-4b51-8a09-af59d85702fe.png">

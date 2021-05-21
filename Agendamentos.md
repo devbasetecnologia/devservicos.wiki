@@ -6,7 +6,7 @@
 
 # **Introdução**
 
-Existe uma modalidade especial de solicitação, que pode ser criada através da funcionalidade de [Inclusão de Solicitações - Painel Adm](https://github.com/devbasetecnologia/devmobility/wiki/Inclus%C3%A3o-de-Solicita%C3%A7%C3%B5es-via-Painel-Adm): **Agendamentos**.
+Existe uma modalidade especial de solicitação, que pode ser criada através da funcionalidade de [Inclusão de Solicitações - Painel Adm](https://github.com/devbasetecnologia/devservicos/wiki/Inclus%C3%A3o-de-Solicita%C3%A7%C3%B5es-via-Painel-Adm): **Agendamentos**.
 
 # **Data/hora**
 

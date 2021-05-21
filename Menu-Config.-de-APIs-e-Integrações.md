@@ -12,9 +12,9 @@ Menu: "Configurações > Apis/Integrações"
 Dentro desse menu, contém os seguintes items para configuração.
 
 - **API Pagamentos:** Trata-se da tela onde é configurada as chaves para integração da conta de pagamento com o sistema, referente ao pagamento Cartão de Crédito pelo APP. 
-Atualmente somente é possivel utilizar a integração com a Cielo. Mais explicações no tópico [Configuração de Pagamento](https://github.com/devbasetecnologia/devmobility/wiki/Configuração-de-Pagamento).
+Atualmente somente é possivel utilizar a integração com a Cielo. Mais explicações no tópico [Configuração de Pagamento](https://github.com/devbasetecnologia/devservicos/wiki/Configuração-de-Pagamento).
 
-- **Configurações Maps:** Trata-se da tela onde é configurado e definida quais APIs serão utilizadas em cada configuração referente ao mapa (Directions, Places, Geocode). Mais informações no tópico [Configuração dos Mapas](https://github.com/devbasetecnologia/devmobility/wiki/Configuração-dos-Mapas).
+- **Configurações Maps:** Trata-se da tela onde é configurado e definida quais APIs serão utilizadas em cada configuração referente ao mapa (Directions, Places, Geocode). Mais informações no tópico [Configuração dos Mapas](https://github.com/devbasetecnologia/devservicos/wiki/Configuração-dos-Mapas).
 
 - **Maps API:** Trata-se da tela onde é configurada as chaves para integração das API´s dos mapas "Google", "Here" e "Mapbox". Essas chaves são fornecidas normalmente durante o envio dos itens para iniciar a customização dos apps, e depois que a equipe DevBase configurada, dificilmente será necessário realizar uma alteração. Recomendamos que os admins das plataformas, não alterem essas essas informações sem antes confirmar com a Equipe DevBase.
 

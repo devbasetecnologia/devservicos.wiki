@@ -16,6 +16,6 @@ A criação dessas contas, suas exigências, prazos e custos são de total respo
 - Divulgar o aplicativo somente quando esse estiver efetivamente publicado nas lojas.
 É importante ressaltar que os prazos de lançamento do aplicativo também dependem de atividades de responsabilidade do contratante, como o envio da logo e criação da conta Apple, quando necessária.
 
-- Arcar com todo e qualquer custo que o app venha a ter com as plataformas de mapas integradas. (ver mais detalhes em: [Perguntas Frequentes (custos com mapas)](https://github.com/devbasetecnologia/devmobility/wiki/1.-Perguntas-Frequentes#os-custos-com-as-apis-de-mapas-s%C3%A3o-meus)).
+- Arcar com todo e qualquer custo que o app venha a ter com as plataformas de mapas integradas. (ver mais detalhes em: [Perguntas Frequentes (custos com mapas)](https://github.com/devbasetecnologia/devservicos/wiki/1.-Perguntas-Frequentes#os-custos-com-as-apis-de-mapas-s%C3%A3o-meus)).
 
 

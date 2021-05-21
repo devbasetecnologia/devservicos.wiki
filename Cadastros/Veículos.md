@@ -8,9 +8,9 @@ Menu destinado ao cadastro do Tipo e Agrupamento de Veículos.
 
 Acesse o menu: "Cadastros > Veículos", e escolha o submenu desejado:
 
-- **Agrupamento:** veja tópico sobre [Cadastro e config. de agrupamentos de veículos](https://github.com/devbasetecnologia/devmobility/wiki/Agrupamento-de-ve%C3%ADculos);
+- **Agrupamento:** veja tópico sobre [Cadastro e config. de agrupamentos de veículos](https://github.com/devbasetecnologia/devservicos/wiki/Agrupamento-de-ve%C3%ADculos);
 
-- **Tipo:** veja tópico sobre [Cadastro e config. dos Tipos de veículos](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-ve%C3%ADculos).
+- **Tipo:** veja tópico sobre [Cadastro e config. dos Tipos de veículos](https://github.com/devbasetecnologia/devservicos/wiki/Tipos-de-ve%C3%ADculos).
 
 .
 Se preferir, [clique aqui para ver o video Agrupamento.](https://youtu.be/8A0dCgPpPSE)

@@ -65,7 +65,7 @@ Infelizmente, nem todos os aparelhos possuem a bússola magnética, que é a res
 
 # **Permissão para o app acessar o local do dispositivo**
 
-***Leia mais informações no tópico: [Permissão para o app acessar o local do dispositivo](https://github.com/devbasetecnologia/devmobility/wiki/Permissão-para-o-app-acessar-o-local-do-dispositivo).***
+***Leia mais informações no tópico: [Permissão para o app acessar o local do dispositivo](https://github.com/devbasetecnologia/devservicos/wiki/Permissão-para-o-app-acessar-o-local-do-dispositivo).***
 
 Nas versões mais recentes do android, ao acessar o app (cliente E prestador) pela primeira vez, o celular solicita a permissao de utilizar a localização do dispositivo (ativar o GPS). 
 

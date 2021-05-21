@@ -122,7 +122,7 @@ Para evitar problemas de comunicação e ausência de recebimento de chamadas de
 
 ## **Permissão para o app acessar o local do dispositivo**  
 
-***Leia mais informações no tópico: [Permissão para o app acessar o local do dispositivo](https://github.com/devbasetecnologia/devmobility/wiki/Permiss%C3%A3o-para-o-app-acessar-o-local-do-dispositivo).***
+***Leia mais informações no tópico: [Permissão para o app acessar o local do dispositivo](https://github.com/devbasetecnologia/devservicos/wiki/Permiss%C3%A3o-para-o-app-acessar-o-local-do-dispositivo).***
 
 Nas versões mais recentes do android, ao acessar o app (cliente E prestador) pela primeira vez, o celular solicita a permissao de utilizar a localização do dispositivo (ativar o GPS). 
 

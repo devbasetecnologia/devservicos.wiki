@@ -20,12 +20,12 @@ Para cadastrar e configurar as punições acesse o Menu "Prestadores > Punição
 
 Dentro do menu "Punição", podemos encontrar os seguintes Submenus:
 
-- **Configuração Pontuação:** Nessa tela é possivel definir a quantidade de pontos que cada solicitação (baseado no status) desse prestador irá valer. Para mais informações consulte a wiki sobre [Configuração Pontuação, ou clique aqui](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-Pontua%C3%A7%C3%A3o);
+- **Configuração Pontuação:** Nessa tela é possivel definir a quantidade de pontos que cada solicitação (baseado no status) desse prestador irá valer. Para mais informações consulte a wiki sobre [Configuração Pontuação, ou clique aqui](https://github.com/devbasetecnologia/devservicos/wiki/Configura%C3%A7%C3%A3o-Pontua%C3%A7%C3%A3o);
 
-- **Configuração Suspensões:** Tela para configurar como as suspensões por perda de pontos serão realizadas (no período, geral, pontos seguidos ...). Para mais informações consulte a wiki sobre [Configuração Suspensões, ou clique aqui](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-Suspens%C3%B5es);
+- **Configuração Suspensões:** Tela para configurar como as suspensões por perda de pontos serão realizadas (no período, geral, pontos seguidos ...). Para mais informações consulte a wiki sobre [Configuração Suspensões, ou clique aqui](https://github.com/devbasetecnologia/devservicos/wiki/Configura%C3%A7%C3%A3o-Suspens%C3%B5es);
 
-- **Suspensões:** Nessa tela é possivel suspender um prestador de forma "manual", como também para consultar os motoristas que estão suspensos (tanto automaticamente, como manualmentente). Também é possivel alterar uma suspensão ou até exclui-la (remover a suspensão de um prestador). Para mais informações consulte a wiki sobre [Suspensões, ou clique aqui](https://github.com/devbasetecnologia/devmobility/wiki/Suspens%C3%B5es);
+- **Suspensões:** Nessa tela é possivel suspender um prestador de forma "manual", como também para consultar os motoristas que estão suspensos (tanto automaticamente, como manualmentente). Também é possivel alterar uma suspensão ou até exclui-la (remover a suspensão de um prestador). Para mais informações consulte a wiki sobre [Suspensões, ou clique aqui](https://github.com/devbasetecnologia/devservicos/wiki/Suspens%C3%B5es);
 
-- **Histórico Pontuação:** Essa tela apresenta o histórico de pontuação dos prestadores em cada solicitação. É possivel verificar a quantidade de pontos de cada solicitação, e também o saldo do prestador. Para mais informações consulte a wiki sobre [Histórico Pontuação, ou clique aqui](https://github.com/devbasetecnologia/devmobility/wiki/Hist%C3%B3rico-Pontua%C3%A7%C3%A3o).
+- **Histórico Pontuação:** Essa tela apresenta o histórico de pontuação dos prestadores em cada solicitação. É possivel verificar a quantidade de pontos de cada solicitação, e também o saldo do prestador. Para mais informações consulte a wiki sobre [Histórico Pontuação, ou clique aqui](https://github.com/devbasetecnologia/devservicos/wiki/Hist%C3%B3rico-Pontua%C3%A7%C3%A3o).
 
 

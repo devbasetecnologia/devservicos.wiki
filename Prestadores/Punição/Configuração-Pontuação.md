@@ -8,7 +8,7 @@
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/pk2umLmv2Ng)
 
 
-- **Atenção:** *caso o menu **Punição** e seus "submenus" ainda não estejam disponíveis, o admin precisará acessar o menu "Configurações > Sistema", e marcar a opção **"Utiliza Suspensão"**. Verifique a wiki [**Punição**](https://github.com/devbasetecnologia/devmobility/wiki/Puni%C3%A7%C3%A3o).*
+- **Atenção:** *caso o menu **Punição** e seus "submenus" ainda não estejam disponíveis, o admin precisará acessar o menu "Configurações > Sistema", e marcar a opção **"Utiliza Suspensão"**. Verifique a wiki [**Punição**](https://github.com/devbasetecnologia/devservicos/wiki/Puni%C3%A7%C3%A3o).*
 
 # **Configuração Pontuação**
 
@@ -29,7 +29,7 @@ Após acessar esse menu, será apresentada a tela "Gravar Configuração da Pont
 3- **Administrador**: Também preenchido automaticamente pelo sistema, para registrar qual foi o administrador que gravou a pontuação.
 
 4- **Solic. Canceladas**: Informe nesse campo quantos pontos cada **"Solicitação Cancelada"** pelo prestador valerá, e será contabilizado no saldo de pontos dele. Trata-se das solicitações que foram aceitas pelo prestador e posteriormente "canceladas" por ele. Como trata-se de uma atitude considerada "negativa", esse é um valor negativo, ou seja, será "subtraído" de seu saldo de pontos.
-- O sistema não registrará a pontuação negativa em cancelamento, se o motorista cancelar e marcar a opção **"Cliente não encontrado no endereço de origem"**. Saiba mais sobre isso no [Serviços Por Região, veja o tópico "Cancelamento"](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#cancelamento).
+- O sistema não registrará a pontuação negativa em cancelamento, se o motorista cancelar e marcar a opção **"Cliente não encontrado no endereço de origem"**. Saiba mais sobre isso no [Serviços Por Região, veja o tópico "Cancelamento"](https://github.com/devbasetecnologia/devservicos/wiki/Servi%C3%A7os-Por-Regi%C3%A3o#cancelamento).
 - **Atenção:** Conforme consta no exemplo mais abaixo, **NÃO é necessário colocar o sinal de negativo **"-"** no campo**, apenas informe o valor (número) que essa situação valerá, pois o sistema já trata essa informação de forma negativa automaticamente.
 
 5- **Solic. Não Aceitas**: Informe nesse campo quantos pontos cada **"Solicitação Não Aceita"** pelo prestador valerá, e será contabilizado no saldo de pontos dele. Trata-se das solicitações que "tocaram" no app do prestador e ele "recusou" ou simplesmente "não atendeu" ("Timeout"). Como trata-se de uma atitude considerada "negativa", esse é um valor negativo, ou seja, será "subtraído" de seu saldo de pontos.
@@ -116,7 +116,7 @@ Nessa tela, além da relação de pontos recebidos por cada solicitação, é po
 # **Configuração da Suspensão**
 
 Para configurar como serão realizadas as suspensões baseadas nas pontuações que foram explicadas acima, é necessário acessar o menu **"Prestadores > Punição > Configuração Suspensões"**.
-Verifique as explicações sobre essa tela na nossa wiki especifica sobre [**Configuração Suspensões, ou clique aqui**](https://github.com/devbasetecnologia/devmobility/wiki/Configura%C3%A7%C3%A3o-Suspens%C3%B5es).
+Verifique as explicações sobre essa tela na nossa wiki especifica sobre [**Configuração Suspensões, ou clique aqui**](https://github.com/devbasetecnologia/devservicos/wiki/Configura%C3%A7%C3%A3o-Suspens%C3%B5es).
 
 .
 .

@@ -4,7 +4,7 @@
 
 O sistema permite que seja cadastrado vários Gateways de Pagamento (se necessário), com chaves diferentes para cada filial. Trata-se da conta Cielo para utilização no app dos pagamentos via Cartão de Crédito.
 
-Primeiramente é necessário ter um conta Cielo, caso ainda não possua, verifique [a documentação, clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Recebimento-via-App-com-Cart%C3%A3o-de-Cr%C3%A9dito).
+Primeiramente é necessário ter um conta Cielo, caso ainda não possua, verifique [a documentação, clicando aqui](https://github.com/devbasetecnologia/devservicos/wiki/Recebimento-via-App-com-Cart%C3%A3o-de-Cr%C3%A9dito).
 Caso já tenha uma conta Cielo, você precisará das informações que constam no e-mail de "Boas Vindas". 
 
 Para configurar, acesse o menu: **"Configurações > APIs/Integrações > API Pagamentos"**

@@ -20,7 +20,7 @@ Acessar o menu **Configurações > Serviços > Serviços**:
 Cadastrar um serviço do tipo "Guincho", conforme exemplo abaixo:  
 <img src="./.attachments/image-da4f4fc0-2e34-4e73-80af-7e2dd73ff2c0.png">  
 
-### **Configurar o preço do produto ou serviço na tela [Serviços Por Região](https://github.com/devbasetecnologia/devmobility/wiki/Servi%C3%A7os-Por-Regi%C3%A3o)**  
+### **Configurar o preço do produto ou serviço na tela [Serviços Por Região](https://github.com/devbasetecnologia/devservicos/wiki/Servi%C3%A7os-Por-Regi%C3%A3o)**  
 Abaixo segue uma sugestão:  
 
 <img src="./.attachments/image-e5a78c1c-e27d-4dae-83b3-35fa8fa9b031.png">  

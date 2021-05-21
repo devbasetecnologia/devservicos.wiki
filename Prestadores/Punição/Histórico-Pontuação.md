@@ -4,11 +4,11 @@
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/2SufkH6V1Cs)
 
 
-- **Atenção:** *Essa tela apresenta informações referente as pontuações dos prestadores, portanto, primeiramente deve ser configurado as pontuações. Verifique a wiki  [**Configuração Pontuação**](https://github.com/devbasetecnologia/devmobility/wiki/Configuração-Pontuação).*
+- **Atenção:** *Essa tela apresenta informações referente as pontuações dos prestadores, portanto, primeiramente deve ser configurado as pontuações. Verifique a wiki  [**Configuração Pontuação**](https://github.com/devbasetecnologia/devservicos/wiki/Configuração-Pontuação).*
 
 # **Histórico Pontuação**
 
-Essa tela apresenta o histórico de pontuação recebida por cada prestador, conforme configurado na tela de "Configuração de Pontuação", e explicado no tópico da nossa wiki [Configuração Pontuação](https://github.com/devbasetecnologia/devmobility/wiki/Configuração-Pontuação).
+Essa tela apresenta o histórico de pontuação recebida por cada prestador, conforme configurado na tela de "Configuração de Pontuação", e explicado no tópico da nossa wiki [Configuração Pontuação](https://github.com/devbasetecnologia/devservicos/wiki/Configuração-Pontuação).
 
 Com as pontuações já configuradas, é possivel verificar o histórico de pontuação, através do menu: "Prestadores > Punição > Histórico Pontuação"
 

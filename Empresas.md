@@ -10,10 +10,10 @@ O sistema permite Cadastrar empresas, Centro de custo, bem como Vincular cliente
 
 ## **Submenus do menu empresas.**
 
-- Para Cadastrar ou alterar uma empresa, acesse o menu "Empresas > Cadastrar". Para maiores informações consulte ["Cadastrar Empresa" clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Empresa).
+- Para Cadastrar ou alterar uma empresa, acesse o menu "Empresas > Cadastrar". Para maiores informações consulte ["Cadastrar Empresa" clicando aqui](https://github.com/devbasetecnologia/devservicos/wiki/Cadastrar-Empresa).
 
-- Para criar ou alterar um centro de custo, acesse o menu "Empresas > Centros de Custo". Para maiores informações consulte ["Centro de custo" clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Centro-de-Custo).
+- Para criar ou alterar um centro de custo, acesse o menu "Empresas > Centros de Custo". Para maiores informações consulte ["Centro de custo" clicando aqui](https://github.com/devbasetecnologia/devservicos/wiki/Centro-de-Custo).
 
-- Para Vincular um cliente a empresa, ou alterar um vinculo existente, acesse o menu "Empresas > Vincular Clientes/Empresas". Para maiores informações consulte ["Vincular Clientes/Empresa" clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Clientes-na-Empresa).
+- Para Vincular um cliente a empresa, ou alterar um vinculo existente, acesse o menu "Empresas > Vincular Clientes/Empresas". Para maiores informações consulte ["Vincular Clientes/Empresa" clicando aqui](https://github.com/devbasetecnologia/devservicos/wiki/Vincular-Clientes-na-Empresa).
 
-- Para Vincular um serviço a uma empresa, ou alterar um vinculo existente, acesse o menu "Empresas > Vincular Serviço por Região". Para maiores informações consulte ["Vincular Serviço por Região" clicando aqui](https://github.com/devbasetecnologia/devmobility/wiki/Vincular-Servi%C3%A7o-por-Regi%C3%A3o).
+- Para Vincular um serviço a uma empresa, ou alterar um vinculo existente, acesse o menu "Empresas > Vincular Serviço por Região". Para maiores informações consulte ["Vincular Serviço por Região" clicando aqui](https://github.com/devbasetecnologia/devservicos/wiki/Vincular-Servi%C3%A7o-por-Regi%C3%A3o).

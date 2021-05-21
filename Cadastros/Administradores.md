@@ -7,7 +7,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/xZ
 ## **Cadastrar Administradores**
 
 Tela destinada ao cadastro de administradores no sistema.
-Veja os tópicos sobre ["Cadastrar Perfil"](https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Perfil) e ["Tipos de Administradores"](https://github.com/devbasetecnologia/devmobility/wiki/Tipos-de-Administradores)  
+Veja os tópicos sobre ["Cadastrar Perfil"](https://github.com/devbasetecnologia/devservicos/wiki/Cadastrar-Perfil) e ["Tipos de Administradores"](https://github.com/devbasetecnologia/devservicos/wiki/Tipos-de-Administradores)  
 
 - **Atenção:** Administradores do Tipo "Master", **obrigatóriamente tem acesso ao Dashboard** do sistema, pois é uma tela inicial. 
 Ou seja, esse admim **precisa ter um "Perfil" com a tela "Dashboard" liberada**. 

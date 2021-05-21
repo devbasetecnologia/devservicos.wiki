@@ -69,7 +69,7 @@ Para Informar o(s) endereços(s) de destino , o procedimento é semelhante ao do
 
 ### Agendamento
 
-Caso a intenção seja a criação de um agendamento, o usuário deve clicar no botão **Agendamento** e definir a data/hora desejados. Para maiores detalhes, consultar a [documentação específica](https://github.com/devbasetecnologia/devmobility/wiki/Agendamentos).
+Caso a intenção seja a criação de um agendamento, o usuário deve clicar no botão **Agendamento** e definir a data/hora desejados. Para maiores detalhes, consultar a [documentação específica](https://github.com/devbasetecnologia/devservicos/wiki/Agendamentos).
 
 <h3>Avançar</h3>
 Quando estiver satisfeito com os dados informado, o usuário deve clicar no botão <b>Avançar</b> para confirmar esses dados e seguir para a próxima etapa.

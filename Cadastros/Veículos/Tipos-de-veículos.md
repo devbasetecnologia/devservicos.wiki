@@ -42,7 +42,7 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 - Fator de cubagem é uma constante, um número que define, em média, qual seria a cubagem ideal (relação entre peso e volume) de uma carga. Seu valor equivale a um metro cúbico (1 m³) do espaço do veículo usado para a movimentação. O valor frequentemente adotado para rodoviário é 300 kg.
  
 
-9- **Agrupamento**: Nesse filtro é necessário escolher a qual Agrupamento esse tipo de veículo pertence. O agrupamento é cadastrado no menu "Cadastros > Veículos > Agrupamento", conforme essas [orientações aqui.](https://github.com/devbasetecnologia/devmobility/wiki/Agrupamento-de-ve%C3%ADculos).
+9- **Agrupamento**: Nesse filtro é necessário escolher a qual Agrupamento esse tipo de veículo pertence. O agrupamento é cadastrado no menu "Cadastros > Veículos > Agrupamento", conforme essas [orientações aqui.](https://github.com/devbasetecnologia/devservicos/wiki/Agrupamento-de-ve%C3%ADculos).
 
 10- **Pin**: Trata-se da imagem correspondente ao tipo de veículo, que será apresentada no mapa, para acompanhamento. Recomendamos sempre utilizar imagens pequenas, com a frente do veículo apontando para cima, sem bordas (com o contorno do veículo em transparência) e "leves" para que não demore a ser apresentada na tela do cliente. (veja exemplo abaixo).
 

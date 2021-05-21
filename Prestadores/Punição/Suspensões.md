@@ -27,7 +27,7 @@ Após acessar esse menu, será apresentada a tela "Gravar Suspensão", conforme 
 4- **Prestador**: Selecione nesse campo o prestador que será suspenso.
 
 5- **Tipo de suspensão**: Campo preenchido de forma automática pelo sistema. Se for uma suspensão que o prestador estiver cadastrando, ficará registrado como "Suspensão Administrador". 
-Caso esteja consultando uma suspensão que tenha ocorrido por causa de uma punição, que foi cadastrada no sistema (conforme explicado no [tópico Punição](https://github.com/devbasetecnologia/devmobility/wiki/Puni%C3%A7%C3%A3o)), o texto será informado conforme o tipo de punição recebida. Por exemplo: "Quantidade Pontos Seguidos", ou "Suspensão Reincidência Período", etc.
+Caso esteja consultando uma suspensão que tenha ocorrido por causa de uma punição, que foi cadastrada no sistema (conforme explicado no [tópico Punição](https://github.com/devbasetecnologia/devservicos/wiki/Puni%C3%A7%C3%A3o)), o texto será informado conforme o tipo de punição recebida. Por exemplo: "Quantidade Pontos Seguidos", ou "Suspensão Reincidência Período", etc.
 
 6- **Data/Hora Início**: Informe aqui a data de hora que iniciará a suspensão desse prestador.
 

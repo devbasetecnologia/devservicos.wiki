@@ -8,7 +8,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/xZ
 
 Abaixo segue os tipos de administradores cadastrados no sistema.  
 Além dos Tipos, na tela de cadastro de administradores, existe também o campo Perfil.  
-[Veja: Cadastrar Perfil](https://github.com/devbasetecnologia/devmobility/wiki/Cadastrar-Perfil)  
+[Veja: Cadastrar Perfil](https://github.com/devbasetecnologia/devservicos/wiki/Cadastrar-Perfil)  
 
 - **Master**
      - Pode Acessar qualquer funcionalidade do Sistema 
