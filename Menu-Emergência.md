@@ -11,8 +11,6 @@ A tela "Emergência" apresenta os alertas de emergência, que possam acontecer, 
 
 Essa tela é acessível através do menu: "Emergência".
 
-<img src="./.attachments/image-c34f5cbc-c26b-4a12-94fb-27ca4ee71c98.png" width="250">
-
 
 ![image](https://user-images.githubusercontent.com/73498763/119146755-53f22f80-ba21-11eb-97a9-56c0895431ab.png)
 
