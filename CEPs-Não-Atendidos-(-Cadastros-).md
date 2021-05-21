@@ -6,14 +6,14 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/YK
 
 # **Cadastros de CEPs não atendidos**
 
-O sistema permite que sejam cadastrados (e alterados) CEPs não atendidos para entrega.
+O sistema permite que sejam cadastrados (e alterados) CEPs não atendidos para prestação de serviço.
 
 Para acessar essa tela, vá em "Cadastros > CEPs não Atendidos". 
 
 
 ![image](https://user-images.githubusercontent.com/73498763/119196200-2d9db580-ba5c-11eb-80c0-9b4330a82185.png)
 
-Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com as opções de gravar os CEPs não atendidos para entrega, ou editar os existentes.
+Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com as opções de gravar os CEPs não atendidos para prestação de serviço, ou editar os existentes.
 
 <img src="./.attachments/image-cc5c7c4b-f236-4447-b16b-11cbcf394c0f.png">
 
