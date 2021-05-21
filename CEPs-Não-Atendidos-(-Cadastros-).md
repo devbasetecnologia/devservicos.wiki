@@ -10,8 +10,6 @@ O sistema permite que sejam cadastrados (e alterados) CEPs não atendidos para e
 
 Para acessar essa tela, vá em "Cadastros > CEPs não Atendidos". 
 
-<img src="./.attachments/image-fdcda5dd-af8c-4fb1-998f-0b26bd7c7040.png" width="200">  
-
 
 ![image](https://user-images.githubusercontent.com/73498763/119196200-2d9db580-ba5c-11eb-80c0-9b4330a82185.png)
 
