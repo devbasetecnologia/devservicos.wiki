@@ -8,7 +8,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/YK
 
 O sistema permite que sejam cadastrados (e alterados) CEPs não atendidos para entrega.
 
-Para acessar essa tela, vá em "Cadastros > Entregas > CEPs não Atendidos". 
+Para acessar essa tela, vá em "Cadastros > CEPs não Atendidos". 
 
 <img src="./.attachments/image-fdcda5dd-af8c-4fb1-998f-0b26bd7c7040.png" width="200">
 
