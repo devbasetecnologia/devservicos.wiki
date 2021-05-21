@@ -14,6 +14,9 @@ Essa tela é acessível através do menu: "Emergência".
 <img src="./.attachments/image-c34f5cbc-c26b-4a12-94fb-27ca4ee71c98.png" width="250">
 
 
+![image](https://user-images.githubusercontent.com/73498763/119146755-53f22f80-ba21-11eb-97a9-56c0895431ab.png)
+
+
 Para uma melhor visualização dessa tela, recomendamos clicar no botão "Abrir Emergência em Tela Cheia" (veja imagem abaixo). Dessa forma, a tela será aberta em uma nova "guia" do navegador, isso permite um melhor controle das emergências, além de aumentar o campo de visão, e também permite continuar utilizando o sistema, mesmo com essa outra "aba" aberta.
 
 <img src="./.attachments/image-b175fc27-2b82-44d5-b2c1-8f2582092e73.png">
