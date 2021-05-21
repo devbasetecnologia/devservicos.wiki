@@ -2,7 +2,7 @@
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/YKCx5ULiEKI)
 
-- **Atenção: Menu - "Cadastros > Entregas > CEPs não Atendidos"**
+- **Atenção: Menu - "Cadastros > CEPs não Atendidos"**
 
 # **Cadastros de CEPs não atendidos**
 
