@@ -1,10 +1,10 @@
-- [**Cadastro de CEP não atendido**](#cadastro-de-cep-não-atendido)
+- [**Cadastro de CEP não atendidos**](#cadastro-de-cep-não-atendido)
 
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/YKCx5ULiEKI)
 
 - **Atenção: Menu - "Cadastros > Entregas > CEPs não Atendidos"**
 
-# **Cadastro de CEP não atendido**
+# **Cadastros de CEPs não atendidos**
 
 O sistema permite que sejam cadastrados (e alterados) CEPs não atendidos para entrega.
 
