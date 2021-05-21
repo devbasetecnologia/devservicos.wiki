@@ -29,4 +29,4 @@ Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com 
 
 6- **Deletar**: Caso queira excluir um CEP cadastrado, clique na palavra "Deletar" da linha correspondente.
 
-.
+
