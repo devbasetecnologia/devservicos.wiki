@@ -3,9 +3,9 @@
 Se preferir, [clique aqui para ver o vídeo sobre o assunto.](https://youtu.be/QbS4BuDdAo4)
 
 
-- **Atenção: Menu - "Profissionais > Doc. em Aprovação"**
+- **Atenção: Menu - "Profissionais > Serv. em Aprovação"**
 
-# **Doc. em Aprovação**
+# **Serv. em Aprovação**
 
 .
 .
