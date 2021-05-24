@@ -11,7 +11,6 @@
 # Introdução
 ---
 O sistema permite uma série de configurações dentro da área financeira, é possível configurar os dias para a realização do acerto, tipos de pagamentos aceitos para o acerto, os valores da recarga, etc. Leia esta documentação para mais detalhes sobre as configurações possíveis. Todas essas funcionalidades podem ser acessadas através da área **Financeiro** no menu.
-<img src="./.attachments/image-08bbf701-1f60-485b-9aae-8fce339a85d9.png">
 
 ![image](https://user-images.githubusercontent.com/73498763/119363873-b139eb00-bc84-11eb-8728-c1363d6605cf.png)
 
