@@ -9,6 +9,8 @@ Esta tela de Menu Profissionais> Inadimplentes> Serve para alertar a plataforma 
 
 Para configurar os prestadores para ficarem inadimplentes a partir de um certo valor vá em Menu Financeiro > Configurar Acertos>
 
+Para mais detalhes do Configurar Acertos https://github.com/devbasetecnologia/devservicos/wiki/Menu-Financeiro#configurar-acertos
+
 ![image](https://user-images.githubusercontent.com/73498763/119362874-90bd6100-bc83-11eb-86fa-e56286db63be.png)
 
 
