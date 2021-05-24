@@ -29,7 +29,7 @@
 --[CEPs Não atendidos](https://github.com/devbasetecnologia/devservicos/wiki/CEPs-N%C3%A3o-Atendidos-(-Cadastro-))  
 --[Simulação de Entregas](https://github.com/devbasetecnologia/devservicos/wiki/Simula%C3%A7%C3%A3o-de-entregas-sem-login)  
 
-- [**Prestadores**](https://github.com/devbasetecnologia/devservicos/wiki/Prestadores)    
+- [**Profissionais**](https://github.com/devbasetecnologia/devservicos/wiki/Profissionais)    
 [Consulta de Documentos](https://github.com/devbasetecnologia/devservicos/wiki/Consulta-de-Documentos)  
 [Documentos em aprovação](https://github.com/devbasetecnologia/devservicos/wiki/Documentos-em-Aprova%C3%A7%C3%A3o)  
 [Veículos em aprovação](https://github.com/devbasetecnologia/devservicos/wiki/Ve%C3%ADculos-em-Aprova%C3%A7%C3%A3o)  
