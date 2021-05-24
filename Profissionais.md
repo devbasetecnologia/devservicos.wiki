@@ -23,4 +23,3 @@ Verifique os tópicos referente a esse menu, no indice ao lado, conforme assunto
 - **Premiação:** veja tópico sobre [Premiação](https://github.com/devbasetecnologia/devservicos/wiki/Premia%C3%A7%C3%A3o)
 - **Punição:** veja tópico sobre [Punição](https://github.com/devbasetecnologia/devservicos/wiki/Puni%C3%A7%C3%A3o)
 
-- **Grupos:** veja tópico sobre [Grupos](https://github.com/devbasetecnologia/devservicos/wiki/Grupos)
