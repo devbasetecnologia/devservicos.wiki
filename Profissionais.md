@@ -14,7 +14,7 @@ Acesse o menu: "Profissionais", e escolha o submenu desejado.
 Verifique os tópicos referente a esse menu, no indice ao lado, conforme assunto desejado.
 
 
-- **Listar :** veja tópico sobre [Listar Profissionais](https://github.com/devbasetecnologia/devservicos/wiki/Ve%C3%ADculos-em-Aprova%C3%A7%C3%A3o)
+- **Listar :** veja tópico sobre [Listar Profissionais](https://github.com/devbasetecnologia/devservicos/wiki/Listar)
 - **Consulta de Documentos:** veja tópico sobre [Consulta de Documentos](https://github.com/devbasetecnologia/devservicos/wiki/Consulta-de-Documentos)
 - **Doc. em Aprovação:** veja tópico sobre [Documentos em Aprovação](https://github.com/devbasetecnologia/devservicos/wiki/Documentos-em-Aprova%C3%A7%C3%A3o)
 - **Serv. em Aprovação:** veja tópico sobre [Serv. em Aprovação](https://github.com/devbasetecnologia/devservicos/wiki/Documentos-em-Aprova%C3%A7%C3%A3o)
