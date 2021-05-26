@@ -27,7 +27,9 @@ Para criar uma filial basta informar um nome ou descrição para a filial que de
 
 Acesse o menu: "Cadastros > Regiões".
 
-<img src="./.attachments/image-bc431a31-49cb-4aaa-8e7e-fbfc515bcaf4.png" width="200">
+<img src="./.attachments/image-bc431a31-49cb-4aaa-8e7e-fbfc515bcaf4.png" width="200">  
+
+![image](https://user-images.githubusercontent.com/73498763/119728975-7c779080-be4a-11eb-8989-5756ae258906.png)
 
 Para criar uma região é necessário seguir os seguintes passos:
  - 1 - Informar um nome ou descrição para a região que deseja criar;
