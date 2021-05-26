@@ -15,7 +15,11 @@ O sistema permite a configuração de uma ou várias filiais e regiões, possibi
 
 Acesse o menu: "Cadastros > Filiais".
 
-<img src="./.attachments/image-d240c558-0de8-46c6-ae80-4c46f7442545.png" width="200">
+<img src="./.attachments/image-d240c558-0de8-46c6-ae80-4c46f7442545.png" width="200">  
+
+
+![image](https://user-images.githubusercontent.com/73498763/119728842-4a662e80-be4a-11eb-9b5a-3690a0b6806d.png)
+
 
 Para criar uma filial basta informar um nome ou descrição para a filial que deseja criar:
 <img src="./.attachments/image-86bf80e1-ad3a-4390-8a2e-c50eecd1ae10.png">
