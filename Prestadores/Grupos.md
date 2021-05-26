@@ -25,7 +25,7 @@ Para gravar/criar um Grupo, basta preencher os campos "Descrição, Taxa fixa ou
 
 **Os campos de “Taxa Fixa” e “Taxa Percentual“ não alteram o valor da corrida**, mas aumentam ou diminuem o percentual do repasse entre prestador e plataforma. 
 
-- **Exemplo**: se o repasse está configurado no serviço por região em 10%, significa que o prestador terá de repassar 10% do valor da corrida para a plataforma. 
+- **Exemplo**: se o repasse está configurado no serviço por região em 10%, significa que o prestador terá de repassar 10% do valor do serviço para a plataforma. 
 Se o campo Taxa Percentual do Grupo “Porcentagem” estiver configurado com o valor de 10%, significa que quando a corrida for feita por um prestador deste grupo, o repasse do prestador à plataforma será de 20% (10% do serviço por região, mais 10% do grupo do prestador). 
 
 - **Atenção**: Este campo pode ser configurado com valor **positivo e negativo**. Neste mesmo exemplo, se o campo estivesse configurado com o valor -5% (5 negativo), o valor do repasse para a plataforma seria de 5% (10% do repasse do serviço por região, menos 5% do grupo).
