@@ -11,7 +11,8 @@ O sistema permite que sejam cadastrados feriados (nacionais e regionais), assim 
 
 Para acessar essa tela, vá em "Cadastro > Feriados". 
 
-<img src="./.attachments/image-82343101-9663-4def-9ebf-2675f189f24a.png" width="200">
+
+![image](https://user-images.githubusercontent.com/73498763/119731625-8c44a400-be4d-11eb-98b5-f109f9ac18e7.png)
 
 
 Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com as opções de gravar novos feriados, ou editar os existentes.
