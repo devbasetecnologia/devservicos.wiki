@@ -34,6 +34,8 @@ Com essas informações, acesse o menu "Cadastros > Places".
 
 <img src="./.attachments/image-7fa41194-6d59-49eb-9573-37f25f5fd091.png">
 
+![image](https://user-images.githubusercontent.com/73498763/119729321-eabc5300-be4a-11eb-9675-8c14eaa5bd6b.png)
+
 Após acessar essa tela, pesquise/procure o endereço desejado, e clique no ícone para "Editar" o registro (endereço) em questão, conforme exemplo abaixo.
 
 <img src="./.attachments/image-eae98e08-fd60-456a-88da-2692248d8969.png">
