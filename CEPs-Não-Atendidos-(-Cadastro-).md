@@ -10,7 +10,8 @@ O sistema permite que sejam cadastrados (e alterados) CEPs não atendidos para s
 
 Para acessar essa tela, vá em "Cadastros > CEPs não Atendidos". 
 
-<img src="./.attachments/image-fdcda5dd-af8c-4fb1-998f-0b26bd7c7040.png" width="200">
+
+![image](https://user-images.githubusercontent.com/73498763/119733265-a67f8180-be4f-11eb-8d8d-e1dfb57f5c5e.png)
 
 Após acessar esse menu, será apresentada uma tela conforme imagem abaixo, com as opções de gravar os CEPs não atendidos para serviços, ou editar os existentes.
 
