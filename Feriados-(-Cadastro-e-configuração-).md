@@ -3,13 +3,13 @@
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/qLFWw6k67YU)
 
 
-- **Atenção: Menu - "Cadastro > Feriados"**
+- **Atenção: Menu - "Cadastro > Feriados>"**
 
 # **Cadastro e alteração de feriados**
 
 O sistema permite que sejam cadastrados feriados (nacionais e regionais), assim como configurar e alterar os feriados já cadastrados se precisar.
 
-Para acessar essa tela, vá em "Cadastro > Feriados". 
+Para acessar essa tela, vá em "Cadastro > Feriados>". 
 
 
 ![image](https://user-images.githubusercontent.com/73498763/119731625-8c44a400-be4d-11eb-98b5-f109f9ac18e7.png)
