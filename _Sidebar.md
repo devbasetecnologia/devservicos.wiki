@@ -19,20 +19,22 @@
 [Filiais e Regiões](https://github.com/devbasetecnologia/devservicos/wiki/Filiais-e-Regiões)  
 [Places](https://github.com/devbasetecnologia/devservicos/wiki/PLACES)  
 [Tipos de Documentos](https://github.com/devbasetecnologia/devservicos/wiki/Tipos-de-Documentos)  
+[Grupos](https://github.com/devbasetecnologia/devservicos/wiki/Grupos)  
+--[Feriados](https://github.com/devbasetecnologia/devservicos/wiki/Feriados-(-Cadastro-e-configura%C3%A7%C3%A3o-))  
+--[CEPs Não atendidos](https://github.com/devbasetecnologia/devservicos/wiki/CEPs-N%C3%A3o-Atendidos-(-Cadastro-))  
+
 ***--[Tipos](https://github.com/devbasetecnologia/devservicos/wiki/Tipos-de-ve%C3%ADculos)  
 ***--[Agrupamentos](https://github.com/devbasetecnologia/devservicos/wiki/Agrupamento-de-ve%C3%ADculos)  
 ***[**Entregas**](https://github.com/devbasetecnologia/devservicos/wiki/Entregas)  
 ***--[Categoria Mercadoria](https://github.com/devbasetecnologia/devservicos/wiki/Categoria-Mercadoria)  
 ***--[Horários Entrega](https://github.com/devbasetecnologia/devservicos/wiki/Hor%C3%A1rios-de-entrega)  
---[Feriados](https://github.com/devbasetecnologia/devservicos/wiki/Feriados-(-Cadastro-e-configura%C3%A7%C3%A3o-))  
---[CEPs Não atendidos](https://github.com/devbasetecnologia/devservicos/wiki/CEPs-N%C3%A3o-Atendidos-(-Cadastro-))  
 ***--[Simulação de Entregas](https://github.com/devbasetecnologia/devservicos/wiki/Simula%C3%A7%C3%A3o-de-entregas-sem-login)  
+
 
 - [**Profissionais**](https://github.com/devbasetecnologia/devservicos/wiki/Profissionais)    
 [Consulta de Documentos](https://github.com/devbasetecnologia/devservicos/wiki/Consulta-de-Documentos)  
 [Documentos em aprovação](https://github.com/devbasetecnologia/devservicos/wiki/Documentos-em-Aprova%C3%A7%C3%A3o)  
 [Veículos em aprovação](https://github.com/devbasetecnologia/devservicos/wiki/Ve%C3%ADculos-em-Aprova%C3%A7%C3%A3o)  
-[Grupos](https://github.com/devbasetecnologia/devservicos/wiki/Grupos)  
 [Financeiro Prestadores](https://github.com/devbasetecnologia/devservicos/wiki/Financeiro-Prestadores)  
 [Premiação](https://github.com/devbasetecnologia/devservicos/wiki/Premia%C3%A7%C3%A3o)  
 [**Punição**](https://github.com/devbasetecnologia/devservicos/wiki/Puni%C3%A7%C3%A3o)  
@@ -40,6 +42,7 @@
 --[Configuração Suspensões](https://github.com/devbasetecnologia/devservicos/wiki/Configura%C3%A7%C3%A3o-Suspens%C3%B5es)  
 --[Suspensões](https://github.com/devbasetecnologia/devservicos/wiki/Suspens%C3%B5es)  
 --[Histórico Pontuação](https://github.com/devbasetecnologia/devservicos/wiki/Hist%C3%B3rico-Pontua%C3%A7%C3%A3o)  
+
 
 - [**Clientes**](https://github.com/devbasetecnologia/devservicos/wiki/Clientes)  
 [Vincular Serviço Cliente](https://github.com/devbasetecnologia/devservicos/wiki/Vincular-Servi%C3%A7o-X-Cliente)  
