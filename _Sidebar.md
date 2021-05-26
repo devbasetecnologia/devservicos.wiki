@@ -17,7 +17,7 @@
 [Meus Dados](https://github.com/devbasetecnologia/devservicos/wiki/Meus-Dados)  
 [Administradores](https://github.com/devbasetecnologia/devservicos/wiki/Administradores)  
 [Filiais e Regiões](https://github.com/devbasetecnologia/devservicos/wiki/Filiais-e-Regiões)  
-[PLACES](https://github.com/devbasetecnologia/devservicos/wiki/PLACES)  
+[Places](https://github.com/devbasetecnologia/devservicos/wiki/PLACES)  
 [Tipos de Documentos](https://github.com/devbasetecnologia/devservicos/wiki/Tipos-de-Documentos)  
 [Veículos](https://github.com/devbasetecnologia/devservicos/wiki/Veículos)      
 --[Tipos](https://github.com/devbasetecnologia/devservicos/wiki/Tipos-de-ve%C3%ADculos)  
