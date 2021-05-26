@@ -12,7 +12,10 @@ Na tela de grupos poderão ser criados/excluídos/alterados “Grupos” de pres
 ## **Tela para criar os Grupos** 
 Acesse o Menu "Prestadores > Grupos", para criar os grupos específicos.
 
-<img src="./.attachments/image-49a0ab83-343e-4c57-a886-de19d3f7afe5.png" width="200">
+<img src="./.attachments/image-49a0ab83-343e-4c57-a886-de19d3f7afe5.png" width="200">  
+
+
+![image](https://user-images.githubusercontent.com/73498763/119721857-02dba480-be42-11eb-99e1-bdba521a43e4.png)
 
 **Gravar Grupo**
 
