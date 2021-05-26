@@ -20,8 +20,8 @@
 [Places](https://github.com/devbasetecnologia/devservicos/wiki/PLACES)  
 [Tipos de Documentos](https://github.com/devbasetecnologia/devservicos/wiki/Tipos-de-Documentos)  
 [Grupos](https://github.com/devbasetecnologia/devservicos/wiki/Grupos)  
---[Feriados](https://github.com/devbasetecnologia/devservicos/wiki/Feriados-(-Cadastro-e-configura%C3%A7%C3%A3o-))  
---[CEPs Não atendidos](https://github.com/devbasetecnologia/devservicos/wiki/CEPs-N%C3%A3o-Atendidos-(-Cadastro-))  
+[Feriados](https://github.com/devbasetecnologia/devservicos/wiki/Feriados-(-Cadastro-e-configura%C3%A7%C3%A3o-))  
+[CEPs Não atendidos](https://github.com/devbasetecnologia/devservicos/wiki/CEPs-N%C3%A3o-Atendidos-(-Cadastro-))  
 
 ***--[Tipos](https://github.com/devbasetecnologia/devservicos/wiki/Tipos-de-ve%C3%ADculos)  
 ***--[Agrupamentos](https://github.com/devbasetecnologia/devservicos/wiki/Agrupamento-de-ve%C3%ADculos)  
