@@ -3,13 +3,13 @@
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/qLFWw6k67YU)
 
 
-- **Atenção: Menu - "Cadastro > Entregas > Feriados"**
+- **Atenção: Menu - "Cadastro > Feriados"**
 
 # **Cadastro e alteração de feriados**
 
 O sistema permite que sejam cadastrados feriados (nacionais e regionais), assim como configurar e alterar os feriados já cadastrados se precisar.
 
-Para acessar essa tela, vá em "Cadastro > Entregas > Feriados". 
+Para acessar essa tela, vá em "Cadastro > Feriados". 
 
 <img src="./.attachments/image-82343101-9663-4def-9ebf-2675f189f24a.png" width="200">
 
