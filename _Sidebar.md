@@ -34,7 +34,7 @@
 - [**Profissionais**](https://github.com/devbasetecnologia/devservicos/wiki/Profissionais)    
 [Listar](https://github.com/devbasetecnologia/devservicos/wiki/Listar)     
 [Consulta de Documentos](https://github.com/devbasetecnologia/devservicos/wiki/Consulta-de-Documentos)  
-[Dococumento em aprovação](https://github.com/devbasetecnologia/devservicos/wiki/Documentos-em-Aprova%C3%A7%C3%A3o)  
+[Documento em aprovação](https://github.com/devbasetecnologia/devservicos/wiki/Documentos-em-Aprova%C3%A7%C3%A3o)  
 [Serviço em aprovação](https://github.com/devbasetecnologia/devservicos/wiki/Ve%C3%ADculos-em-Aprova%C3%A7%C3%A3o)  
 [Financeiro Prestadores](https://github.com/devbasetecnologia/devservicos/wiki/Financeiro-Prestadores)  
 [Premiação](https://github.com/devbasetecnologia/devservicos/wiki/Premia%C3%A7%C3%A3o)  
