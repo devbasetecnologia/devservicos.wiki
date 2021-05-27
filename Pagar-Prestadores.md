@@ -21,7 +21,7 @@ Nesta tela é possível ver o valor necessário a pagar de cada Prestador, confo
 
 5- **Alterar Conta Bancária:** Procedimento para alterar algum dado da conta bancária já cadastrada.
 
-6- **Detalhe do Prestador:** Procedimento para verificar os Detalhes do Prestador antes de realizar o pagamento do mesmo, sem ter que sair para outro menu.
+6- **Detalhe do Prestador:** Procedimento para verificar os Detalhes do Prestador antes de realizar o pagamento do mesmo.
 
 7- **Histórico do Saldo:** Campo onde verificamos as Movimentações Financeiras do Profissional.
 
