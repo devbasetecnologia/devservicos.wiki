@@ -7,11 +7,12 @@ Nesta tela é possível ver o valor necessário a pagar de cada Prestador, confo
 ![image](https://user-images.githubusercontent.com/73498763/119883481-fb7dcf00-bf05-11eb-92f6-f286af9bbfb2.png)
 
 
-1 - 
-2 - 
-3 - 
-4 - 
-5 - 
-6 - 
-7 - 
-8 - 
+
+1- **Saldo EC BFPay:** 
+2- **Data Até:** A data final que o sistema utilizará para realizar o Pagamento do Prestador. 
+3- **Selecione Todos:** Flag para marcar todos os prestadores e realizar o procedimento para mais de um prestador ao mesmo tempo.
+4- **Pagar Prestador:** 
+5- **Alterar Conta Bancária:** Procedimento para Alterar algum dados da conta bancária já cadastrada.
+6- **Detalhe do Prestador:** Procedimento para verificar os Detalhes do Prestador antes de realizar o pagamento do mesmo, sem ter que sair para outro menu.
+7- **Histórico do Saldo:** Onde verificamos as Movimentações Financeiras do Profissional.
+
