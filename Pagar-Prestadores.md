@@ -16,7 +16,7 @@ Nesta tela é possível ver o valor necessário a pagar de cada Prestador, confo
 
 4- **Pagar Prestador:** Campo para realizar o Pagamento do Prestador, pode realizar o valor total ou parcial, apenas digite o valor no "Valor à Pagar" e depois clique em "Confirmar Saque" ou se quiser desistir da transação clique em "Cancelar".
 
-![image](https://user-images.githubusercontent.com/73498763/119891415-51a34000-bf0f-11eb-8ff6-ea7feaa84349.png)
+![image](https://user-images.githubusercontent.com/73498763/119894130-9a102d00-bf12-11eb-8c0b-e5cebf91af0c.png)
 
 
 5- **Alterar Conta Bancária:** Procedimento para alterar algum dado da conta bancária já cadastrada.
