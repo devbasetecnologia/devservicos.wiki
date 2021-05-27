@@ -35,7 +35,7 @@
 [Listar](https://github.com/devbasetecnologia/devservicos/wiki/Listar)     
 [Consulta de Documentos](https://github.com/devbasetecnologia/devservicos/wiki/Consulta-de-Documentos)  
 [Documento em aprovação](https://github.com/devbasetecnologia/devservicos/wiki/Documentos-em-Aprova%C3%A7%C3%A3o)  
-[Serviço em aprovação](https://github.com/devbasetecnologia/devservicos/wiki/Ve%C3%ADculos-em-Aprova%C3%A7%C3%A3o)  
+[Serviço em aprovação](https://github.com/devbasetecnologia/devservicos/wiki/Servi%C3%A7os-em-Aprova%C3%A7%C3%A3o)  
 [Financeiro Prestadores](https://github.com/devbasetecnologia/devservicos/wiki/Financeiro-Prestadores)  
 [Premiação](https://github.com/devbasetecnologia/devservicos/wiki/Premia%C3%A7%C3%A3o)  
 [**Punição**](https://github.com/devbasetecnologia/devservicos/wiki/Puni%C3%A7%C3%A3o)  
