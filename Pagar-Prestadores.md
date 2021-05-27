@@ -5,3 +5,13 @@ Nesta tela é possível ver o valor necessário a pagar de cada Prestador, confo
 
 
 ![image](https://user-images.githubusercontent.com/73498763/119883481-fb7dcf00-bf05-11eb-92f6-f286af9bbfb2.png)
+
+
+1 - 
+2 - 
+3 - 
+4 - 
+5 - 
+6 - 
+7 - 
+8 - 
