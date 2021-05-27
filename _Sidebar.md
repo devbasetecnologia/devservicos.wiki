@@ -9,7 +9,6 @@
 [GPS - Calibrar](https://github.com/devbasetecnologia/devservicos/wiki/GPS-_-Melhorar-Sinal-e-Calibrar-B%C3%BAssola)  
 [Permissão para o app acessar o local do dispositivo](https://github.com/devbasetecnologia/devservicos/wiki/Permiss%C3%A3o-para-o-app-acessar-o-local-do-dispositivo)  
 
-- [**Menu Emergência**](https://github.com/devbasetecnologia/devservicos/wiki/Menu-Emerg%C3%AAncia)  
 
 - [**DashBoards**](https://github.com/devbasetecnologia/devservicos/wiki/Dashboards)  
 
@@ -29,6 +28,7 @@
 ***--[Categoria Mercadoria](https://github.com/devbasetecnologia/devservicos/wiki/Categoria-Mercadoria)  
 ***--[Horários Entrega](https://github.com/devbasetecnologia/devservicos/wiki/Hor%C3%A1rios-de-entrega)  
 ***--[Simulação de Entregas](https://github.com/devbasetecnologia/devservicos/wiki/Simula%C3%A7%C3%A3o-de-entregas-sem-login)  
+***--[**Menu Emergência**](https://github.com/devbasetecnologia/devservicos/wiki/Menu-Emerg%C3%AAncia)  
 
 
 - [**Profissionais**](https://github.com/devbasetecnologia/devservicos/wiki/Profissionais)    
