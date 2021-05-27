@@ -14,7 +14,7 @@ Nesta tela é possível ver o valor necessário a pagar de cada Prestador, confo
 
 3- **Selecione Todos:** Flag para marcar todos os prestadores e realizar o procedimento para mais de um prestador ao mesmo tempo.
 
-4- **Pagar Prestador:** 
+4- **Pagar Prestador:** Campo para realizar o Pagamento do Prestador, pode realizar o valor total ou parcial, apenas digite o valor no "Valor à Pagar" e depois clique em "Confirmar Saque" ou se quiser desistir da transação em "Cancelar".
 
 ![image](https://user-images.githubusercontent.com/73498763/119891415-51a34000-bf0f-11eb-8ff6-ea7feaa84349.png)
 
