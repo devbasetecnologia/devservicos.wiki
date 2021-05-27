@@ -19,7 +19,7 @@ Nesta tela é possível ver o valor necessário a pagar de cada Prestador, confo
 ![image](https://user-images.githubusercontent.com/73498763/119891415-51a34000-bf0f-11eb-8ff6-ea7feaa84349.png)
 
 
-5- **Alterar Conta Bancária:** Procedimento para Alterar algum dados da conta bancária já cadastrada.
+5- **Alterar Conta Bancária:** Procedimento para alterar algum dado da conta bancária já cadastrada.
 
 6- **Detalhe do Prestador:** Procedimento para verificar os Detalhes do Prestador antes de realizar o pagamento do mesmo, sem ter que sair para outro menu.
 
