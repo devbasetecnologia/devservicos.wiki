@@ -2,7 +2,7 @@
 
 - **Atenção: Menu - "Profissionais > Serviço em Aprovação"**
 
-# **Serviço em Aprovação**
+# **Serviços em Aprovação**
 
 ![image](https://user-images.githubusercontent.com/73498763/119868757-d719f680-bef5-11eb-9f2c-723e0ba9dc8c.png)  
 
