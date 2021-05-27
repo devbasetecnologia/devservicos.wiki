@@ -23,5 +23,5 @@ Nesta tela é possível ver o valor necessário a pagar de cada Prestador, confo
 
 6- **Detalhe do Prestador:** Procedimento para verificar os Detalhes do Prestador antes de realizar o pagamento do mesmo, sem ter que sair para outro menu.
 
-7- **Histórico do Saldo:** Onde verificamos as Movimentações Financeiras do Profissional.
+7- **Histórico do Saldo:** Campo onde verificamos as Movimentações Financeiras do Profissional.
 
