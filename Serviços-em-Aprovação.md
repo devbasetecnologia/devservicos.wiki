@@ -4,7 +4,8 @@
 
 # **Serviço em Aprovação**
 
-![image](https://user-images.githubusercontent.com/73498763/119868428-67a40700-bef5-11eb-8b46-d97be259215f.png)
+![image](https://user-images.githubusercontent.com/73498763/119868757-d719f680-bef5-11eb-9f2c-723e0ba9dc8c.png)  
+
 
 1 - Aprovar: Ao clicar no botão Aprovar o Serviço em questão será aprovado sem ter que entrar na tela de Detalhes.
 
