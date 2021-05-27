@@ -37,8 +37,8 @@
 [Documento em aprovação](https://github.com/devbasetecnologia/devservicos/wiki/Documentos-em-Aprova%C3%A7%C3%A3o)  
 [Serviço em aprovação](https://github.com/devbasetecnologia/devservicos/wiki/Servi%C3%A7os-em-Aprova%C3%A7%C3%A3o)  
 [Financeiro Prestadores](https://github.com/devbasetecnologia/devservicos/wiki/Financeiro-Prestadores)  
---[Pagar Prestadores]
---[Pagar Pedidos Retirada]
+--[Pagar Prestadores]    
+--[Pagar Pedidos Retirada]    
 [Premiação](https://github.com/devbasetecnologia/devservicos/wiki/Premia%C3%A7%C3%A3o)  
 [**Punição**](https://github.com/devbasetecnologia/devservicos/wiki/Puni%C3%A7%C3%A3o)  
 --[Configuração Pontuação](https://github.com/devbasetecnologia/devservicos/wiki/Configura%C3%A7%C3%A3o-Pontua%C3%A7%C3%A3o)    
