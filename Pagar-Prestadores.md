@@ -8,9 +8,9 @@ Nesta tela é possível ver o valor necessário a pagar de cada Prestador, confo
 
 
 
-1- **Saldo EC BFPay:** 
+1- **Saldo EC BFPay:** É o Saldo do Estabelecimento Comercial BFPay que está disponível no momento.
 
-2- **Data Até:** A data final que o sistema utilizará para realizar o Pagamento do Prestador. 
+2- **Data Até:** A data final que o sistema utilizará para realizar o pagamento do prestador. 
 
 3- **Selecione Todos:** Flag para marcar todos os prestadores e realizar o procedimento para mais de um prestador ao mesmo tempo.
 
