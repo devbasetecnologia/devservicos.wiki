@@ -19,7 +19,7 @@ Nesta tela é possível ver o valor necessário a pagar de cada Prestador, confo
 ![image](https://user-images.githubusercontent.com/73498763/119894130-9a102d00-bf12-11eb-8c0b-e5cebf91af0c.png)
 
 
-5- **Alterar Conta Bancária:** Procedimento para alterar a conta bancária apenas para esta transação, não alterando a conta principal no Cadastro do Prestador. Caso queira alterar permanentemente realize a alteração no Cadastro do Prestador.
+5- **Alterar Conta Bancária:** Procedimento para alterar a conta bancária apenas para esta transação, não alterando a conta principal no Cadastro do Prestador. Caso queira alterar permanentemente realize a alteração dentro do Cadastro do Prestador.
 
 6- **Detalhe do Prestador:** Procedimento para verificar os Detalhes do Prestador antes de realizar o pagamento do mesmo.
 
