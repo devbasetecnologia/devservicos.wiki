@@ -18,7 +18,7 @@ Nesta tela é possível ver o valor que o Prestador Solicitou diretamente pelo a
 
 **4**- **Até**: Seleção da Data final a ser considerada para realizar os Pedidos de Retirada dos Profissionais.
 
-**5**- **Saldo EC**: É o Saldo Atual do Estabelecimento Comercial que está disponível no momento.
+**5**- **Saldo EC**: É o Saldo Bancário Atual do Estabelecimento Comercial que está disponível no momento.
 
 
 
