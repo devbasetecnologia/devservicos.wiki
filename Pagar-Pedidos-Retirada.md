@@ -8,7 +8,7 @@ Nesta tela é possível ver o valor que o Prestador Solicitou diretamente pelo a
 
 **1** - **Selecione Todos:**  Opção para Marcar todos os Prestadores que solicitaram retirada e realizar o pagamento de múltiplos prestadores ao mesmo tempo. Para esta função no fim da tela tem um botão "Pagar Valor Solicitado".  
 
-![image](https://user-images.githubusercontent.com/73498763/121366143-9f587900-c90f-11eb-9150-e8b994648ba9.png)
+![image](https://user-images.githubusercontent.com/73498763/121375337-0af21480-c917-11eb-8e0e-87f37a08747b.png)
 
 ****OBS:** Ao clicar em pagar, o sistema enviará uma TED para a conta bancária do prestador, saindo do saldo da sua conta DevBase-BFPay. Antes de confirmar verifique se todos os dados estão corretos, pois esta ação não poderá ser desfeita!**
 
@@ -29,7 +29,7 @@ Para Solicitar Retirada de Saldo Pelo App do Prestador é em Menu Financeiro>
 ![image](https://user-images.githubusercontent.com/73498763/121369082-efd0d600-c911-11eb-9861-9cbc4acf7832.png)
 
 
-**Receberá um aleta no app**  
+**O Prestador Receberá um Aleta no App**  
 
 ![image](https://user-images.githubusercontent.com/73498763/121369817-91f0be00-c912-11eb-8acb-c4b111140063.png)  
 
