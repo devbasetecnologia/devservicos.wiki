@@ -10,7 +10,7 @@ Nesta tela é possível ver o valor que o Prestador Solicitou diretamente pelo a
 
 ![image](https://user-images.githubusercontent.com/73498763/121375337-0af21480-c917-11eb-8e0e-87f37a08747b.png)
 
-****OBS:** Ao clicar em pagar, o sistema enviará uma TED para a conta bancária do prestador, saindo do saldo da sua conta DevBase-BFPay. Antes de confirmar verifique se todos os dados estão corretos, pois esta ação não poderá ser desfeita!**
+****OBS:** Ao clicar em pagar, o sistema enviará uma TED para a conta bancária do prestador, saindo do saldo da sua conta DevBase. Antes de confirmar verifique se todos os dados estão corretos, pois esta ação não poderá ser desfeita!**
 
 **2**- **Exibir Histórico**:  Flag para exibir histórico dos Pedidos Retirada.
 
