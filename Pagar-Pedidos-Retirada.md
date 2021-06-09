@@ -24,7 +24,7 @@ Nesta tela é possível ver o valor que o Prestador Solicitou diretamente pelo a
 
 # **Pedido Retirada Saldo Via App Prestador**.  
 
-Para Solicitar Retirada de Saldo Pelo App do Prestador é em Menu Financeiro>.
+Para Solicitar Retirada de Saldo Pelo App do Prestador é em Menu Financeiro> Solicitar Retirada de Saldo>.
 
 ![image](https://user-images.githubusercontent.com/73498763/121369082-efd0d600-c911-11eb-9861-9cbc4acf7832.png)
 
