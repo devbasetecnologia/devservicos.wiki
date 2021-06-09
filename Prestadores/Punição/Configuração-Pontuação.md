@@ -16,7 +16,8 @@ Nessa tela é possivel configurar a quantidade de pontos que cada prestador rece
 
 Acesse o Menu: "Profissionais> Punição > Configuração Pontuação"
 
-<img src="./.attachments/image-7067c7e1-1d35-42d8-a460-42631813c3dd.png" width="200">
+![image](https://user-images.githubusercontent.com/73498763/121429310-2415b800-c94d-11eb-9573-91f6050345be.png)  
+
 
 Após acessar esse menu, será apresentada a tela "Gravar Configuração da Pontuação", conforme imagem abaixo:
 
