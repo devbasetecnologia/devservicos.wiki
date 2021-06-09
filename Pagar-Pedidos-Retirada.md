@@ -10,7 +10,7 @@ Nesta tela é possível ver o valor que o Prestador Solicitou diretamente pelo a
 
 ![image](https://user-images.githubusercontent.com/73498763/121375337-0af21480-c917-11eb-8e0e-87f37a08747b.png)
 
-****OBS:** Ao clicar em pagar, o sistema enviará uma TED para a conta bancária do prestador, saindo do saldo da sua conta DevBase. Antes de confirmar verifique se todos os dados estão corretos, pois esta ação não poderá ser desfeita!**
+****OBS:** Ao clicar no Botão "Pagar Valor Solicitado", o sistema enviará uma (transferência)TED para a conta bancária do prestador, saindo do saldo da sua conta do Gateway de Pagamento ativo em sua Plataforma. Antes de confirmar verifique se todos os dados estão corretos, pois esta ação não poderá ser desfeita!**
 
 **2**- **Exibir Histórico**:  Flag para exibir histórico dos Pedidos Retirada.
 
@@ -39,8 +39,9 @@ Para Solicitar Retirada de Saldo Pelo App do Prestador é em Menu Financeiro> So
 
 ![image](https://user-images.githubusercontent.com/73498763/121370720-53a7ce80-c913-11eb-859f-0f3be0742074.png)  
 
+**O Administrador (plataforma) receberá no Central de Alertas de Notificação um Alerta como este abaixo.**  
 
-
+![image](https://user-images.githubusercontent.com/73498763/121378251-67eeca00-c919-11eb-81f2-07a76e1882bf.png)
 
 
 
