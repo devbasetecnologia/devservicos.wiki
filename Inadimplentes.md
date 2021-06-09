@@ -1,4 +1,3 @@
-.
 
 Esta tela de Menu Profissionais> Inadimplentes> Serve para alertar a plataforma dos prestadores que estão com débitos com a plataforma.
 
