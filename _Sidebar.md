@@ -39,7 +39,7 @@
 [Financeiro Prestadores](https://github.com/devbasetecnologia/devservicos/wiki/Financeiro-Prestadores)  
 --[Pagar Prestadores](https://github.com/devbasetecnologia/devservicos/wiki/Pagar-Prestadores)  
 --[Pagar Pedidos Retirada](https://github.com/devbasetecnologia/devservicos/wiki/Pagar-Pedidos-Retirada)  
-[**Inadimplentes**]  
+[**Inadimplentes**] (https://github.com/devbasetecnologia/devservicos/wiki/Inadimplentes)  
 [**Premiação**](https://github.com/devbasetecnologia/devservicos/wiki/Premia%C3%A7%C3%A3o)  
 [**Punição**](https://github.com/devbasetecnologia/devservicos/wiki/Puni%C3%A7%C3%A3o)  
 --[Configuração Pontuação](https://github.com/devbasetecnologia/devservicos/wiki/Configura%C3%A7%C3%A3o-Pontua%C3%A7%C3%A3o)    
