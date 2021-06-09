@@ -3,15 +3,16 @@ Nesta tela é possível ver o valor necessário a pagar de cada Prestador, confo
 
 ![image](https://user-images.githubusercontent.com/73498763/121360991-438bf100-c90b-11eb-8f5b-60100954f8b9.png)  
 
-1 - Selecione Todos: Opção para Marcar todos os Prestadores que solicitaram retirada e realizar o pagamento de múltiplos prestadores ao mesmo tempo. Para esta função no fim da tela tem um botão "Pagar Valor Solicitado"...OBS: Ao clicar em pagar, o sistema enviará uma TED para a conta bancária do prestador, saindo do saldo da sua conta DevBase-BFPay. Antes de confirmar verifique se todos os dados estão corretos, pois esta ação não poderá ser desfeita!
+**1** - **Selecione Todos:**  Opção para Marcar todos os Prestadores que solicitaram retirada e realizar o pagamento de múltiplos prestadores ao mesmo tempo. Para esta função no fim da tela tem um botão "Pagar Valor Solicitado".  
+OBS: Ao clicar em pagar, o sistema enviará uma TED para a conta bancária do prestador, saindo do saldo da sua conta DevBase-BFPay. Antes de confirmar verifique se todos os dados estão corretos, pois esta ação não poderá ser desfeita!
 
-2 - 
+**2**- **Exibir Histórico**:  
 
-3 - 
+**3**- **De**:  Seleção da Data inicial a ser considerada para realizar os Pedidos de Retirada dos Profissionais.
 
-4 - 
+**4**- **Até**: Seleção da Data final a ser considerada para realizar os Pedidos de Retirada dos Profissionais.
 
-5 -  
+**5**- **Saldo EC BFPay**: É o Saldo Atual do Estabelecimento Comercial BFPay que está disponível no momento.
 
 
 
