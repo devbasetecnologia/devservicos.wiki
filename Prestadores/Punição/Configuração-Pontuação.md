@@ -14,7 +14,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/pk
 
 Nessa tela é possivel configurar a quantidade de pontos que cada prestador receberá, por cada solicitação que for direcionada para ele, baseado no status, ou seja, no tipo de atendimento que ele fez na solicitação (aceitou, não aceitou, cancelou, ou finalizou).
 
-Acesse o Menu: "Prestadores > Punição > Configuração Pontuação"
+Acesse o Menu: "Profissionais> Punição > Configuração Pontuação"
 
 <img src="./.attachments/image-7067c7e1-1d35-42d8-a460-42631813c3dd.png" width="200">
 
