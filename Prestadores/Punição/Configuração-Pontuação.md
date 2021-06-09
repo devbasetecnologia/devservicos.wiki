@@ -12,7 +12,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/pk
 
 # **Configuração Pontuação**
 
-Nessa tela é possivel configurar a quantidade de pontos que cada prestador receberá, por cada solicitação que for direcionada para ele, baseado no status, ou seja, no tipo de atendimento que ele fez na solicitação (aceitou, não aceitou, cancelou, ou finalizou).
+Nessa tela é possível configurar a quantidade de pontos que cada prestador receberá, por cada solicitação que for direcionada para ele, baseado no status, ou seja, no tipo de atendimento que ele fez na solicitação (aceitou, não aceitou, cancelou, ou finalizou).
 
 Acesse o Menu: "Profissionais> Punição > Configuração Pontuação"
 
@@ -83,7 +83,7 @@ Resumindo, dessa forma que está configurado, o prestador será punido quando "C
 # **Pontos do prestador**
 
 Dentro do detalhe do prestador, é possivel verificar a quantidade de pontos que ele possui, bem como alterar se necessário.
-Acesse o detalhe do prestador, no menu "Prestador > Listar > Ações (na linha do prestador desejado) > "Aprovar/Detalhe" (primeira opção)"
+Acesse o detalhe do prestador, no menu "Profissionais > Listar > Ações (na linha do prestador desejado) > "Aprovar/Detalhe" (primeira opção)"
 
 <img src="./.attachments/image-cb1c8393-2d8f-4a94-ad7f-1dcbc7a4041c.png">
 
@@ -116,7 +116,7 @@ Nessa tela, além da relação de pontos recebidos por cada solicitação, é po
 
 # **Configuração da Suspensão**
 
-Para configurar como serão realizadas as suspensões baseadas nas pontuações que foram explicadas acima, é necessário acessar o menu **"Prestadores > Punição > Configuração Suspensões"**.
+Para configurar como serão realizadas as suspensões baseadas nas pontuações que foram explicadas acima, é necessário acessar o menu **"Profissionais > Punição > Configuração Suspensões"**.
 Verifique as explicações sobre essa tela na nossa wiki especifica sobre [**Configuração Suspensões, ou clique aqui**](https://github.com/devbasetecnologia/devservicos/wiki/Configura%C3%A7%C3%A3o-Suspens%C3%B5es).
 
 .
