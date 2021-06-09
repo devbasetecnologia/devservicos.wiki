@@ -4,8 +4,7 @@
 Nesta tela é possível ver o valor necessário a pagar de cada Prestador, conforme filtrado no período selecionado. Para acessar esta tela basta ir no Menu Profissionais > Financeiro Prestadores > Pagar Prestadores.
 
 
-![image](https://user-images.githubusercontent.com/73498763/121414056-ac3f9180-c93c-11eb-8241-1ee8a8f49648.png)  
-
+![image](https://user-images.githubusercontent.com/73498763/121414481-0f312880-c93d-11eb-8375-7392416f83e2.png)  
 
 
 1- **Saldo EC BFPay:** É o Saldo do Estabelecimento Comercial BFPay que está disponível no momento.
