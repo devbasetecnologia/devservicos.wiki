@@ -34,6 +34,8 @@ Para Solicitar Retirada de Saldo Pelo App do Prestador é em Menu Financeiro> So
 ![image](https://user-images.githubusercontent.com/73498763/121369817-91f0be00-c912-11eb-8acb-c4b111140063.png)  
 
 
+# **Pedido Retirada Alertas Administrador**.  
+
 **O Administrador (plataforma) receberá um e-mail como este abaixo do Pedido de Retirada.**  
 
 
