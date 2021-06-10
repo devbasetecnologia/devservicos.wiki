@@ -48,6 +48,11 @@
 --[Histórico Pontuação](https://github.com/devbasetecnologia/devservicos/wiki/Hist%C3%B3rico-Pontua%C3%A7%C3%A3o)  
 
 
+- [**Solicitações**](https://github.com/devbasetecnologia/devservicos/wiki/Solicita%C3%A7%C3%B5es)  
+--[Profissionais](
+--[Novo Pedido](https://github.com/devbasetecnologia/devservicos/wiki/Inclus%C3%A3o-de-Solicita%C3%A7%C3%B5es-via-Painel-Adm)  
+
+
 - [**Clientes**](https://github.com/devbasetecnologia/devservicos/wiki/Clientes)  
 [Vincular Serviço Cliente](https://github.com/devbasetecnologia/devservicos/wiki/Vincular-Servi%C3%A7o-X-Cliente)  
 
