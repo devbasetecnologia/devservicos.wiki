@@ -12,7 +12,9 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/gC
 
 Para configurar como serão realizadas as suspensões baseadas nas pontuações, conforme explicadas no tópico [**Configuração Pontuação**](/Prestadores/Punição/Configuração-Pontuação), é necessário acessar o menu "Prestadores > Punição > Configuração Suspensões".
 
-<img src="./.attachments/image-12c9e114-2882-4637-bd9e-ee1df33f6c81.png" width="200">
+<img src="./.attachments/image-12c9e114-2882-4637-bd9e-ee1df33f6c81.png" width="200">  
+![image](https://user-images.githubusercontent.com/73498763/121562957-56c4bc80-c9f0-11eb-8917-a8d9fb7ec234.png)
+
 
 Após acessar esse menu, será apresentada a tela "Gravar Configuração de Suspensão", conforme imagem abaixo:
 
