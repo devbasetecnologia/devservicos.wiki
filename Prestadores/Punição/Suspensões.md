@@ -15,7 +15,9 @@ Para consultar ou suspender um prestador, acesse o menu "Prestadores > Punição
 
 Após acessar esse menu, será apresentada a tela "Gravar Suspensão", conforme imagem abaixo. Aqui é possível suspender um prestador manualmente.
 
-<img src="./.attachments/image-796408fa-4741-43e5-ac0d-0be388bdac8d.png">
+<img src="./.attachments/image-796408fa-4741-43e5-ac0d-0be388bdac8d.png">  
+
+![image](https://user-images.githubusercontent.com/73498763/121563767-1e71ae00-c9f1-11eb-95cc-432460c55907.png)
 
 
 1- **ID:** Número identificador, gerado automaticamente pelo sistema.
