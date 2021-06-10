@@ -9,7 +9,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/5L
 
 Através da tela "Suspensões", é possivel consultar os prestadores que estão suspensos na plataforma (por qualquer motivo), e também suspendê-los de forma "manual".
 
-Para consultar ou suspender um prestador, acesse o menu "Prestadores > Punição > Suspensões".
+Para consultar ou suspender um prestador, acesse o menu "Profissionais > Punição > Suspensões".
 
 ![image](https://user-images.githubusercontent.com/73498763/121563767-1e71ae00-c9f1-11eb-95cc-432460c55907.png)
 
