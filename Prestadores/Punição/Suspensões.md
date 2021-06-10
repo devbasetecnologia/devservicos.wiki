@@ -11,13 +11,13 @@ Através da tela "Suspensões", é possivel consultar os prestadores que estão 
 
 Para consultar ou suspender um prestador, acesse o menu "Prestadores > Punição > Suspensões".
 
-<img src="./.attachments/image-72499d37-15a2-46e2-8a98-de4380b39735.png" width="200">
+<img src="./.attachments/image-72499d37-15a2-46e2-8a98-de4380b39735.png" width="200">  ***
+![image](https://user-images.githubusercontent.com/73498763/121563767-1e71ae00-c9f1-11eb-95cc-432460c55907.png)
+
 
 Após acessar esse menu, será apresentada a tela "Gravar Suspensão", conforme imagem abaixo. Aqui é possível suspender um prestador manualmente.
 
 <img src="./.attachments/image-796408fa-4741-43e5-ac0d-0be388bdac8d.png">  
-
-![image](https://user-images.githubusercontent.com/73498763/121563767-1e71ae00-c9f1-11eb-95cc-432460c55907.png)
 
 
 1- **ID:** Número identificador, gerado automaticamente pelo sistema.
