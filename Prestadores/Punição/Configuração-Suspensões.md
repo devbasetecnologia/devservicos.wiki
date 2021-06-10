@@ -6,11 +6,11 @@
 Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/gCpCsvCojJ0)
 
 
-- **Atenção:** *antes de configurar as suspensões, recomendamos que primeiramente seja configurado as pontuações. Verifique a wiki  [**Configuração Pontuação**](/Prestadores/Punição/Configuração-Pontuação).*
+- **Atenção:** *antes de configurar as suspensões, recomendamos que primeiramente seja configurado as pontuações. Verifique a wiki  [**Configuração Pontuação**](/Profissionais/Punição/Configuração-Pontuação).*
 
 # **Configuração Suspensões**
 
-Para configurar como serão realizadas as suspensões baseadas nas pontuações, conforme explicadas no tópico [**Configuração Pontuação**](/Prestadores/Punição/Configuração-Pontuação), é necessário acessar o menu "Prestadores > Punição > Configuração Suspensões".
+Para configurar como serão realizadas as suspensões baseadas nas pontuações, conforme explicadas no tópico [**Configuração Pontuação**](/Profissionais/Punição/Configuração-Pontuação), é necessário acessar o menu "Profissionais > Punição > Configuração Suspensões".
 
 
 ![image](https://user-images.githubusercontent.com/73498763/121562957-56c4bc80-c9f0-11eb-8917-a8d9fb7ec234.png)
