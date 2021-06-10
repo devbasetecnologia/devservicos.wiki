@@ -10,9 +10,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/2S
 
 Essa tela apresenta o histórico de pontuação recebida por cada prestador, conforme configurado na tela de "Configuração de Pontuação", e explicado no tópico da nossa wiki [Configuração Pontuação](https://github.com/devbasetecnologia/devservicos/wiki/Configuração-Pontuação).
 
-Com as pontuações já configuradas, é possivel verificar o histórico de pontuação, através do menu: "Prestadores > Punição > Histórico Pontuação"
-
-<img src="./.attachments/image-145fa96e-bba0-448a-bf7d-b603587a6047.png" width="200">  
+Com as pontuações já configuradas, é possível verificar o histórico de pontuação, através do Menu: "Profissionais > Punição > Histórico Pontuação"
 
 ![image](https://user-images.githubusercontent.com/73498763/121565822-39ddb880-c9f3-11eb-9d39-4d0884b544b9.png)
 
