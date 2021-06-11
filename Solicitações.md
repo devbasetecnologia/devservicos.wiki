@@ -10,7 +10,7 @@ Neste Menu o Administrador consegue verificar todas as Solicitações dos Servi�
 
 **1 - De**: Data inicial para a consulta das solicitações.
 
-2 - Até: Data final para a consulta das solicitações.
+**2 - Até:** Data final para a consulta das solicitações.
 
 3 - Campos para seleção de Filtros: Nesses campos o administrador por realizar os filtros que achar necessário para um melhor gerenciamento da Plataforma e assim gerir melhor seu negócio.
 
