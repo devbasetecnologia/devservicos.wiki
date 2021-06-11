@@ -8,7 +8,7 @@ Neste Menu o Administrador consegue verificar todas as Solicitações dos Servi�
 ![image](https://user-images.githubusercontent.com/73498763/121701194-08bec000-caa7-11eb-96ed-316725c04054.png)  
 
 
-1 - De: Data inicial para a consulta das solicitações.
+**1 - De**: Data inicial para a consulta das solicitações.
 
 2 - Até: Data final para a consulta das solicitações.
 
