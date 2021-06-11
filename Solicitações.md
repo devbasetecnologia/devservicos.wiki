@@ -27,7 +27,6 @@ Detalhe - Campo onde o administrador analisa a solicitação e tem todos os deta
 
 ![image](https://user-images.githubusercontent.com/73498763/121743857-63244480-cad8-11eb-921d-e56f5cf2134b.png)  
 
-![image](https://user-images.githubusercontent.com/73498763/121743317-8e5a6400-cad7-11eb-846e-8c4180e4417a.png)  
-
+![image](https://user-images.githubusercontent.com/73498763/121743995-9a92f100-cad8-11eb-9c1a-ff1e0eaff0ce.png)  
 
 
