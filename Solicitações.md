@@ -31,4 +31,6 @@ Detalhe - Campo onde o administrador analisa a solicitação e tem todos os deta
 ![image](https://user-images.githubusercontent.com/73498763/121743995-9a92f100-cad8-11eb-9c1a-ff1e0eaff0ce.png)  
 
 
+1 - Número da Solicitação: Criada pelo sistema sequêncialmente.
 
+2 - Status Solicitação: Qual a situação que este serviço se encontra.
