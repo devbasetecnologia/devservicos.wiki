@@ -25,7 +25,7 @@ Detalhe - Campo onde o administrador analisa a solicitação e tem todos os deta
 **6 - Detalhe:** Abaixo segue o print da tela de Detalhe da Solicitação, nela contem todas as informações referentes a solicitação do Serviço Profissional executada.
 
 
-![image](https://user-images.githubusercontent.com/73498763/121743257-74208600-cad7-11eb-93ca-0e930162a70c.png)  
+![image](https://user-images.githubusercontent.com/73498763/121743857-63244480-cad8-11eb-921d-e56f5cf2134b.png)  
 
 ![image](https://user-images.githubusercontent.com/73498763/121743317-8e5a6400-cad7-11eb-846e-8c4180e4417a.png)  
 
