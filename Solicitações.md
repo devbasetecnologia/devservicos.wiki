@@ -12,17 +12,17 @@ Neste Menu o Administrador consegue verificar todas as Solicitações dos Servi�
 
 **2 - Até:** Data final para a consulta das solicitações.
 
-3 - Campos para seleção de Filtros: Nesses campos o administrador por realizar os filtros que achar necessário para um melhor gerenciamento da Plataforma e assim gerir melhor seu negócio.
+**3 - Campos para seleção de Filtros:** Nesses campos o administrador por realizar os filtros que achar necessário para um melhor gerenciamento da Plataforma e assim gerir melhor seu negócio.
 
-4 - Ações: No Botão Ações temos 3 opções;
+**4 - Ações:** No Botão Ações temos 3 opções;
 Cancelar - Campo que cancela a Solicitação.
 Excluir - Campo que exclui a Solicitação.
 Detalhe - Campo onde o administrador analisa a solicitação e tem todos os detalhes da mesma.
 
-5 - Exportar para Excel: Campo onde o sistema permite o administrador exportar os dados para uma planilha de Excel e obter mais informações das Solicitações.
+**5 - Exportar para Excel:** Campo onde o sistema permite o administrador exportar os dados para uma planilha de Excel e obter mais informações das Solicitações.
 
 
-6 - Detalhe: Abaixo segue o print da tela de Detalhe da Solicitação, nela contem todas as informações referentes a solicitação do Serviço Profissional executada.
+**6 - Detalhe:** Abaixo segue o print da tela de Detalhe da Solicitação, nela contem todas as informações referentes a solicitação do Serviço Profissional executada.
 
 
 ![image](https://user-images.githubusercontent.com/73498763/121743257-74208600-cad7-11eb-93ca-0e930162a70c.png)  
