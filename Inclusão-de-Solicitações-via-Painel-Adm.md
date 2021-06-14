@@ -32,8 +32,6 @@ Ao acessar a função, a primeira tela apresentada ao usuário é seguinte:
 ![image](https://user-images.githubusercontent.com/73498763/121941835-23529c80-cd26-11eb-8688-21618b6a5eca.png)  
 
 
-<img src="./.attachments/image-757f615e-5926-4de4-93b5-50a6fba30274.png">
-
 Nessa etapa, devem ser definidas as seguintes informações:
 
 - Empresa
@@ -61,7 +59,10 @@ Deve ser informado o cliente para o qual será direcionado a solicitação. Semp
 Por padrão, virá informado o endereço de origem que estiver cadastrado para o cliente selecionado. Porém, é possível informar outro endereço:
  
 
-<IMG  src="https://i.imgur.com/g6Iduts.gif" style="width: 768px;height: 289px"/>
+<IMG  src="https://i.imgur.com/g6Iduts.gif" style="width: 768px;height: 289px"/>   ******
+
+![Uo7m2wo](https://user-images.githubusercontent.com/73498763/121944325-ee941480-cd28-11eb-9559-503b3ddccf04.gif)
+
 
 Obs.: o endereço informado precisa ser validado pelo sistema, portanto, o botão **Confirmar** só fica disponível após o usuário escolher um endereço válido na lista retornada pelo serviço de mapas (conforme demonstrado na animação anterior)
 
