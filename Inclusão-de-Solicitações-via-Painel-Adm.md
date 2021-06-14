@@ -17,6 +17,9 @@ Para incluir uma solicitação, o caminho é:
 
 <B>Solicitações > Novo Pedido </b>
 
+![image](https://user-images.githubusercontent.com/73498763/121941835-23529c80-cd26-11eb-8688-21618b6a5eca.png)
+
+
 ![image](https://user-images.githubusercontent.com/73498763/121572930-0ef76280-c9fb-11eb-8d13-be962f62ebe5.png)
 
 
