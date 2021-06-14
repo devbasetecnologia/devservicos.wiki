@@ -2,7 +2,6 @@
     + [Empresa/Centro de Custo](#empresacentro-de-custo)
     + [Cliente](#cliente)
     + [Endereço de Origem](#endereço-de-origem)
-    + [Endereço de Destino](#endereço-de-destino)
     + [Agendamento](#agendamento)
 
 <h1><center><b>Inclusão de Solicitações - Painel Adm</b></center></h1>
@@ -65,13 +64,8 @@ Por padrão, virá informado o endereço de origem que estiver cadastrado para o
 
 Obs.: o endereço informado precisa ser validado pelo sistema, portanto, "o sinal verde" no final do campo só fica disponível após o usuário escolher um endereço válido na lista retornada pelo serviço de mapas (conforme demonstrado na animação acima)
 
-## Endereço de Destino
 
-Para Informar o(s) endereços(s) de destino , o procedimento é semelhante ao do endereço de origem, com a diferença de poderem ser informados vários endereços de destino, se assim desejado.
-
-<IMG  src="https://i.imgur.com/WxTgRZF.gif" style="width: 641px;height: 485px"/>
-
-### Agendamento
+## Agendamento
 
 Caso a intenção seja a criação de um agendamento, o usuário deve clicar no botão **Agendamento** e definir a data/hora desejados. Para maiores detalhes, consultar a [documentação específica](https://github.com/devbasetecnologia/devservicos/wiki/Agendamentos).
 
