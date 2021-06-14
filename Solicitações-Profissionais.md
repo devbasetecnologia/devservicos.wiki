@@ -5,6 +5,7 @@ Neste Menu o Administrador consegue verificar todas as Solicitações dos Servi�
 
 
 
-Profissionais  
+--[Profissionais](https://github.com/devbasetecnologia/devservicos/wiki/Solicita%C3%A7%C3%B5es)  
 
-Novo Pedido  
+
+--[Novo Pedido](https://github.com/devbasetecnologia/devservicos/wiki/Inclus%C3%A3o-de-Solicita%C3%A7%C3%B5es-via-Painel-Adm)  
