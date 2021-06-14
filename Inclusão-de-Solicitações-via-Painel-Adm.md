@@ -59,7 +59,6 @@ Deve ser informado o cliente para o qual será direcionado a solicitação. Semp
 Por padrão, virá informado o endereço de origem que estiver cadastrado para o cliente selecionado. Porém, é possível informar outro endereço:
  
 
-<IMG  src="https://i.imgur.com/g6Iduts.gif" style="width: 768px;height: 289px"/>   ******
 
 ![Uo7m2wo](https://user-images.githubusercontent.com/73498763/121944325-ee941480-cd28-11eb-9559-503b3ddccf04.gif)
 
