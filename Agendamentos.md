@@ -14,7 +14,7 @@ O que define que uma solicitação será um agendamento é a ação do usuário 
 
 Após o usuário clicar nesse botão, serão revelados na tela os campos de **Data e Hora** do agendamento:
 
-<img src="./.attachments/image-04302b4f-7d4a-4601-a3d8-403649675fa9.png">
+![image](https://user-images.githubusercontent.com/73498763/121953022-66ffd300-cd33-11eb-8dc8-f0cb30935c29.png)  
 
 # **Definir Prestadores**
 
