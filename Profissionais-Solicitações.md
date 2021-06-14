@@ -6,7 +6,7 @@
 
 **1 - Exportar para Excel:** Botão para Exportar para Excel as informações contidas na tela.
 
-**2 - De: **Filtro de Data Inicial.
+**2 - De:** Filtro de Data Inicial.
 
 **3 - Até:** Filtro de Data Final.
 
