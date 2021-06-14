@@ -17,8 +17,6 @@ Para incluir uma solicitação, o caminho é:
 
 <B>Solicitações > Novo Pedido </b>
 
-![image](https://user-images.githubusercontent.com/73498763/121941835-23529c80-cd26-11eb-8688-21618b6a5eca.png)
-
 
 ![image](https://user-images.githubusercontent.com/73498763/121572930-0ef76280-c9fb-11eb-8d13-be962f62ebe5.png)
 
@@ -30,6 +28,9 @@ A inclusão de pedidos pelo painel do administrador é um processo simples e int
 ##Etapa 1 - Empresa, cliente, centro de custo e endereços
 
 Ao acessar a função, a primeira tela apresentada ao usuário é seguinte:
+
+![image](https://user-images.githubusercontent.com/73498763/121941835-23529c80-cd26-11eb-8688-21618b6a5eca.png)  
+
 
 <img src="./.attachments/image-757f615e-5926-4de4-93b5-50a6fba30274.png">
 
