@@ -55,7 +55,7 @@ Essa campo só estará disponível no perfil de acesso **Master**.
 ### Cliente
 Deve ser informado o cliente para o qual será direcionado a solicitação. Sempre será sugerido o cliente padrão, mas caso seja escolhida alguma empresa, é possível também escolher algum cliente que tenha vínculo com aquela empresa. Neste caso, serão validados os limites mensais de *quantidade de solicitações/ limite de valor* deste ciente.
 
-### Endereço de Origem
+## Endereço de Origem
 Por padrão, virá informado o endereço de origem que estiver cadastrado para o cliente selecionado. Porém, é possível informar outro endereço:
  
 
@@ -63,9 +63,9 @@ Por padrão, virá informado o endereço de origem que estiver cadastrado para o
 ![Uo7m2wo](https://user-images.githubusercontent.com/73498763/121944325-ee941480-cd28-11eb-9559-503b3ddccf04.gif)
 
 
-Obs.: o endereço informado precisa ser validado pelo sistema, portanto, o botão **Confirmar** só fica disponível após o usuário escolher um endereço válido na lista retornada pelo serviço de mapas (conforme demonstrado na animação anterior)
+Obs.: o endereço informado precisa ser validado pelo sistema, portanto, "o sinal verde" no final do campo só fica disponível após o usuário escolher um endereço válido na lista retornada pelo serviço de mapas (conforme demonstrado na animação acima)
 
-### Endereço de Destino
+## Endereço de Destino
 
 Para Informar o(s) endereços(s) de destino , o procedimento é semelhante ao do endereço de origem, com a diferença de poderem ser informados vários endereços de destino, se assim desejado.
 
