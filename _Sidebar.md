@@ -48,8 +48,8 @@
 --[Histórico Pontuação](https://github.com/devbasetecnologia/devservicos/wiki/Hist%C3%B3rico-Pontua%C3%A7%C3%A3o)  
 
 
-- [**Solicitações**](https://github.com/devbasetecnologia/devservicos/wiki/Solicita%C3%A7%C3%B5es)  
---[Profissionais](https://github.com/devbasetecnologia/devservicos/wiki/Profissionais-Solicita%C3%A7%C3%B5es)  
+- [**Solicitações**](https://github.com/devbasetecnologia/devservicos/wiki/Profissionais-Solicita%C3%A7%C3%B5es)  
+--[Profissionais](https://github.com/devbasetecnologia/devservicos/wiki/Solicita%C3%A7%C3%B5es)  
 --[Novo Pedido](https://github.com/devbasetecnologia/devservicos/wiki/Inclus%C3%A3o-de-Solicita%C3%A7%C3%B5es-via-Painel-Adm)  
 
 
