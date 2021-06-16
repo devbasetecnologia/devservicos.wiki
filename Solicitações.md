@@ -12,7 +12,7 @@ Neste Menu Solicitações> Profissionais> o Administrador consegue verificar tod
 
 **2 - Até:** Data final para a consulta das solicitações.
 
-**3 - Campos para seleção de Filtros:** Nesses campos o administrador por realizar os filtros que achar necessário para um melhor gerenciamento da Plataforma e assim gerir melhor seu negócio.
+**3 - Campos para seleção de Filtros:** Nesses campos o administrador pode utilizar os filtros que achar necessário para um melhor gerenciamento da Plataforma e assim cuidar melhor seu negócio.
 
 **4 - Ações:** No Botão Ações temos 3 opções;
 Cancelar - Campo que cancela a Solicitação.
