@@ -53,14 +53,14 @@ Detalhe - Campo onde o administrador analisa a solicitação e tem todos os deta
 Status: Como esta a situação do pagamento.  
 Tp Pag: Tipo de Pagamento.  
 Descrição Pag.: Para qual finalidade foi o pagamento.  
-Order ID:  Número de autorização entre o Gateway de pagamento e a operadora do Cartão.
+Order ID:  Número de autorização entre o Gateway de pagamento e a operadora do Cartão.  
 Cód.CC:  
-Número Cartão:  os números  finais do cartão utilizado na transação.
-D/H Criação: Data e Hora da Criação da Solicitação.
-D/H Pag.:  Data e Hora da Criação do Pagamento.
-Tarifa Mínima:  Valor Mínimo a ser cobrado da Solicitação.
-Preço Base:  Valor que é somado ao tempo.
-Tempo:  Valor que é somado ao Preço base.
+Número Cartão:  os números  finais do cartão utilizado na transação.  
+D/H Criação: Data e Hora da Criação da Solicitação.  
+D/H Pag.:  Data e Hora da Criação do Pagamento.  
+Tarifa Mínima:  Valor Mínimo a ser cobrado da Solicitação.  
+Preço Base:  Valor que é somado ao tempo.  
+Tempo:  Valor que é somado ao Preço base.  
 Fator Dinâmica:  
 Desconto:  
 Valor Cliente:  
