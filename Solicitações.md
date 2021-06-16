@@ -61,16 +61,16 @@ D/H Pag.:  Data e Hora da Criação do Pagamento.
 Tarifa Mínima:  Valor Mínimo a ser cobrado da Solicitação.  
 Preço Base:  Valor que é somado ao tempo.  
 Tempo:  Valor que é somado ao Preço base.  
-Fator Dinâmica:  Campo cobrado se o fator dinâmico estiver configurado.
-Desconto: Valor de desconto se o cliente utilizou algum cupom.
-Valor Fixo Entre Cidades: Valor que será considerado quando ir de uma cidade para outra. (se no Serviços por Região estiver configurada).
-Valor Adicional Entre Cidades:  Valor que será considerado quando ir de uma cidade para outra. (se no Serviços por Região estiver configurada).
-Parada Adic.: Parada Adicional que será somada no Valor Cliente. 
-Valor Cliente:  Valor que o cliente irá pagar.
-Valor Prestador:  Valor que o prestador irá receber já com o desconto dos repasses da plataforma.
-Valor Plataforma:  Valor que a plataforma irá receber.
-Saldo Pendente:  Valor Pendente que o cliente tem de uma corrida anterior, é cobrado pelo sistema automaticamente na próxima solicitação realizada.
-Combinado: Se o campo estiver Sim, é uma Corrida Prestador (maçaneta) | Se o campo estiver Não, não é uma Corrida Prestador (maçaneta).
+Fator Dinâmica:  Campo cobrado se o fator dinâmico estiver configurado.  
+Desconto: Valor de desconto se o cliente utilizou algum cupom.  
+Valor Fixo Entre Cidades: Valor que será considerado quando ir de uma cidade para outra. (se no Serviços por Região estiver configurada).  
+Valor Adicional Entre Cidades:  Valor que será considerado quando ir de uma cidade para outra. (se no Serviços por Região estiver configurada).  
+Parada Adic.: Parada Adicional que será somada no Valor Cliente.  
+Valor Cliente:  Valor que o cliente irá pagar.  
+Valor Prestador:  Valor que o prestador irá receber já com o desconto dos repasses da plataforma.  
+Valor Plataforma:  Valor que a plataforma irá receber.  
+Saldo Pendente:  Valor Pendente que o cliente tem de uma corrida anterior, é cobrado pelo sistema automaticamente na próxima solicitação realizada.  
+Combinado: Se o campo estiver Sim, é uma Corrida Prestador (maçaneta) | Se o campo estiver Não, não é uma Corrida Prestador (maçaneta).  
 
 
 
