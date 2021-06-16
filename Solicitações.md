@@ -2,7 +2,7 @@
 # **Solicitações Serviços Profissionais** #
 
 
-Neste Menu o Administrador consegue verificar todas as Solicitações dos Serviços dos Profissionais, abaixo segue um print para mostrar cada função desta tela.
+Neste Menu Solicitações> Profissionais> o Administrador consegue verificar todas as Solicitações dos Serviços dos Profissionais, abaixo segue um print para mostrar cada função desta tela.
 
 
 ![image](https://user-images.githubusercontent.com/73498763/121701194-08bec000-caa7-11eb-96ed-316725c04054.png)  
