@@ -43,7 +43,7 @@ Detalhe - Campo onde o administrador analisa a solicitação e tem todos os deta
 
 **6 - Pagamento Histórico:** Os mesmos detalhes do pagamento item 5, existiram informações nestes campos caso o cliente tenha mudado de forma de pagamento ou tenha recalculo na solicitação.
 ex: no caso de cartão de crédito que tenha alterado o valor tanto para mais ou para menos eles ficaram aqui.  
-**(segue print ex. abaixo).  **
+**(Segue print ex. abaixo).**
 
 
 ![image](https://user-images.githubusercontent.com/73498763/122245017-bbbe5d80-ce9b-11eb-9655-8c20071e4873.png)
