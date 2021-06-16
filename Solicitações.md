@@ -31,18 +31,19 @@ Detalhe - Campo onde o administrador analisa a solicitação e tem todos os deta
 ![image](https://user-images.githubusercontent.com/73498763/121743995-9a92f100-cad8-11eb-9c1a-ff1e0eaff0ce.png)  
 
 
-1 - Número da Solicitação: Criada pelo sistema sequencialmente.
+**1 - Número da Solicitação:** Criada pelo sistema sequencialmente.
 
-2 - Status Solicitação: Qual a situação que este serviço se encontra.
+**2 - Status Solicitação:** Qual a situação que este serviço se encontra.
 
-3 - Tipo de Serviço: Campo que mostra o serviço escolhido pelo cliente.
+**3 - Tipo de Serviço:** Campo que mostra o serviço escolhido pelo cliente.
 
-4 - Histórico Status do Pedido: Cada passo que o pedido passou até 
+**4 - Histórico Status do Pedido:** Cada passo que o pedido passou até 
 
-5 - Pagamento: Detalhes de como foi realizado o pagamento, como status, tipo pagamento, descrição pagamento, Order ID (cartão de crédito), número do cartão, D/H Criação, Tarifa mínina, preço base, tempo, fator dinâmica, desconto, valor cliente, valor prestador, valor plataforma, saldo pendente, combinado (corrida prestador). 
+**5 - Pagamento:** Detalhes de como foi realizado o pagamento, como status, tipo pagamento, descrição pagamento, Order ID (cartão de crédito), número do cartão, D/H Criação, Tarifa mínina, preço base, tempo, fator dinâmica, desconto, valor cliente, valor prestador, valor plataforma, saldo pendente, combinado (corrida prestador). 
 
-6 - Pagamento Histórico: Os mesmos detalhes do pagamento item 5, existiram informações nestes campos caso o cliente tenha mudado de forma de pagamento ou tenha recalculo na solicitação.
-ex: no caso de cartão de crédito que tenha alterado o valor tanto para mais ou para menos eles ficaram aqui. (segue print ex. abaixo).  
+**6 - Pagamento Histórico:** Os mesmos detalhes do pagamento item 5, existiram informações nestes campos caso o cliente tenha mudado de forma de pagamento ou tenha recalculo na solicitação.
+ex: no caso de cartão de crédito que tenha alterado o valor tanto para mais ou para menos eles ficaram aqui. 
+**(segue print ex. abaixo).  **
 
 
 ![image](https://user-images.githubusercontent.com/73498763/122245017-bbbe5d80-ce9b-11eb-9655-8c20071e4873.png)
