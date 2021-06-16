@@ -50,28 +50,29 @@ Detalhe - Campo onde o administrador analisa a solicitação e tem todos os deta
 
 ![image](https://user-images.githubusercontent.com/73498763/122245017-bbbe5d80-ce9b-11eb-9655-8c20071e4873.png)
 
-Status: Como esta a situação do pagamento.
-Tp Pag: Tipo de Pagamento.
-Descrição Pag.: 
-Order ID: 
-Cód.CC:
+Status: Como esta a situação do pagamento.  
+Tp Pag: Tipo de Pagamento.  
+Descrição Pag.:   
+Order ID:   
+Cód.CC:  
 D/H Criação:
-D/H Pag.:
-Tarifa Mínima:
-Preço Base:
-Distância:
-Tempo:
-Valor Fixo entre Cidades:
-Valor adicional entre Cidades:
-Parada Adicional:
-Retirada Passageiro:
-Fator Dinâmica:
-Desconto:
-Valor Cliente:
-Valor Prestador:
-Valor Plataforma:
-Saldo Pendente:
-Combinado:
+D/H Pag.:  
+Tarifa Mínima:  
+Preço Base:  
+Distância:  
+Tempo:  
+Valor Fixo entre Cidades:  
+Valor adicional entre Cidades:  
+Parada Adicional:  
+Retirada Passageiro:  
+Fator Dinâmica:  
+Desconto:  
+Valor Cliente:  
+Valor Prestador:  
+Valor Plataforma:  
+Saldo Pendente:  
+Combinado:  
+
 
 
 
