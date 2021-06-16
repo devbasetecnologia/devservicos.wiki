@@ -39,7 +39,31 @@ Detalhe - Campo onde o administrador analisa a solicitação e tem todos os deta
 
 **4 - Histórico Status do Pedido:** Cada passo que o pedido passou até 
 
-**5 - Pagamento:** Detalhes de como foi realizado o pagamento, como status, tipo pagamento, descrição pagamento, Order ID (cartão de crédito), número do cartão, D/H Criação, Tarifa mínina, preço base, tempo, fator dinâmica, desconto, valor cliente, valor prestador, valor plataforma, saldo pendente, combinado (corrida prestador). 
+**5 - Pagamento:** Detalhes de como foi realizado o pagamento, como status, tipo pagamento, descrição pagamento, Order ID (cartão de crédito), número do cartão, D/H Criação, Tarifa mínima, preço base, tempo, fator dinâmica, desconto, valor cliente, valor prestador, valor plataforma, saldo pendente, combinado (corrida prestador). 
+
+Status: Como esta a situação do pagamento.
+Tp Pag: Tipo de Pagamento.
+Descrição Pag.: 
+Order ID: 
+Cód.CC:
+D/H Criação:
+D/H Pag.:
+Tarifa Mínima:
+Preço Base:
+Distância:
+Tempo:
+Valor Fixo entre Cidades:
+Valor adicional entre Cidades:
+Parada Adicional:
+Retirada Passageiro:
+Fator Dinâmica:
+Desconto:
+Valor Cliente:
+Valor Prestador:
+Valor Plataforma:
+Saldo Pendente:
+Combinado:
+
 
 **6 - Pagamento Histórico:** Os mesmos detalhes do pagamento item 5, haverá informações nestes campos caso o cliente tenha mudado de forma de pagamento, alterado a rota ou tenha recalculo na solicitação.
 *** no caso de cartão de crédito que tenha alterado o valor tanto para mais ou para menos eles aparecerão aqui.  
