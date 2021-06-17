@@ -130,5 +130,5 @@ Nesta mesma tela existe também uma grid que apresenta os *Pedidos em andamento*
 
 
 
-<h3>Avançar</h3>
-Quando estiver satisfeito com os dados informado, o usuário deve clicar no botão <b>Avançar</b> para confirmar esses dados e seguir para a próxima etapa.
+<h3>Criar Solicitação</h3>
+Quando estiver satisfeito com os dados informados, o usuário deve clicar no botão <b>Criar Solicitação</b> para confirmar sua solicitação de serviço profissional.
