@@ -50,7 +50,7 @@ Detalhe - Campo onde o administrador analisa a solicitação e tem todos os deta
 
 ![image](https://user-images.githubusercontent.com/73498763/122245017-bbbe5d80-ce9b-11eb-9655-8c20071e4873.png)
 
-**DETALHES DE CADA CAMPO DO PAGAMENTO**
+# **DETALHES DOS CAMPOS PAGAMENTO|PAGAMENTO HISTÓRICO** #
 
 **Status:** Como esta a situação do pagamento.
  
