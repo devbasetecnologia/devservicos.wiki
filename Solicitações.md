@@ -52,29 +52,31 @@ Detalhe - Campo onde o administrador analisa a solicitação e tem todos os deta
 
 # **DETALHES DOS CAMPOS PAGAMENTO|PAGAMENTO HISTÓRICO** #
 
+**ID:** Número de Identificação gerado automaticamente pelo sistema.
+
 **Status:** Como esta a situação do pagamento.
  
-**Tp Pag:** Tipo de Pagamento.  
+**Tp Pag:** Tipo de Pagamento (forma de pagamento).  
 
-**Descrição Pag.:** Para qual finalidade foi o pagamento.  
+**Descrição Pag.:** Para qual finalidade foi o pagamento. Ex: Solicitação.  
 
 **Order ID:** Número de autorização entre o Gateway de pagamento e a operadora do Cartão. 
  
-**Cód.CC:**  Código Conta Corrente.  
+**Cód.CC:** Código Conta Corrente.  
 
-**Número Cartão:**  os números  finais do cartão utilizado na transação.  
+**Número Cartão:** Números finais do cartão utilizado na transação.  
 
 **D/H Criação:** Data e Hora da Criação da Solicitação.  
 
-**D/H Pag.:**  Data e Hora da Criação do Pagamento.  
+**D/H Pag.:** Data e Hora da Criação do Pagamento.  
 
 **Tarifa Mínima:**  Valor Mínimo a ser cobrado da Solicitação.  
 
-**Preço Base:**  Valor que é somado ao tempo.  
+**Preço Base:** Valor que é somado ao tempo.  
 
 **Tempo:** Valor que é somado ao Preço base.  
 
-**Fator Dinâmica:**  Campo cobrado se o fator dinâmico estiver configurado.  
+**Fator Dinâmica:** Campo cobrado se o fator dinâmico estiver configurado.  
 
 **Desconto:** Valor de desconto se o cliente utilizou algum cupom.  
 
