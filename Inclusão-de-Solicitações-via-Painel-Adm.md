@@ -28,8 +28,7 @@ A inclusão de pedidos pelo painel do administrador é um processo simples e int
 
 Ao acessar a função, a primeira tela apresentada ao usuário é seguinte:
 
-![image](https://user-images.githubusercontent.com/73498763/121941835-23529c80-cd26-11eb-8688-21618b6a5eca.png)  
-
+![image](https://user-images.githubusercontent.com/73498763/122465513-92cac500-cf8e-11eb-9dc4-628dc9e01bd1.png) 
 
 Nessa etapa, devem ser definidas as seguintes informações:
 
@@ -54,6 +53,21 @@ Essa campo só estará disponível no perfil de acesso **Master**.
 ### Cliente
 Deve ser informado o cliente para o qual será direcionado a solicitação. Sempre será sugerido o cliente padrão, mas caso seja escolhida alguma empresa, é possível também escolher algum cliente que tenha vínculo com aquela empresa. Neste caso, serão validados os limites mensais de *quantidade de solicitações/ limite de valor* deste ciente.
 
+
+**## Escolha do serviço**
+
+Será apresentada uma relação dos serviços disponíveis para atender a solicitação. Essa lista leva em consideração os mesmo critérios que existem para as solicitações via app, como prestadores disponíveis, raio de atendimento, etc.
+
+
+
+![image](https://user-images.githubusercontent.com/73498763/122467258-b1ca5680-cf90-11eb-8e74-38a96bf84cbc.png)  
+
+**##Etapa 2 - Definição do(s) Prestadore(s)**
+
+Etapa disponível apenas para agendamentos. Para maiores detalhes, consultar a [documentação específica](/Agendamentos).
+
+
+
 ## Endereço que será realizado o Serviço
 
 Por padrão, virá informado o endereço de origem que estiver cadastrado para o cliente selecionado. Porém, é possível informar outro endereço:
@@ -73,24 +87,16 @@ Caso a intenção seja a criação de um agendamento, o usuário deve clicar no 
 <h3>Avançar</h3>
 Quando estiver satisfeito com os dados informado, o usuário deve clicar no botão <b>Avançar</b> para confirmar esses dados e seguir para a próxima etapa.
 
-##Etapa 2 - Escolha do serviço
-
-Será apresentada uma relação dos serviços disponíveis para atender a solicitação. Essa lista leva em consideração os mesmo critérios que existem para as solicitações via app, como prestadores disponíveis, raio de atendimento, etc.
 
 
 
-<img src="./.attachments/image-bffba5dc-ab32-4227-90f0-e9e8be341b8c.png">
 
-##Etapa 3 - Definição do(s) prestadore(s)
-
-Etapa disponível apenas para agendamentos. Para maiores detalhes, consultar a [documentação específica](/Agendamentos).
-
-##Etapa 4 - Forma de pagamento
+##Etapa 3 - Forma de pagamento
 Deve ser escolhida a forma de pagamento, porém essa etapa não será necessária caso o serviço seja **Faturado**.
 
 <img src="./.attachments/image-6f3ba1d1-2482-4477-9b43-43ad66c94286.png">
 
-##Etapa 5 - Finalização e acompanhamento dos pedidos
+##Etapa 4 - Finalização e acompanhamento dos pedidos
 Após a inclusão do pedido, será apresentada uma tela que exibe o número desta solicitação. Este número é um link, que pode ser clicado para navegar para o detalhe do pedido.
 
 Nesta mesma tela existe também uma grid que apresenta os *Pedidos em andamento*, que vai sendo atualizada automaticamente mostrando os pedidos incluídos e seus respectivos status. 
