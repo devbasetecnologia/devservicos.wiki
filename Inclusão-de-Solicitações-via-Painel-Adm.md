@@ -62,9 +62,7 @@ Será apresentada uma relação dos serviços disponíveis para atender a solici
 
 ![image](https://user-images.githubusercontent.com/73498763/122467258-b1ca5680-cf90-11eb-8e74-38a96bf84cbc.png)  
 
-**##Etapa 2 - Definição do(s) Prestadore(s)**
 
-Etapa disponível apenas para agendamentos. Para maiores detalhes, consultar a [documentação específica](/Agendamentos).
 
 
 
@@ -74,10 +72,17 @@ Por padrão, virá informado o endereço de origem que estiver cadastrado para o
 
 
 
-![Uo7m2wo](https://user-images.githubusercontent.com/73498763/121944325-ee941480-cd28-11eb-9559-503b3ddccf04.gif)
+![ClI8NQS4d8](https://user-images.githubusercontent.com/73498763/122468867-a2e4a380-cf92-11eb-9b3e-36626d9b187b.gif)
+
 
 
 Obs.: o endereço informado precisa ser validado pelo sistema, portanto, "o sinal verde" no final do campo só fica disponível após o usuário escolher um endereço válido na lista retornada pelo serviço de mapas (conforme demonstrado na animação acima)
+
+
+**##Etapa 2 - Definição do(s) Prestadore(s)**
+
+Etapa disponível apenas para agendamentos. Para maiores detalhes, consultar a [documentação específica](/Agendamentos).
+
 
 
 ## Agendamento
