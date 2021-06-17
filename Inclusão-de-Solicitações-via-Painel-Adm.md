@@ -66,10 +66,9 @@ Será apresentada uma relação dos serviços disponíveis para atender a solici
 
 
 
-## Endereço que será realizado o Serviço
+## Endereço que será realizado o Serviço:
 
-Por padrão, virá informado o endereço de origem que estiver cadastrado para o cliente selecionado. Porém, é possível informar outro endereço:
-
+Informe o endereço que deseja a realização do Serviço escolhido. 
 
 
 ![ClI8NQS4d8](https://user-images.githubusercontent.com/73498763/122468867-a2e4a380-cf92-11eb-9b3e-36626d9b187b.gif)
