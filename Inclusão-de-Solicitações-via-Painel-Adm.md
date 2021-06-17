@@ -110,19 +110,22 @@ Caso a intenção seja a criação de um agendamento, o usuário deve clicar no 
 ![image](https://user-images.githubusercontent.com/73498763/122470876-f5bf5a80-cf94-11eb-823a-11b27ad0ebc8.png)
 
 
-##Etapa 5 - Forma de pagamento
+##Etapa 5 - Forma de pagamento  
+
 Deve ser escolhida a forma de pagamento, porém essa etapa não será necessária caso o serviço seja **Faturado**.
 
 ![image](https://user-images.githubusercontent.com/73498763/122471269-6f574880-cf95-11eb-93bb-034019e37e7a.png)  
 
-##Etapa 6 - Finalização e Resumo
+
+##Etapa 6 - Finalização e Resumo  
+
 Após a inclusão do pedido, será apresentada uma tela que exibe o número desta solicitação. Este número é um link, que pode ser clicado para navegar para o detalhe do pedido.
 
 Nesta mesma tela existe também uma grid que apresenta os *Pedidos em andamento*, que vai sendo atualizada automaticamente mostrando os pedidos incluídos e seus respectivos status. 
 
-É também possível fazer a inclusão de um novo pedido, bastanto para isso clicar no botão de mesmo nome.
+É também possível fazer a inclusão de um novo pedido, bastante para isso clicar no botão de mesmo nome.
 
-<img src="./.attachments/image-f21891b0-0ceb-4082-9ced-bace72ba5365.png">
+![image](https://user-images.githubusercontent.com/73498763/122471433-ad546c80-cf95-11eb-8763-8230f5352e7b.png)  
 
 
 
