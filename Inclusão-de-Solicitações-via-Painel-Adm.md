@@ -68,14 +68,21 @@ Será apresentada uma relação dos serviços disponíveis para atender a solici
 
 ## Endereço que será realizado o Serviço:
 
-Informe o endereço que deseja a realização do Serviço escolhido. 
+Informe o endereço que deseja realizar o Serviço. 
 
 
 ![ClI8NQS4d8](https://user-images.githubusercontent.com/73498763/122468867-a2e4a380-cf92-11eb-9b3e-36626d9b187b.gif)
 
 
 
-Obs.: o endereço informado precisa ser validado pelo sistema, portanto, "o sinal verde" no final do campo só fica disponível após o usuário escolher um endereço válido na lista retornada pelo serviço de mapas (conforme demonstrado na animação acima)
+Obs.: o endereço informado precisa ser validado pelo sistema, portanto, "o sinal verde" no final do campo só fica disponível após o usuário escolher um endereço válido na lista retornada pelo serviço de mapas (conforme demonstrado na animação acima).
+
+
+## Tempo Estimado:
+
+![image](https://user-images.githubusercontent.com/73498763/122469829-c1976a00-cf93-11eb-9355-10f4be7cdeea.png)
+
+Selecione a atividade desejada ou a opção Outros onde poderá informar o tempo estimado para a realização do serviço que desejar.
 
 
 **##Etapa 2 - Definição do(s) Prestadore(s)**
