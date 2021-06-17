@@ -80,9 +80,11 @@ Obs.: o endereço informado precisa ser validado pelo sistema, portanto, "o sina
 
 ## Tempo Estimado:
 
+Selecione a atividade desejada ou a opção Outros onde poderá informar o tempo estimado para a realização do serviço que desejar.
+
+
 ![image](https://user-images.githubusercontent.com/73498763/122469829-c1976a00-cf93-11eb-9355-10f4be7cdeea.png)
 
-Selecione a atividade desejada ou a opção Outros onde poderá informar o tempo estimado para a realização do serviço que desejar.
 
 
 **##Etapa 2 - Definição do(s) Prestadore(s)**
@@ -95,19 +97,25 @@ Etapa disponível apenas para agendamentos. Para maiores detalhes, consultar a [
 
 Caso a intenção seja a criação de um agendamento, o usuário deve clicar no botão **Agendamento** e definir a data/hora desejados. Para maiores detalhes, consultar a [documentação específica](https://github.com/devbasetecnologia/devservicos/wiki/Agendamentos).
 
-<h3>Avançar</h3>
-Quando estiver satisfeito com os dados informado, o usuário deve clicar no botão <b>Avançar</b> para confirmar esses dados e seguir para a próxima etapa.
 
 
 
 
+#**Prestador**
 
-##Etapa 3 - Forma de pagamento
+![image](https://user-images.githubusercontent.com/73498763/122470686-babd2700-cf94-11eb-9034-f329b5d84839.png)
+
+**Detalhes do Prestador**
+
+![image](https://user-images.githubusercontent.com/73498763/122470876-f5bf5a80-cf94-11eb-823a-11b27ad0ebc8.png)
+
+
+##Etapa 5 - Forma de pagamento
 Deve ser escolhida a forma de pagamento, porém essa etapa não será necessária caso o serviço seja **Faturado**.
 
-<img src="./.attachments/image-6f3ba1d1-2482-4477-9b43-43ad66c94286.png">
+![image](https://user-images.githubusercontent.com/73498763/122471269-6f574880-cf95-11eb-93bb-034019e37e7a.png)  
 
-##Etapa 4 - Finalização e acompanhamento dos pedidos
+##Etapa 6 - Finalização e Resumo
 Após a inclusão do pedido, será apresentada uma tela que exibe o número desta solicitação. Este número é um link, que pode ser clicado para navegar para o detalhe do pedido.
 
 Nesta mesma tela existe também uma grid que apresenta os *Pedidos em andamento*, que vai sendo atualizada automaticamente mostrando os pedidos incluídos e seus respectivos status. 
@@ -115,3 +123,9 @@ Nesta mesma tela existe também uma grid que apresenta os *Pedidos em andamento*
 É também possível fazer a inclusão de um novo pedido, bastanto para isso clicar no botão de mesmo nome.
 
 <img src="./.attachments/image-f21891b0-0ceb-4082-9ced-bace72ba5365.png">
+
+
+
+
+<h3>Avançar</h3>
+Quando estiver satisfeito com os dados informado, o usuário deve clicar no botão <b>Avançar</b> para confirmar esses dados e seguir para a próxima etapa.
