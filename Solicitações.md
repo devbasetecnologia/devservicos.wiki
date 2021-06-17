@@ -92,9 +92,9 @@ Detalhe - Campo onde o administrador analisa a solicitação e tem todos os deta
 
 **Valor Plataforma:**  Valor que a plataforma irá receber.  
 
-**Saldo Pendente:**  Valor Pendente que o cliente tem de uma corrida anterior, é cobrado pelo sistema automaticamente na próxima solicitação realizada. 
+**Saldo Pendente:**  Valor Pendente que o cliente possa ter na plataforma. EX: taxa de cancelamento anterior, valor  é cobrado pelo sistema automaticamente na próxima solicitação realizada. 
  
-**Combinado:** Se o campo estiver Sim, é uma Corrida Prestador (maçaneta) | Se o campo estiver Não, não é uma Corrida Prestador (maçaneta).  
+**Combinado:** .... 
 
 
 
