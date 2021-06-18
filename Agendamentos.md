@@ -10,7 +10,7 @@ Existe uma modalidade especial de solicitação, que pode ser criada através da
 
 # **Data/hora**
 
-O que define que uma solicitação será um agendamento é a ação do usuário clicar no botão **Agendamento** durante a inclusão da solicitação (e de forma análoga, clicar denovo no botão fará a solicitação "voltar a ser" uma solicitação comum, chamada imediatamente)
+O que define que uma solicitação será um agendamento é a ação do usuário clicar no botão **Agendamento** durante a inclusão da solicitação.
 
 Após o usuário clicar nesse botão, serão revelados na tela os campos de **Data e Hora** do agendamento:
 
@@ -27,12 +27,12 @@ Após a seleciona o prestador entramos na ultima tela de confirmação das infor
 
 ![image](https://user-images.githubusercontent.com/73498763/122612052-d984f180-d058-11eb-81f5-3962686993d8.png)  
 
-Após a Criar a Solicitação o sistema enviará um aleta para o prestador verificar os Detalhes do Serviço e assim realizar o aceite o a recusa do serviço.
+Após a Criar a Solicitação o sistema enviará um alerta para o prestador verificar os Detalhes do Serviço e assim realizar o aceite o a recusa do serviço.
 
 ![image](https://user-images.githubusercontent.com/73498763/122612581-c292cf00-d059-11eb-992c-6b8c9be66f28.png)  
 
 
-Após este procedimento o prestador receberá um alerta em seu App, dizendo que foi selecionado para um serviço profissional.  
+E também o prestador receberá um alerta em seu App, dizendo que foi selecionado para um serviço profissional.  
 
 ![image](https://user-images.githubusercontent.com/73498763/122612408-70ea4480-d059-11eb-9c4a-d0fa3fe85a0e.png)  
  
