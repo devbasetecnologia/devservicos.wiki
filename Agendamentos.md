@@ -23,3 +23,9 @@ Após a escolha do serviços, será apresentada uma tela em que é possível ao 
 
 ![image](https://user-images.githubusercontent.com/73498763/121953700-43895800-cd34-11eb-828b-168c41e06219.png)  
 
+
+
+![image](https://user-images.githubusercontent.com/73498763/122612052-d984f180-d058-11eb-81f5-3962686993d8.png)  
+
+
+
