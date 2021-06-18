@@ -25,7 +25,7 @@ Para incluir uma solicitação, o caminho é:
 A inclusão de pedidos pelo painel do administrador é um processo simples e intuitivo. A seguir, serão detalhados os passos necessários:
 
 **Etapa 1 -**  
-Empresa, telefone, cliente, centro de custo e categoria de serviço.
+**Modalidade**  
 
 Ao acessar a função, a primeira tela apresentada ao usuário é seguinte:
 
