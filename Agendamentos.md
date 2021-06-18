@@ -20,7 +20,6 @@ Após o usuário clicar nesse botão, serão revelados na tela os campos de **Da
 
 Após a escolha do serviços, será apresentada uma tela em que é possível ao usuário definir um ou mais prestadores para atender a solicitação. 
 
-Caso sejam definidos, o sistema irá enviar o chamado da corridar respeitando a ordem que for cadastrada aqui, começando pelo primeiro da lista, depois o segundo, etc..
 
 ![image](https://user-images.githubusercontent.com/73498763/121953700-43895800-cd34-11eb-828b-168c41e06219.png)  
 
