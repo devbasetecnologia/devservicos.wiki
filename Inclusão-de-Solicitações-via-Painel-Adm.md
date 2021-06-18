@@ -75,10 +75,10 @@ Obs.: O endereço informado precisa ser validado pelo sistema, portanto, "o sina
 
 
 
-**Etapa 3 -**
+**Etapa 3 -**  
 **Tempo Estimado**
 
-Selecione a atividade desejada ou a opção Outros onde poderá informar o tempo estimado para a realização do serviço que desejar.
+Selecione a atividade desejada já pré-definida ou a opção Outros onde poderá informar o tempo estimado para a realização do serviço que deseja.
 
 
 ![image](https://user-images.githubusercontent.com/73498763/122469829-c1976a00-cf93-11eb-9355-10f4be7cdeea.png)
