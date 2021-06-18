@@ -24,7 +24,7 @@ Para incluir uma solicitação, o caminho é:
 
 A inclusão de pedidos pelo painel do administrador é um processo simples e intuitivo. A seguir, serão detalhados os passos necessários:
 
-**# Etapa 1 -**  
+**Etapa 1 -**  
 Empresa, telefone, cliente, centro de custo e categoria de serviço.
 
 Ao acessar a função, a primeira tela apresentada ao usuário é seguinte:
@@ -110,7 +110,8 @@ Caso a intenção seja a criação de um agendamento, o usuário deve clicar no 
 ![image](https://user-images.githubusercontent.com/73498763/122470876-f5bf5a80-cf94-11eb-823a-11b27ad0ebc8.png)
 
 
-**Etapa 5 -** Forma de pagamento  
+**Etapa 5 -**  
+Pagamento  
 
 Deve ser escolhida a forma de pagamento, porém essa etapa não será necessária caso o serviço seja **Faturado**.
 
