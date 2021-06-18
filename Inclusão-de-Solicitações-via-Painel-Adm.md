@@ -20,7 +20,6 @@ Para incluir uma solicitação, o caminho é:
 ![image](https://user-images.githubusercontent.com/73498763/121572930-0ef76280-c9fb-11eb-8d13-be962f62ebe5.png)
 
 
-#Como incluir um pedido 
 
 A inclusão de pedidos pelo painel do administrador é um processo simples e intuitivo. A seguir, serão detalhados os passos necessários:
 
@@ -85,8 +84,8 @@ Selecione a atividade desejada já pré-definida ou a opção Outros onde poder�
 
 
 
-**Etapa 4 -** 
-##Prestador:
+**Etapa 4 -**  
+**Prestador:**
 
 Selecione o prestador para realização do serviço, consegue verificar como é a classificação do prestador na plataforma.
 
@@ -104,7 +103,7 @@ Caso a intenção seja a criação de um agendamento, o usuário deve clicar no 
 
 
 **Etapa 5 -**  
-Pagamento  
+**Pagamento**  
 
 Deve ser escolhida a forma de pagamento, porém essa etapa não será necessária caso o serviço seja **Faturado**.
 
