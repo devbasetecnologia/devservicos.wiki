@@ -10,9 +10,9 @@ Existe uma modalidade especial de solicitação, que pode ser criada através da
 
 # **Data/hora**
 
-O que define que uma solicitação será um agendamento é a ação do usuário clicar no botão **Agendamento** durante a inclusão da solicitação.
+O que define que uma solicitação será um agendamento é a ação do usuário "flegar" a opção **O Serviço será agendado?** durante a inclusão da solicitação.
 
-Após o usuário clicar nesse botão, serão revelados na tela os campos de **Data e Hora** do agendamento:
+Após o usuário marcar este "flag", serão revelados na tela os campos de **Data e Hora** do agendamento, conforme print abaixo:
 
 ![image](https://user-images.githubusercontent.com/73498763/121953022-66ffd300-cd33-11eb-8dc8-f0cb30935c29.png)  
 
