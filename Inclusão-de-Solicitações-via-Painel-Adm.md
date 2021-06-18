@@ -118,7 +118,7 @@ Deve ser escolhida a forma de pagamento, porém essa etapa não será necessári
 ![image](https://user-images.githubusercontent.com/73498763/122471269-6f574880-cf95-11eb-93bb-034019e37e7a.png)  
 
 
-**Etapa 6 -**
+**Etapa 6 -**  
 Finalização e Resumo  
 
 Após a inclusão do pedido, será apresentada uma tela que exibe o número desta solicitação. Este número é um link, que pode ser clicado para navegar para o detalhe do pedido.
