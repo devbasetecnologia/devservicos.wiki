@@ -85,7 +85,7 @@ Selecione a atividade desejada já pré-definida ou a opção Outros onde poder�
 
 
 **Etapa 4 -**  
-**Prestador:**
+**Prestador**
 
 Selecione o prestador para realização do serviço, consegue verificar como é a classificação do prestador na plataforma.
 
@@ -111,7 +111,7 @@ Deve ser escolhida a forma de pagamento, porém essa etapa não será necessári
 
 
 **Etapa 6 -**  
-Finalização e Resumo  
+**Finalização e Resumo**  
 
 Após a inclusão do pedido, será apresentada uma tela que exibe o número desta solicitação. Este número é um link, que pode ser clicado para navegar para o detalhe do pedido.
 
