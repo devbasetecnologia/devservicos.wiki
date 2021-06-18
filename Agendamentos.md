@@ -23,9 +23,22 @@ Após a escolha do serviços, será apresentada uma tela em que é possível ao 
 
 ![image](https://user-images.githubusercontent.com/73498763/121953700-43895800-cd34-11eb-828b-168c41e06219.png)  
 
-
+Após a seleciona o prestador entramos na ultima tela de confirmação das informações anteriores. Caso esteja tudo corretamente preenchido clique no botão "Criar Solicitação".
 
 ![image](https://user-images.githubusercontent.com/73498763/122612052-d984f180-d058-11eb-81f5-3962686993d8.png)  
+
+Após este procedimento o prestador receberá um aleta em seu App, dizendo que foi selecionado para um serviço profissional.  
+
+![image](https://user-images.githubusercontent.com/73498763/122612408-70ea4480-d059-11eb-9c4a-d0fa3fe85a0e.png)  
+ 
+No Menu principal do App Prestador irá aparecer a solicitação agendada, conforme print abaixo.
+
+![image](https://user-images.githubusercontent.com/73498763/122612581-c292cf00-d059-11eb-992c-6b8c9be66f28.png)  
+
+![image](https://user-images.githubusercontent.com/73498763/122612534-ae4ed200-d059-11eb-9f07-e2382456e83c.png)  
+
+
+
 
 
 
