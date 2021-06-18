@@ -33,10 +33,11 @@ Após este procedimento o prestador receberá um aleta em seu App, dizendo que f
  
 No Menu principal do App Prestador irá aparecer a solicitação agendada, conforme print abaixo.
 
-![image](https://user-images.githubusercontent.com/73498763/122612581-c292cf00-d059-11eb-992c-6b8c9be66f28.png)  
 
 ![image](https://user-images.githubusercontent.com/73498763/122612534-ae4ed200-d059-11eb-9f07-e2382456e83c.png)  
 
+
+![image](https://user-images.githubusercontent.com/73498763/122612581-c292cf00-d059-11eb-992c-6b8c9be66f28.png)  
 
 
 
