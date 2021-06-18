@@ -24,7 +24,7 @@ Para incluir uma solicitação, o caminho é:
 
 A inclusão de pedidos pelo painel do administrador é um processo simples e intuitivo. A seguir, serão detalhados os passos necessários:
 
-##Etapa 1 - Empresa, cliente, centro de custo e endereços
+**##Etapa 1 -** Empresa, telefone, cliente, centro de custo e categoria de serviço.
 
 Ao acessar a função, a primeira tela apresentada ao usuário é seguinte:
 
@@ -64,7 +64,7 @@ Será apresentada uma relação dos serviços disponíveis para atender a solici
 
 
 
-
+**##Etapa 2 -**
 
 ## Endereço que será realizado o Serviço:
 
@@ -78,6 +78,8 @@ Informe o endereço que deseja realizar o Serviço.
 Obs.: o endereço informado precisa ser validado pelo sistema, portanto, "o sinal verde" no final do campo só fica disponível após o usuário escolher um endereço válido na lista retornada pelo serviço de mapas (conforme demonstrado na animação acima).
 
 
+
+**##Etapa 3 -**
 ## Tempo Estimado:
 
 Selecione a atividade desejada ou a opção Outros onde poderá informar o tempo estimado para a realização do serviço que desejar.
@@ -87,7 +89,8 @@ Selecione a atividade desejada ou a opção Outros onde poderá informar o tempo
 
 
 
-**##Etapa 2 - Definição do(s) Prestadore(s)**
+**##Etapa 4 -** 
+## Definição do Prestador:
 
 Etapa disponível apenas para agendamentos. Para maiores detalhes, consultar a [documentação específica](/Agendamentos).
 
@@ -98,10 +101,7 @@ Etapa disponível apenas para agendamentos. Para maiores detalhes, consultar a [
 Caso a intenção seja a criação de um agendamento, o usuário deve clicar no botão **Agendamento** e definir a data/hora desejados. Para maiores detalhes, consultar a [documentação específica](https://github.com/devbasetecnologia/devservicos/wiki/Agendamentos).
 
 
-
-
-
-#**Prestador**
+##**Prestador**
 
 ![image](https://user-images.githubusercontent.com/73498763/122470686-babd2700-cf94-11eb-9034-f329b5d84839.png)
 
