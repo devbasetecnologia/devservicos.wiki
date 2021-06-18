@@ -90,24 +90,21 @@ Selecione a atividade desejada ou a opção Outros onde poderá informar o tempo
 
 
 **Etapa 4 -** 
-## Definição do Prestador:
+##Prestador:
 
-Etapa disponível apenas para agendamentos. Para maiores detalhes, consultar a [documentação específica](/Agendamentos).
-
-
-
-## Agendamento
-
-Caso a intenção seja a criação de um agendamento, o usuário deve clicar no botão **Agendamento** e definir a data/hora desejados. Para maiores detalhes, consultar a [documentação específica](https://github.com/devbasetecnologia/devservicos/wiki/Agendamentos).
-
-
-##**Prestador**
+Selecione o prestador para realização do serviço, consegue verificar como é a classificação do prestador na plataforma.
 
 ![image](https://user-images.githubusercontent.com/73498763/122470686-babd2700-cf94-11eb-9034-f329b5d84839.png)
 
 **Detalhes do Prestador**
 
 ![image](https://user-images.githubusercontent.com/73498763/122470876-f5bf5a80-cf94-11eb-823a-11b27ad0ebc8.png)
+
+
+**## Agendamento**
+
+Caso a intenção seja a criação de um agendamento, o usuário deve clicar no botão **Agendamento** e definir a data/hora desejados. Para maiores detalhes, consultar a [documentação específica](https://github.com/devbasetecnologia/devservicos/wiki/Agendamentos).
+
 
 
 **Etapa 5 -**  
