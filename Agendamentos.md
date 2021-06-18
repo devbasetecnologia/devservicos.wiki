@@ -24,7 +24,3 @@ Caso sejam definidos, o sistema irá enviar o chamado da corridar respeitando a 
 
 ![image](https://user-images.githubusercontent.com/73498763/121953700-43895800-cd34-11eb-828b-168c41e06219.png)  
 
-
-# **Conclusão**
-
-São somente estes os dados necessários para um agendamento. O restante do processo é o mesmo descrito em [Inclusão de Solicitações - Painel Adm](/Inclusão-de-Solicitações-%2D-Painel-Adm).
