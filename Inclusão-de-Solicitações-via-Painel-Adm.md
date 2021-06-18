@@ -24,7 +24,8 @@ Para incluir uma solicitação, o caminho é:
 
 A inclusão de pedidos pelo painel do administrador é um processo simples e intuitivo. A seguir, serão detalhados os passos necessários:
 
-**##Etapa 1 -** Empresa, telefone, cliente, centro de custo e categoria de serviço.
+**# Etapa 1 -**  
+Empresa, telefone, cliente, centro de custo e categoria de serviço.
 
 Ao acessar a função, a primeira tela apresentada ao usuário é seguinte:
 
@@ -33,11 +34,10 @@ Ao acessar a função, a primeira tela apresentada ao usuário é seguinte:
 Nessa etapa, devem ser definidas as seguintes informações:
 
 - Empresa
+- Telefone
 - Cliente
 - Centro de Custo
-- Endereço de Origem
-- Endereço de Destino
-- Agendamento
+
 
 ### Empresa/Centro de Custo
 Essa campo só estará disponível no perfil de acesso **Master**.
@@ -64,7 +64,7 @@ Será apresentada uma relação dos serviços disponíveis para atender a solici
 
 
 
-**##Etapa 2 -**
+**Etapa 2 -**
 
 ## Endereço que será realizado o Serviço:
 
@@ -79,7 +79,7 @@ Obs.: o endereço informado precisa ser validado pelo sistema, portanto, "o sina
 
 
 
-**##Etapa 3 -**
+**Etapa 3 -**
 ## Tempo Estimado:
 
 Selecione a atividade desejada ou a opção Outros onde poderá informar o tempo estimado para a realização do serviço que desejar.
@@ -89,7 +89,7 @@ Selecione a atividade desejada ou a opção Outros onde poderá informar o tempo
 
 
 
-**##Etapa 4 -** 
+**Etapa 4 -** 
 ## Definição do Prestador:
 
 Etapa disponível apenas para agendamentos. Para maiores detalhes, consultar a [documentação específica](/Agendamentos).
@@ -110,14 +110,15 @@ Caso a intenção seja a criação de um agendamento, o usuário deve clicar no 
 ![image](https://user-images.githubusercontent.com/73498763/122470876-f5bf5a80-cf94-11eb-823a-11b27ad0ebc8.png)
 
 
-##Etapa 5 - Forma de pagamento  
+**Etapa 5 -** Forma de pagamento  
 
 Deve ser escolhida a forma de pagamento, porém essa etapa não será necessária caso o serviço seja **Faturado**.
 
 ![image](https://user-images.githubusercontent.com/73498763/122471269-6f574880-cf95-11eb-93bb-034019e37e7a.png)  
 
 
-##Etapa 6 - Finalização e Resumo  
+**Etapa 6 -**
+Finalização e Resumo  
 
 Após a inclusão do pedido, será apresentada uma tela que exibe o número desta solicitação. Este número é um link, que pode ser clicado para navegar para o detalhe do pedido.
 
