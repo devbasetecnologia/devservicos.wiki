@@ -65,22 +65,18 @@ Será apresentada uma relação dos serviços disponíveis para atender a solici
 
 
 **Etapa 2 -**
-
-## Endereço que será realizado o Serviço:
+**Endereço**  
 
 Informe o endereço que deseja realizar o Serviço. 
 
+Obs.: O endereço informado precisa ser validado pelo sistema, portanto, "o sinal verde" no final do campo só fica disponível após o usuário escolher um endereço válido na lista retornada pelo serviço de mapas (conforme demonstrado na animação abaixo).
 
 ![ClI8NQS4d8](https://user-images.githubusercontent.com/73498763/122468867-a2e4a380-cf92-11eb-9b3e-36626d9b187b.gif)
 
 
 
-Obs.: o endereço informado precisa ser validado pelo sistema, portanto, "o sinal verde" no final do campo só fica disponível após o usuário escolher um endereço válido na lista retornada pelo serviço de mapas (conforme demonstrado na animação acima).
-
-
-
 **Etapa 3 -**
-## Tempo Estimado:
+**Tempo Estimado**
 
 Selecione a atividade desejada ou a opção Outros onde poderá informar o tempo estimado para a realização do serviço que desejar.
 
