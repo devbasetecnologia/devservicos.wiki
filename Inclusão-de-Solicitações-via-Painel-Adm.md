@@ -117,11 +117,14 @@ Deve ser escolhida a forma de pagamento, porém essa etapa não será necessári
 **Finalização e Resumo**  
 
 Quando estiver satisfeito com os dados informados, o usuário deve clicar no botão <b>Criar Solicitação</b> para confirmar sua solicitação de serviço profissional.
-Após a inclusão do pedido, você será direcionado para o Menu Solicitações> Profissionais onde na tela irá exibe o número desta solicitação criada e de todas as solicitações em andamento.
 
 
-![image](https://user-images.githubusercontent.com/73498763/122471433-ad546c80-cf95-11eb-8763-8230f5352e7b.png)  
+![image](https://user-images.githubusercontent.com/73498763/122471433-ad546c80-cf95-11eb-8763-8230f5352e7b.png)   
 
+
+Após a inclusão do pedido, você será direcionado para o Menu Solicitações> Profissionais onde na tela irá exibe o número desta solicitação criada e de todas as solicitações em andamento.  
+
+![image](https://user-images.githubusercontent.com/73498763/122828260-ccb40800-d2bb-11eb-98f7-b54399b9ba0a.png)
 
 
 
