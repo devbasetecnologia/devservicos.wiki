@@ -116,16 +116,13 @@ Deve ser escolhida a forma de pagamento, porém essa etapa não será necessári
 **Etapa 6 -**  
 **Finalização e Resumo**  
 
-Após a inclusão do pedido, será apresentada uma tela que exibe o número desta solicitação. Este número é um link, que pode ser clicado para navegar para o detalhe do pedido.
+Após a inclusão do pedido, você será direcionado para o Menu Solicitações> Profissionais onde na tela irá exibe o número desta solicitação criada e de todas as solicitações em andamento.
 
-Nesta mesma tela existe também uma grid que apresenta os *Pedidos em andamento*, que vai sendo atualizada automaticamente mostrando os pedidos incluídos e seus respectivos status. 
-
-É também possível fazer a inclusão de um novo pedido, bastante para isso clicar no botão de mesmo nome.
 
 ![image](https://user-images.githubusercontent.com/73498763/122471433-ad546c80-cf95-11eb-8763-8230f5352e7b.png)  
 
 
 
-
+**********
 <h3>Criar Solicitação</h3>
 Quando estiver satisfeito com os dados informados, o usuário deve clicar no botão <b>Criar Solicitação</b> para confirmar sua solicitação de serviço profissional.
