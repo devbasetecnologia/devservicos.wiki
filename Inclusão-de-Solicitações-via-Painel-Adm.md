@@ -116,6 +116,7 @@ Deve ser escolhida a forma de pagamento, porém essa etapa não será necessári
 **Etapa 6 -**  
 **Finalização e Resumo**  
 
+Quando estiver satisfeito com os dados informados, o usuário deve clicar no botão <b>Criar Solicitação</b> para confirmar sua solicitação de serviço profissional.
 Após a inclusão do pedido, você será direcionado para o Menu Solicitações> Profissionais onde na tela irá exibe o número desta solicitação criada e de todas as solicitações em andamento.
 
 
@@ -123,6 +124,4 @@ Após a inclusão do pedido, você será direcionado para o Menu Solicitações>
 
 
 
-**********
-<h3>Criar Solicitação</h3>
-Quando estiver satisfeito com os dados informados, o usuário deve clicar no botão <b>Criar Solicitação</b> para confirmar sua solicitação de serviço profissional.
+
