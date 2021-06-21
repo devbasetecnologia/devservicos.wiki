@@ -92,7 +92,9 @@ Selecione o prestador para realização do serviço, consegue verificar como é 
 
 ![image](https://user-images.githubusercontent.com/73498763/122470686-babd2700-cf94-11eb-9034-f329b5d84839.png)
 
-**Detalhes do Prestador**
+**Detalhes do Prestador**  
+
+Consegue obter a informação de quanto tempo o prestador esta cadastrado, quais as notas e os comentários que os cliente fizeram pelo seu atendimento e quais as formas de pagamento aceitas pelo profissional.
 
 ![image](https://user-images.githubusercontent.com/73498763/122470876-f5bf5a80-cf94-11eb-823a-11b27ad0ebc8.png)
 
