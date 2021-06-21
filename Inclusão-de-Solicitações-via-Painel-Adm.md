@@ -36,6 +36,7 @@ Nessa etapa, devem ser definidas as seguintes informações:
 - Telefone
 - Cliente
 - Centro de Custo
+- Categoria de Serviço
 
 
 ### Empresa/Centro de Custo
