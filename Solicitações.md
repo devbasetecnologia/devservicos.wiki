@@ -94,7 +94,7 @@ Detalhe - Campo onde o administrador analisa a solicitação e tem todos os deta
 
 **Saldo Pendente:**  Valor Pendente que o cliente possa ter na plataforma. EX: taxa de cancelamento anterior, valor  é cobrado pelo sistema automaticamente na próxima solicitação realizada. 
  
-**Combinado:** .... 
+**Combinado:** ....(campo ainda não esta sendo utilizado). 
 
 
 
