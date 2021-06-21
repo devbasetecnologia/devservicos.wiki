@@ -122,7 +122,10 @@ Quando estiver satisfeito com os dados informados, o usuário deve clicar no bot
 ![image](https://user-images.githubusercontent.com/73498763/122471433-ad546c80-cf95-11eb-8763-8230f5352e7b.png)   
 
 
-Após a inclusão do pedido, você será direcionado para o Menu Solicitações> Profissionais onde na tela irá exibe o número desta solicitação criada e de todas as solicitações em andamento.  
+Após a inclusão do pedido, você será direcionado para o Menu Solicitações> Profissionais onde na tela irá exibe o número desta solicitação criada e de todas as solicitações em andamento.   
+
+Segue link com mais detalhes das Solicitações (https://github.com/devbasetecnologia/devservicos/wiki/Solicita%C3%A7%C3%B5es)  
+
 
 ![image](https://user-images.githubusercontent.com/73498763/122828260-ccb40800-d2bb-11eb-98f7-b54399b9ba0a.png)
 
