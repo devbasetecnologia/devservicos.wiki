@@ -14,10 +14,10 @@ Neste Menu Solicitações> Profissionais> o Administrador consegue verificar tod
 
 **3 - Campos para seleção de Filtros:** Nesses campos o administrador pode utilizar os filtros que achar necessário para um melhor gerenciamento da Plataforma e assim cuidar melhor seu negócio.
 
-**4 - Ações:** No Botão Ações temos 3 opções;
-Cancelar - Campo que cancela a Solicitação.
-Excluir - Campo que exclui a Solicitação.
-Detalhe - Campo onde o administrador analisa a solicitação e tem todos os detalhes da mesma.
+**4 - Ações:** No Botão Ações temos 3 opções;  
+Cancelar - Campo que cancela a Solicitação.  
+Excluir - Campo que exclui a Solicitação.  
+Detalhe - Campo onde o administrador analisa a solicitação e tem todos os detalhes da mesma.  
 
 **5 - Exportar para Excel:** Campo onde o sistema permite o administrador exportar os dados para uma planilha de Excel e obter mais informações das Solicitações.
 
