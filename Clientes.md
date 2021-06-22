@@ -1,6 +1,6 @@
 - [**Menu Clientes**](#menu-clientes)
 
-Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/wKTEm67s0pU)
+Se preferir, [clique aqui para ver o vídeo sobre o assunto.](https://youtu.be/wKTEm67s0pU)
 
 
 - **Atenção: Menu> "Clientes > Listar"**
