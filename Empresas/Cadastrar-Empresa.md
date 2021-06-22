@@ -61,7 +61,7 @@ Dessa forma, o admin da plataforma pode extrair um relatório das solicitações
 
 O quadro mais abaixo apresenta as opções referentes ao "Endereço" da empresa, conforme essa imagem:
 
-<img src="./.attachments/image-94b2c54a-8c92-4f6f-99fe-8309cfc74bca.png">
+![image](https://user-images.githubusercontent.com/73498763/122975866-2d018300-d36a-11eb-8d6f-328f466c58e1.png)  
 
 19- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
