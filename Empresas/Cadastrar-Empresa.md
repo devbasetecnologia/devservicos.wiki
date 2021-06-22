@@ -87,7 +87,7 @@ O quadro mais abaixo apresenta as opções referentes ao "Endereço" da empresa,
 
 ## **Lista de Empresas Cadastradas na Plataforma**
 
-![image](https://user-images.githubusercontent.com/73498763/122976389-a9946180-d36a-11eb-8c5f-ff6984e82583.png)  
+![image](https://user-images.githubusercontent.com/73498763/122977674-10fee100-d36c-11eb-937d-89945d3ba66d.png)  
 
 
 30- **Empresas**: Esse campo mostra todas as Empresas já cadastradas na plataforma, bem como seu status atual (Coluna "Ativo?"... sim ou não), além de outras informações. Caso queira ver todos os detalhes referente a empresa, clique no ícone "Editar", conforme explicado abaixo.
