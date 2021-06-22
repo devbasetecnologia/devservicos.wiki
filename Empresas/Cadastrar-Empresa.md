@@ -49,55 +49,49 @@ Dessa forma, o admin da plataforma pode extrair um relatório das solicitações
 
 14- **Cliente Padrão**: Selecione o Cliente Padrão referente a essa empresa.
 
-15- **Utiliza Viagens**: Marque esse campo, se a empresa em questão irá utilizar o serviço de solicitação de Viagens no sistema.
-
-16- **Utiliza Entrega**: Marque esse campo, se a empresa em questão irá utilizar o serviço de solicitação de Entregas no sistema.
-***-Atenção: É permitido marcar os dois tipos de solicitações (Viagens e Entrega) se necessário, para empresas que utilizarão os dois serviços.***
-
-17- **Ativo**: Marque essa opção para deixar a empresa em questão "Ativa". Caso esteja desmacado, a empresa ficará inativa.
+15- **Ativo**: Marque essa opção para deixar a empresa em questão "Ativa". Caso esteja desmacado, a empresa ficará inativa.
 *Por exemplo: esse campo pode ser utilizado para que não seja necessário "apagar" uma empresa que por algum motivo ficará inativa por um período.*
 
-18- **Limitar Pedido Cidade (apenas para viagens)**: Marque essa opção se deseja que os os pedidos (solicitações) feitos pela empresa sejam realizados apenas dentro da cidade cadastrada no endereço da empresa. Ou seja, tanto o endereço de origem, quanto de destino da solicitação deverão ser na mesma cidade onde a empresa estiver localizada..
+16- **Limitar Pedido Cidade (apenas para viagens)**: Marque essa opção se deseja que os os pedidos (solicitações) feitos pela empresa sejam realizados apenas dentro da cidade cadastrada no endereço da empresa. Ou seja, tanto o endereço de origem, quanto de destino da solicitação deverão ser na mesma cidade onde a empresa estiver localizada..
 
-19- **Utiliza App**: Marque essa opção para informar que essa empresa utilizará o app para realizar as solicitações. Caso não esteja marcado, somente será possível realizar solicitações através da web.
+17- **Utiliza App**: Marque essa opção para informar que essa empresa utilizará o app para realizar as solicitações. Caso não esteja marcado, somente será possível realizar solicitações através da web.
 
-20- **Lista Serviço Comum**: Marque essa opção, para mostrar os tipos de serviços "comuns" (além dos conveniados) para a empresa em questão.
+18- **Lista Serviço Comum**: Marque essa opção, para mostrar os tipos de serviços "comuns" (além dos conveniados) para a empresa em questão.
 
 O quadro mais abaixo apresenta as opções referentes ao "Endereço" da empresa, conforme essa imagem:
 
 <img src="./.attachments/image-94b2c54a-8c92-4f6f-99fe-8309cfc74bca.png">
 
-21- **ID**: Número identificador, gerado automaticamente pelo sistema.
+19- **ID**: Número identificador, gerado automaticamente pelo sistema.
 
-22- **Data/Hora Cadastro**: Data e hora do cadastro, gerado automaticamente pelo sistema.
+20- **Data/Hora Cadastro**: Data e hora do cadastro, gerado automaticamente pelo sistema.
 
-23- **CEP**: Informe aqui o CEP da Empresa que está sendo cadastrada.
+21- **CEP**: Informe aqui o CEP da Empresa que está sendo cadastrada.
 
-24- **Estado**: Informe aqui o Estado da Empresa que está sendo cadastrada.
+22- **Estado**: Informe aqui o Estado da Empresa que está sendo cadastrada.
 
-25- **Cidade**: Informe aqui a Cidade da Empresa que está sendo cadastrada.
+23- **Cidade**: Informe aqui a Cidade da Empresa que está sendo cadastrada.
 
-26- **Bairro**: Informe aqui o Bairro da Empresa que está sendo cadastrada.
+24- **Bairro**: Informe aqui o Bairro da Empresa que está sendo cadastrada.
 
-27- **Rua**: Informe aqui a Rua da Empresa que está sendo cadastrada.
+25- **Rua**: Informe aqui a Rua da Empresa que está sendo cadastrada.
 
-28- **Número**: Informe aqui o Número da Empresa que está sendo cadastrada.
+26- **Número**: Informe aqui o Número da Empresa que está sendo cadastrada.
 
-29- **Complemento**: Informe aqui algum Complemento (caso tenha) da Empresa que está sendo cadastrada.
+27- **Complemento**: Informe aqui algum Complemento (caso tenha) da Empresa que está sendo cadastrada.
 
-30- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar a Empresa.
+28- **Gravar**: Após informar os campos necessários, clique em "Gravar", para salvar as informações e assim cadastrar a Empresa.
 
-31- **Cancelar**: Caso queira cancelar as alterações e informações recem digitadas, clique em Cancelar.
+29- **Cancelar**: Caso queira cancelar as alterações e informações recem digitadas, clique em Cancelar.
 
 ## **Lista de Empresas Cadastradas na Plataforma**
 
 <img src="./.attachments/image-992161a0-11b6-4445-8e1d-d97221a25cdb.png">
 
-32- **Empresas**: Esse campo mostra todas as Empresas já cadastradas na plataforma, bem como seu status atual (Coluna "Ativo?"... sim ou não), além de outras informações. Caso queira ver todos os detalhes referente a empresa, clique no ícone "Editar", conforme explicado abaixo.
+30- **Empresas**: Esse campo mostra todas as Empresas já cadastradas na plataforma, bem como seu status atual (Coluna "Ativo?"... sim ou não), além de outras informações. Caso queira ver todos os detalhes referente a empresa, clique no ícone "Editar", conforme explicado abaixo.
 
-33- **Editar**: Caso queira alterar as informações de uma Empresa, ou apenas consultar todos os detalhes dela, clique nesse ícone que representa uma "pequena caneta", na linha do Empresa desejada.
+31- **Editar**: Caso queira alterar as informações de uma Empresa, ou apenas consultar todos os detalhes dela, clique nesse ícone que representa uma "pequena caneta", na linha do Empresa desejada.
 
-34- **Excluir**: Caso queira excluir uma Empresa existente, clique nesse ícone que representa uma "lixeira", na linha da Empresa desejada. 
+32- **Excluir**: Caso queira excluir uma Empresa existente, clique nesse ícone que representa uma "lixeira", na linha da Empresa desejada. 
 **Atenção: se a empresa já tiver vínculos criados, ou solicitações realizadas, por segurança o sistema NÃO permitirá sua exclusão. Para esses casos, apenas "inative" a empresa (desmarcando a opção "Ativo" dentro dos detalhes dela).**
 
-.
