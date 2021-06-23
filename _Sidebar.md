@@ -21,14 +21,7 @@
 [Grupos](https://github.com/devbasetecnologia/devservicos/wiki/Grupos)  
 [Feriados](https://github.com/devbasetecnologia/devservicos/wiki/Feriados-(-Cadastro-e-configura%C3%A7%C3%A3o-))  
 [CEPs Não atendidos](https://github.com/devbasetecnologia/devservicos/wiki/CEPs-N%C3%A3o-Atendidos-(-Cadastro-))  
-
-***--[Tipos](https://github.com/devbasetecnologia/devservicos/wiki/Tipos-de-ve%C3%ADculos)  
-***--[Agrupamentos](https://github.com/devbasetecnologia/devservicos/wiki/Agrupamento-de-ve%C3%ADculos)  
-***--[**Entregas**](https://github.com/devbasetecnologia/devservicos/wiki/Entregas)  
-***--[Categoria Mercadoria](https://github.com/devbasetecnologia/devservicos/wiki/Categoria-Mercadoria)  
-***--[Horários Entrega](https://github.com/devbasetecnologia/devservicos/wiki/Hor%C3%A1rios-de-entrega)  
-***--[Simulação de Entregas](https://github.com/devbasetecnologia/devservicos/wiki/Simula%C3%A7%C3%A3o-de-entregas-sem-login)  
-***--[**Menu Emergência**](https://github.com/devbasetecnologia/devservicos/wiki/Menu-Emerg%C3%AAncia)  
+ 
 
 
 - [**Profissionais**](https://github.com/devbasetecnologia/devservicos/wiki/Profissionais)    
@@ -132,7 +125,15 @@
 [EM DESENVOLVIMENTO - SEM PREVISÃO](https://github.com/devbasetecnologia/devservicos/wiki/EM-DESENVOLVIMENTO-(-SEM-PREVIS%C3%83O-))  
 
 
+-------------------------------------- Em Construção ***
 
+***--[Tipos](https://github.com/devbasetecnologia/devservicos/wiki/Tipos-de-ve%C3%ADculos)  
+***--[Agrupamentos](https://github.com/devbasetecnologia/devservicos/wiki/Agrupamento-de-ve%C3%ADculos)  
+***--[**Entregas**](https://github.com/devbasetecnologia/devservicos/wiki/Entregas)  
+***--[Categoria Mercadoria](https://github.com/devbasetecnologia/devservicos/wiki/Categoria-Mercadoria)  
+***--[Horários Entrega](https://github.com/devbasetecnologia/devservicos/wiki/Hor%C3%A1rios-de-entrega)  
+***--[Simulação de Entregas](https://github.com/devbasetecnologia/devservicos/wiki/Simula%C3%A7%C3%A3o-de-entregas-sem-login)  
+***--[**Menu Emergência**](https://github.com/devbasetecnologia/devservicos/wiki/Menu-Emerg%C3%AAncia) 
 
 
 
