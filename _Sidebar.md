@@ -113,7 +113,6 @@
 [Cadastro e Aprovação Prestadores](https://github.com/devbasetecnologia/devservicos/wiki/Cadastro-e-Aprova%C3%A7%C3%A3o-de-Prestadores)  
 [Analisar Rotas](https://github.com/devbasetecnologia/devservicos/wiki/Analisar-Rotas)  
 [Validação de Telefone Forma Manual](https://github.com/devbasetecnologia/devservicos/wiki/Analisar-Rotas)  
-[Abrir Corrida - Maçaneta](https://github.com/devbasetecnologia/devservicos/wiki/Abrir-Corrida-(-Ma%C3%A7aneta-))  
 [BF Pay - Recebimento via App com Cartão de Crédito](https://github.com/devbasetecnologia/devservicos/wiki/BF-Pay-:-Recebimento-via-App-com-Cart%C3%A3o-de-Cr%C3%A9dito)  
 [Agendamentos](https://github.com/devbasetecnologia/devservicos/wiki/Agendamentos)  
 [Inclusão de Solicitações - Painel Adm](https://github.com/devbasetecnologia/devservicos/wiki/Inclus%C3%A3o-de-Solicita%C3%A7%C3%B5es-via-Painel-Adm)  
@@ -134,7 +133,7 @@
 ***--[Horários Entrega](https://github.com/devbasetecnologia/devservicos/wiki/Hor%C3%A1rios-de-entrega)  
 ***--[Simulação de Entregas](https://github.com/devbasetecnologia/devservicos/wiki/Simula%C3%A7%C3%A3o-de-entregas-sem-login)  
 ***--[**Menu Emergência**](https://github.com/devbasetecnologia/devservicos/wiki/Menu-Emerg%C3%AAncia) 
-
+***--[Abrir Corrida - Maçaneta](https://github.com/devbasetecnologia/devservicos/wiki/Abrir-Corrida-(-Ma%C3%A7aneta-))  
 
 
 
