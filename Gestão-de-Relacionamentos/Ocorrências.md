@@ -4,8 +4,8 @@
 
 O sistema possui a funcionalidade de relatar ocorrências, que permite que clientes (passageiros) e prestadores (motoristas) possam relatar algum fato ocorrido em alguma solicitação para os administradores da plataforma.
 
-Para relatar uma ocorrência tanto o cliente quanto o prestador podem seguir o mesmo caminho em seus aplicativos:
-**Menu > Histórico >**   
+Para relatar uma ocorrência o cliente segue os passos abaixo:
+**Menu > Serviços Profissional> Meus Pedidos> Histórico> **   
 
 <img src="./.attachments/image-b3f1f4f2-1ab8-43de-83c3-5f1bf89a786f.png" width="250">  
 
