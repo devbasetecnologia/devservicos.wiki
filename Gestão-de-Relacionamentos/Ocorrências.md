@@ -34,7 +34,7 @@ O conteúdo do e-mail é enviado no modelo abaixo:
 ![image](https://user-images.githubusercontent.com/73498763/123843812-ae1bc580-d8e8-11eb-869c-c243d6b4f639.png)  
 
 
-Os motivos listados nos aplicativos dos clientes e prestadores são cadastrados através da tela **Menu > Ocorrências > Cadastrar Motivos**  
+Os motivos listados nos aplicativos dos clientes e prestadores são cadastrados através da tela **Menu > Gestão de Relacionamentos> Ocorrências > Cadastrar Motivos**  
 
 
 
