@@ -17,9 +17,14 @@ Para relatar uma ocorrência o cliente segue os passos abaixo:
 
 **Escolher o motivo, redigir um texto com o relato e até enviar uma imagem, caso deseje:**  
 
-![image](https://user-images.githubusercontent.com/73498763/123842723-79f3d500-d8e7-11eb-8c60-299c367cadb9.png)  
+<p float="left">
+  <img src="/![image](https://user-images.githubusercontent.com/73498763/123842723-79f3d500-d8e7-11eb-8c60-299c367cadb9.png)" width="100" />
+  <img src="/![image](https://user-images.githubusercontent.com/73498763/123843017-c808d880-d8e7-11eb-83e6-c6656c04f95f.png)" width="100" /> 
+</p>
 
-![image](https://user-images.githubusercontent.com/73498763/123843017-c808d880-d8e7-11eb-83e6-c6656c04f95f.png)
+
+  
+
 
 
 
