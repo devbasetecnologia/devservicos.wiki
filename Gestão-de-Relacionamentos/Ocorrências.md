@@ -12,7 +12,7 @@ Para relatar uma ocorrência o cliente segue os passos abaixo:
 
 **Selecione a Solicitação de Serviço que deseja relatar a ocorrência:**  
 
-![image](https://user-images.githubusercontent.com/73498763/123842476-34cfa300-d8e7-11eb-9950-8430e8764476.png)  
+<img src="https://user-images.githubusercontent.com/73498763/123842476-34cfa300-d8e7-11eb-9950-8430e8764476.png" width="200"/>  
 
 
 **Escolher o motivo, redigir um texto com o relato e até enviar uma imagem, caso deseje:**  
