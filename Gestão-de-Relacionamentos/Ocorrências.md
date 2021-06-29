@@ -38,7 +38,8 @@ Os motivos listados nos aplicativos dos clientes e prestadores são cadastrados 
 
 
 
-Além do e-mail enviado, um registro é gerado para verificação, análise e consulta e fica visível através da tela **Menu > Ocorrências > Listar**:  
+Além do e-mail enviado, um registro é gerado para verificação, análise e consulta e fica visível através da tela **Menu > Gestão de Relacionamentos> 
+Ocorrências > Listar**:  
 
 <img src="./.attachments/image-b8a5a61f-4bb0-4886-bea4-766cef74e0bf.png" width="500">  
 
