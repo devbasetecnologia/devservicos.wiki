@@ -7,17 +7,17 @@ O sistema possui a funcionalidade de relatar ocorrências, que permite que clien
 Para relatar uma ocorrência o cliente segue os passos abaixo:
 **Menu > Serviços Profissional> Meus Pedidos> Histórico> **   
 
-![image](https://user-images.githubusercontent.com/73498763/123842105-c985d100-d8e6-11eb-8b71-85134de94313.png)  
+<img src="https://user-images.githubusercontent.com/73498763/123842105-c985d100-d8e6-11eb-8b71-85134de94313.png" width="280"/>  
 
 
 **Selecione a Solicitação de Serviço que deseja relatar a ocorrência:**  
 
-<img src="https://user-images.githubusercontent.com/73498763/123842476-34cfa300-d8e7-11eb-9950-8430e8764476.png" width="250"/>  
+<img src="https://user-images.githubusercontent.com/73498763/123842476-34cfa300-d8e7-11eb-9950-8430e8764476.png" width="280"/>  
 
 
 **Escolher o motivo, redigir um texto com o relato e até enviar uma imagem, caso deseje:**  
 
-<img src="https://user-images.githubusercontent.com/73498763/123842723-79f3d500-d8e7-11eb-8c60-299c367cadb9.png" width="200"/> <img src="https://user-images.githubusercontent.com/73498763/123843017-c808d880-d8e7-11eb-83e6-c6656c04f95f.png" width="200"/>
+<img src="https://user-images.githubusercontent.com/73498763/123842723-79f3d500-d8e7-11eb-8c60-299c367cadb9.png" width="280"/> <img src="https://user-images.githubusercontent.com/73498763/123843017-c808d880-d8e7-11eb-83e6-c6656c04f95f.png" width="280"/>
 
 
 Quando uma ocorrência é relatada, o sistema envia um e-mail com os dados do usuário em questão, a solicitação do ocorrido, o motivo e o texto feito pelo usuário para a ocorrência para o e-mail cadastrado na tela **Menu > Configurações > Sistema > no campo**:  
