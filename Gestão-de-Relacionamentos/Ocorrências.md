@@ -7,7 +7,7 @@ O sistema possui a funcionalidade de relatar ocorrências, que permite que clien
 Para relatar uma ocorrência o cliente segue os passos abaixo:
 **Menu > Serviços Profissional> Meus Pedidos> Histórico> **   
 
-<img src="./.attachments/image-b3f1f4f2-1ab8-43de-83c3-5f1bf89a786f.png" width="250">  
+![image](https://user-images.githubusercontent.com/73498763/123842105-c985d100-d8e6-11eb-8b71-85134de94313.png)  
 
 
 **Selecionar a corrida que deseja relatar a ocorrência:**  
