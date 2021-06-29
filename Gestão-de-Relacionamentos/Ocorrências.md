@@ -10,9 +10,9 @@ Para relatar uma ocorrência o cliente segue os passos abaixo:
 ![image](https://user-images.githubusercontent.com/73498763/123842105-c985d100-d8e6-11eb-8b71-85134de94313.png)  
 
 
-**Selecionar a corrida que deseja relatar a ocorrência:**  
+**Selecione a Solicitação de Serviço que deseja relatar a ocorrência:**  
 
-<img src="./.attachments/image-c1556928-eb13-4855-ba88-18c03d6f56c5.png" width="250">  
+![image](https://user-images.githubusercontent.com/73498763/123842476-34cfa300-d8e7-11eb-9950-8430e8764476.png)  
 
 
 **Escolher o motivo, redigir um texto com o relato e até enviar uma imagem, caso deseje:**  
