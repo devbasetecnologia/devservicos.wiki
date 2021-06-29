@@ -31,7 +31,7 @@ Quando uma ocorrência é relatada, o sistema envia um e-mail com os dados do us
 O conteúdo do e-mail é enviado no modelo abaixo:  
 
 
-<img src="./.attachments/image-5d009944-c24d-4bf5-85a1-d0c7168303ff.png" width="400">  
+![image](https://user-images.githubusercontent.com/73498763/123843812-ae1bc580-d8e8-11eb-869c-c243d6b4f639.png)  
 
 
 Os motivos listados nos aplicativos dos clientes e prestadores são cadastrados através da tela **Menu > Ocorrências > Cadastrar Motivos**  
