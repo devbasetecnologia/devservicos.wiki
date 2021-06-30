@@ -83,7 +83,7 @@ Apenas digite o texto desejado, e clique em "Enviar Resposta".
 
 Quando a resposta é enviada, o usuário solicitante (passageiro ou prestador) irá receber um alerta de notificação no "sino" localizado no canto superior direito do aplicativo, como nas imagens de exemplo abaixo:
 
-<img src="./.attachments/image-968c2f15-c18a-4b0f-a092-a6d118833a99.png" width="300">
+<img src="https://user-images.githubusercontent.com/73498763/124028110-ff4fb600-d9c9-11eb-8d31-c6455d633eb6.png" width="300">
 
 Ao clicar no ícone, é possível ver a mensagem, e clicar nela para ler o texto enviado pelo administrador:
 
