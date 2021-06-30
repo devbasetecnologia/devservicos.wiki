@@ -46,7 +46,7 @@ A partir desta tela é possível verificar quais os envolvidos, alterar o status
 
 A tela para envio de resposta permite ao administrador redigir um texto que será enviado para o usuário solicitante na forma de alerta:  
 
-<img src="./.attachments/image-376afbcc-8983-4bb0-ac13-9bec67bd9a4f.png" width="500">  
+<img src="![image](https://user-images.githubusercontent.com/73498763/124016580-3323df00-d9bc-11eb-96b5-b69166639864.png)" width="500">  
 
 
 Quando a resposta é enviada, o usuário solicitante irá receber um alerta de notificação no "sino" localizado no canto superior direito do aplicativo, como nas imagens de exemplo abaixo:  
