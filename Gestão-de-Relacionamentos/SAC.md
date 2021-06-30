@@ -59,14 +59,14 @@ Apenas digite o texto desejado, e clique em "Enviar Resposta".
 
 - Se o solicitante estiver logado no app, ele receberá uma mensagem no "Alerta" do app (sininho).
 
-***-Recebimento de Push:***
+***-Recebimento de Push:***  
 <img src="./.attachments/image-295063c6-64c8-449f-a54c-2740eb902823.png" width="300">
 
-***-Alerta no app (sininho):***
+***-Alerta no app (sininho):***  
 <img src="https://user-images.githubusercontent.com/73498763/124027598-720c6180-d9c9-11eb-88fe-64f8eeeee7fb.png" width="300">
 
 
-***-Após clicar no "sininho", é possível visualizar a mensagem:***
+***-Após clicar no "sininho", é possível visualizar a mensagem:***  
 <img src="./.attachments/image-9422570c-e6de-4f1d-94ad-494a0b1d74d3.png" width="300">
 
 - Se o solicitante **não** estiver logado no app, ele não receberá o alerta, e a mensagem será enviada para o e-mail cadastrado. Veja exemplo abaixo:
