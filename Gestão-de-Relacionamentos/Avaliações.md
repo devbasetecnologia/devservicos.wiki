@@ -3,7 +3,7 @@
 
 # **Avaliações**
 
-Para verificar as avaliações dos passageiros e prestadores, acesse o menu "Gestão de Relacionamentos > Avaliações": 
+Para verificar as avaliações dos Clientes e Prestadores, acesse o menu "Gestão de Relacionamentos > Avaliações": 
 
 <img src="./.attachments/image-65a7898c-7d06-4430-897a-1a98e7c919ef.png" width="200">
 
@@ -23,7 +23,7 @@ Após efetuar a edição desejada, finaliza-se o processo clicando no botão “
 
 O botão Cancelar descarta quaisquer alterações realizadas e retorna a navegação para a tela de consulta à avaliações.
 
-Importante destacar que qualquer alteração feita na Nota será refletida imediatamente na nota média (do prestador ou do passageiro) exibida no aplicativo.
+Importante destacar que qualquer alteração feita na Nota será refletida imediatamente na nota média (do Prestador ou do Cliente) exibida no aplicativo.
 
 Para efetuar a remoção por completo de uma avaliação, o usuário deve acionar o ícone de remoção:
 
@@ -32,5 +32,5 @@ Para efetuar a remoção por completo de uma avaliação, o usuário deve aciona
 Em seguida, será exibida uma confirmação para a exclusão:
 <img src="./.attachments/image-2116ea47-fa1f-4cec-a06e-199454ea4247.png">
 
-Clicando no botão Confirmar, o registro será excluído e a Nota Média (do prestador ou do passageiro) será atualizada. Uma mensagem de confirmação será exibida:  
+Clicando no botão Confirmar, o registro será excluído e a Nota Média (do Prestador ou do Cliente) será atualizada. Uma mensagem de confirmação será exibida:  
 <img src="./.attachments/image-05660840-f357-4e22-9cb4-0e04228a4875.png">
