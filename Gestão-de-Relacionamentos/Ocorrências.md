@@ -2,7 +2,7 @@
 
 # Introdução
 
-O sistema possui a funcionalidade de relatar ocorrências, que permite que clientes Passageiros e Prestadores de Serviço possam relatar algum fato ocorrido em alguma solicitação para os administradores da plataforma.
+O sistema possui a funcionalidade de relatar ocorrências, que permite que Clientes e Prestadores de Serviço possam relatar algum fato ocorrido em alguma solicitação para os administradores da plataforma.
 
 Para relatar uma ocorrência o cliente segue os passos abaixo:  
 **Menu > Serviços Profissional> Meus Pedidos> Histórico>**   
