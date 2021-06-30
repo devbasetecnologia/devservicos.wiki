@@ -63,8 +63,7 @@ E ao clicar na notificação, a tela de alertas é exibida:
 E então é possível Ler o texto enviado pelo administrador:  
 
 
-<img src="./.attachments/image-b05201e0-1c5f-4b93-9616-56cbeb5dfcc0.png" width="250">
-
+![image](https://user-images.githubusercontent.com/73498763/124008616-fd2e2d00-d9b2-11eb-99a8-2e935bf18c5e.png)  
 
 
 
