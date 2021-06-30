@@ -34,4 +34,5 @@ Em seguida, será exibida uma confirmação para a exclusão:
 <img src="./.attachments/image-2116ea47-fa1f-4cec-a06e-199454ea4247.png">
 
 Clicando no botão Confirmar, o registro será excluído e a Nota Média (do Prestador ou do Cliente) será atualizada. Uma mensagem de confirmação será exibida:  
+
 <img src="./.attachments/image-05660840-f357-4e22-9cb4-0e04228a4875.png">
