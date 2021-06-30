@@ -40,7 +40,7 @@ No aplicativo do Prestador, quando ele avalia o Cliente com apenas uma estrela, 
 - Se ele marcar essa opção, o sistema incluirá esse "relacionamento" na Black List (conforme apresentado acima), e a partir desse momento, o prestador não mais receberá solicitações originárias desse Cliente.
 - Lembrando que o prestador, pode utilizar o campo para informar um motivo, mas não é obrigatório.
 
-<img src="./.attachments/image-7892bd34-7f5c-40ed-a843-eabe3879a048.png" width="350">
+<img src="https://user-images.githubusercontent.com/73498763/124026269-d3cbcc00-d9c7-11eb-950b-66fe59768de3.png" width="350">
 
 ## **App do Cliente**
 
