@@ -38,7 +38,7 @@ Os motivos listados nos aplicativos dos clientes e prestadores são cadastrados 
 Além do e-mail enviado, um registro é gerado para verificação, análise e consulta e fica visível através da tela **Menu > Gestão de Relacionamentos> 
 Ocorrências > Listar**:  
 
-<img src="https://user-images.githubusercontent.com/73498763/124014928-8301a680-d9ba-11eb-97ef-e5a2f4c4e67e.png" width="600">  
+<img src="https://user-images.githubusercontent.com/73498763/124014928-8301a680-d9ba-11eb-97ef-e5a2f4c4e67e.png" width="700">  
 
 
 
