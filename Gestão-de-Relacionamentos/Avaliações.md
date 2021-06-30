@@ -25,11 +25,12 @@ O botão Cancelar descarta quaisquer alterações realizadas e retorna a navega�
 
 Importante destacar que qualquer alteração feita na Nota será refletida imediatamente na nota média (do Prestador ou do Cliente) exibida no aplicativo.
 
-Para efetuar a remoção por completo de uma avaliação, o usuário deve acionar o ícone de remoção:
+Para efetuar a remoção por completo de uma avaliação, o usuário deve acionar o ícone de remoção:  
 
 <img src="./.attachments/image-6846d5b2-28fa-4a36-9a38-7bca8a0bcb5f.png">
 
-Em seguida, será exibida uma confirmação para a exclusão:
+Em seguida, será exibida uma confirmação para a exclusão:  
+
 <img src="./.attachments/image-2116ea47-fa1f-4cec-a06e-199454ea4247.png">
 
 Clicando no botão Confirmar, o registro será excluído e a Nota Média (do Prestador ou do Cliente) será atualizada. Uma mensagem de confirmação será exibida:  
