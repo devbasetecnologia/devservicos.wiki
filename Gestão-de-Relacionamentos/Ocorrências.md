@@ -57,7 +57,7 @@ Quando a resposta é enviada, o usuário solicitante irá receber um alerta de n
 E ao clicar na notificação, a tela de alertas é exibida:  
 
 
-<img src="./.attachments/image-46f84f4a-79ce-41e9-9f4f-6a792dd466d9.png" width="250">  
+![image](https://user-images.githubusercontent.com/73498763/124008287-a6c0ee80-d9b2-11eb-826d-be8c6f196433.png)  
 
 
 E então é possível Ler o texto enviado pelo administrador:  
