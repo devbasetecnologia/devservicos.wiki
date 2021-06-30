@@ -49,7 +49,7 @@ No aplicativo do Cliente, quando ele avalia o Prestador com apenas uma estrela, 
 - Lembrando que sempre que um passageiro, avalia o prestador com apenas uma estrela, mesmo que ele não marque essa opção, o sistema solicitará que ele descreva o motivo.
 
 
-<img src="./.attachments/image-7972b6f5-1801-4373-88a8-23a3cba7da23.png" width="350">
+<img src="https://user-images.githubusercontent.com/73498763/124026618-49379c80-d9c8-11eb-8f26-3b9feb78828f.png" width="350">
 
 
 .
