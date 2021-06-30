@@ -51,7 +51,7 @@ A tela para envio de resposta permite ao administrador redigir um texto que ser�
 Quando a resposta é enviada, o usuário solicitante irá receber um alerta de notificação no "sino" localizado no canto superior direito do aplicativo, como nas imagens de exemplo abaixo:  
 
 
-<img src="./.attachments/(https://user-images.githubusercontent.com/73498763/124007263-978d7100-d9b1-11eb-9051-fd5fdef9f0ee.png)" width="250">  
+<img src="(https://user-images.githubusercontent.com/73498763/124007263-978d7100-d9b1-11eb-9051-fd5fdef9f0ee.png)" width="250">  
 
 
 E ao clicar na notificação, a tela de alertas é exibida:  
