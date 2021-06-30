@@ -38,7 +38,8 @@ Os motivos listados nos aplicativos dos clientes e prestadores são cadastrados 
 Além do e-mail enviado, um registro é gerado para verificação, análise e consulta e fica visível através da tela **Menu > Gestão de Relacionamentos> 
 Ocorrências > Listar**:  
 
-<img src="./.attachments/image-b8a5a61f-4bb0-4886-bea4-766cef74e0bf.png" width="500">  
+<img src="https://user-images.githubusercontent.com/73498763/124014928-8301a680-d9ba-11eb-97ef-e5a2f4c4e67e.png" width="500">  
+
 
 
 A partir desta tela é possível verificar quais os envolvidos, alterar o status da ocorrência para tratamento interno de resolução, e até mesmo responder a ocorrência para o usuário solicitante.  
