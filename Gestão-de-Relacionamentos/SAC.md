@@ -66,9 +66,9 @@ Apenas digite o texto desejado, e clique em "Enviar Resposta".
 <img src="./.attachments/image-968c2f15-c18a-4b0f-a092-a6d118833a99.png" width="300">
 
 ***-Após clicar no "sininho", é possivel visualizar a mensagem:***
-<img src="./.attachments/image-9422570c-e6de-4f1d-94ad-494a0b1d74d3.png" width="300">
+<img src="https://user-images.githubusercontent.com/73498763/124027598-720c6180-d9c9-11eb-88fe-64f8eeeee7fb.png" width="300">
 
-- Se o solicitante **não** estiver logado no app, ele não receberá o alerta, e a mensagem será enviada para o email cadastrado. Veja exemplo abaixo:
+- Se o solicitante **não** estiver logado no app, ele não receberá o alerta, e a mensagem será enviada para o e-mail cadastrado. Veja exemplo abaixo:
 
 <img src="./.attachments/image-dc7e503f-44d1-431e-9098-4cb334efc39d.png" width="650">
 
