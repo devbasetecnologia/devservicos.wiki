@@ -62,7 +62,7 @@ Ex.: 750px de largura por 250px de altura. Ou na proporção 3 por 1.
 
 
 
-**Exemplo de como é apresentado no app do passageiro.**
+**Exemplo de como é apresentado no app do Cliente.**
 
 <img src="https://user-images.githubusercontent.com/73498763/124168754-ec95b980-da7b-11eb-896f-d5bb6868cc8f.png" width="350">
 
