@@ -82,7 +82,7 @@ Apenas digite o texto desejado, e clique em "Enviar Resposta".
 
 ## **Resposta recebida no app**
 
-Quando a resposta é enviada, o usuário solicitante (passageiro ou prestador) irá receber um alerta de notificação no "sino" localizado no canto superior direito do aplicativo, como nas imagens de exemplo abaixo:
+Quando a resposta é enviada, o usuário solicitante (Cliente ou Prestador) irá receber um alerta de notificação no "sino" localizado no canto superior direito do aplicativo, como nas imagens de exemplo abaixo:
 
 <img src="https://user-images.githubusercontent.com/73498763/124028110-ff4fb600-d9c9-11eb-8d31-c6455d633eb6.png" width="300">
 
