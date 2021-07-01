@@ -52,7 +52,7 @@ Esse imagem (logo), trata-se da bolinha do meio da tela. É importante que seja 
 Ex: 600px por 600px
 
 
-<img src="https://user-images.githubusercontent.com/73498763/124168156-23b79b00-da7b-11eb-9bf6-48740fc8f3cd.png" width="350">
+<img src="https://user-images.githubusercontent.com/73498763/124168276-4c3f9500-da7b-11eb-85fd-4c240932d30e.png" width="350">
 
 - **Essa é a Foto Capa (imagem maior, ou Banner)**
 Essa imagem da capa, precisa ser retangular, do tipo paisagem.
