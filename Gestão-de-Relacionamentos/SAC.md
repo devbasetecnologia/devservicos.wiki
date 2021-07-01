@@ -11,7 +11,7 @@ O sistema possui a tela para controle de mensagens do SAC, que permite que Clien
 ## **Funcionamento nos apps**
 Para que um cliente ou prestador envie uma mensagem para o SAC da plataforma, o caminho é o mesmo nos respectivos apps. Menu "Configurações > Fale conosco".
 
-<img src="https://user-images.githubusercontent.com/73498763/124029472-8f422f80-d9cb-11eb-9d17-a26a55ced33a.png" width="250">.> .> .> .><img src="https://user-images.githubusercontent.com/73498763/124029639-bbf64700-d9cb-11eb-94a1-a55484d0a044.png" width="246">
+<img src="https://user-images.githubusercontent.com/73498763/124029472-8f422f80-d9cb-11eb-9d17-a26a55ced33a.png" width="250">.<img src="https://user-images.githubusercontent.com/73498763/124029639-bbf64700-d9cb-11eb-94a1-a55484d0a044.png" width="246">
 
 Após acessar esse menu, o app apresentará uma tela conforme abaixo, onde é possível verificar o telefone do SAC (conforme cadastrado na tela "Configurações > Sistema"), como também a opção de enviar uma mensagem direto pelo app.
 Para enviar a mensagem, basta informar um "Assunto" e a "Mensagem". Após isso clicar em "Enviar Mensagem".
