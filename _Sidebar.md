@@ -125,7 +125,7 @@
 
 
 -------- *** Em Construção *** --------    
--------- ***  Não Utilizar *** --------  
+-------- *** Não  Utilizar *** --------  
 
 ***--[Tipos](https://github.com/devbasetecnologia/devservicos/wiki/Tipos-de-ve%C3%ADculos)  
 ***--[Agrupamentos](https://github.com/devbasetecnologia/devservicos/wiki/Agrupamento-de-ve%C3%ADculos)  
