@@ -58,7 +58,7 @@ Ex: 600px por 600px
 Essa imagem da capa, precisa ser retangular, do tipo paisagem.
 Ex.: 750px de largura por 250px de altura. Ou na proporção 3 por 1.
 
-<img src="./.attachments/image-c18b4f73-a0db-49aa-b35e-e66dfdd0a74c.png" width="350">
+<img src="https://user-images.githubusercontent.com/73498763/124168529-a9d3e180-da7b-11eb-844d-679f256650a2.png" width="350">
 
 
 
