@@ -41,7 +41,7 @@ Além de escolher um cliente ou um prestador, os campos **"Descrição, Título,
 ## **Exemplo de alerta**
 Abaixo é possível visualizar um exemplo de como um alerta de notificação é exibido:
 
-<img src="./.attachments/image-110df3c0-3bbc-49c5-b9af-ff37abd3b5b0.png">
+<img src="https://user-images.githubusercontent.com/73498763/124484837-49e28100-dd82-11eb-9917-4cbdc237175f.png">
 
 - Após clicar no ícone do alerta ("sino"), será possível fazer a leitura desse alerta, conforme imagem abaixo, basta clicar em "LER":
 
