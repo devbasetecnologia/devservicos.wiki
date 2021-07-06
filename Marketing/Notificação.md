@@ -9,7 +9,7 @@ Se preferir, [clique aqui para ver o video sobre o assunto.](https://youtu.be/6F
 
 # **Notificação**
 
-Tela destinada a envio de notificação por e-mail, SMS e push (mensagens clicáveis enviadas por um site) para clientes e motoristas. Após envio o sistema grava o que foi enviado e grava o alcance desta notificação.
+Tela destinada a envio de notificação por e-mail, SMS e push (mensagens clicáveis enviadas por um site) para clientes e prestador. Após envio o sistema grava o que foi enviado e grava o alcance desta notificação.
 
 ## **Tela Notificação** 
 
