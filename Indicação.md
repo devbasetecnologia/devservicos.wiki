@@ -12,7 +12,7 @@
     + [Indicação PARA Cliente - Benefício "Crédito" adicionado ao saldo:](#indica--o-para-cliente---benef-cio--cr-dito--adicionado-ao-saldo-)
     + [Indicação PARA Prestador - Benefício "Isenção" no repasse:](#indica--o-para-prestador---benef-cio--isen--o--no-repasse-)
     + [Indicação PARA Prestador - Benefício "Crédito" adicionado ao saldo:](#indicação-para-prestador---benefício--crédito--adicionado-ao-saldo-)
-- [Indicação pelo app Passageiro](#indicação-pelo-app-passageiro)
+- [Indicação pelo app Cliente](#indicação-pelo-app-passageiro)
 - [Indicação pelo app Prestador](#indicação-pelo-app-prestador)
 - [Histórico de Indicações](#Histórico-de-Indicações)
 
