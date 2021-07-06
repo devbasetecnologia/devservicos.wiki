@@ -45,7 +45,7 @@ Abaixo é possível visualizar um exemplo de como um alerta de notificação é 
 
 - Após clicar no ícone do alerta ("sino"), será possível fazer a leitura desse alerta, conforme imagem abaixo, basta clicar em "LER":
 
-<img src="https://user-images.githubusercontent.com/73498763/124485075-94fc9400-dd82-11eb-8f10-7430ba492928.png"> ![image](https://user-images.githubusercontent.com/73498763/124607823-92fb0980-de44-11eb-84fa-60d79baa8db7.png)
+<img src="https://user-images.githubusercontent.com/73498763/124485075-94fc9400-dd82-11eb-8f10-7430ba492928.png"> ![image](https://user-images.githubusercontent.com/73498763/124608200-e705ee00-de44-11eb-9fac-38e049813f76.png)
 
 
 .
