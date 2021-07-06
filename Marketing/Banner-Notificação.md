@@ -34,7 +34,7 @@ Abaixo como acessar a tela de cadastro de banner de notificação. Menu: "Market
 ## **Exemplo**
 Abaixo é possível visualizar um exemplo de como um banner de notificação é exibido:
 
-<img src="https://user-images.githubusercontent.com/73498763/124623004-f6d7ff00-de51-11eb-87c0-4b0567a03e6e.png">
+<img src="https://user-images.githubusercontent.com/73498763/124623004-f6d7ff00-de51-11eb-87c0-4b0567a03e6e.png"> <img src=https://user-images.githubusercontent.com/73498763/124623703-93020600-de52-11eb-8191-68cf38e06112.png">
 
 <br></br>
 
