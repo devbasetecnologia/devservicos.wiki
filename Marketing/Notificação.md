@@ -76,7 +76,7 @@ Ao tocar na notificação, o app será aberto automaticamente, e a notificação
 
 **Atenção:** Caso você utilize a opção "Envia Push e Grava Alerta" (conforme explicado mais acima), além na notificação Push, o sistema enviará a mesma mensagem através de um alerta, e com isso, o usuário (prestador ou cliente) conseguirá visualizar a mensagem dentro do app, no ícone de "Alerta" (o simbolo do "sininho" no app).
 
-<img src="./.attachments/image-110df3c0-3bbc-49c5-b9af-ff37abd3b5b0.png" width="300">
+<img src="https://user-images.githubusercontent.com/73498763/124666182-096b2c00-de84-11eb-8c1f-0dcf8bdafeba.png" width="300">
 
-<img src="./.attachments/image-3b972a42-9eab-42e5-8d2b-83854ad6a986.png" width="300">
+<img src="https://user-images.githubusercontent.com/73498763/124666312-3e777e80-de84-11eb-9d8c-d38126063e63.png" width="300">
 
