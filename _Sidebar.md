@@ -65,12 +65,13 @@
 - [**Parcerias**](https://github.com/devbasetecnologia/devservicos/wiki/Parcerias)
 
 - [**Marketing**](https://github.com/devbasetecnologia/devservicos/wiki/Marketing)     
-[**Alerta de Notificações**](https://github.com/devbasetecnologia/devservicos/wiki/Alerta-de-Notifica%C3%A7%C3%B5es)  
---[Central de Alertas e seus tipos](https://github.com/devbasetecnologia/devservicos/wiki/Central-de-Alertas-e-seus-Tipos)    
+[Alertas](https://github.com/devbasetecnologia/devservicos/wiki/Alerta-de-Notifica%C3%A7%C3%B5es)  
+[Central de Alertas e seus tipos](https://github.com/devbasetecnologia/devservicos/wiki/Central-de-Alertas-e-seus-Tipos)    
 [Banner Notificação](https://github.com/devbasetecnologia/devservicos/wiki/Banner-Notifica%C3%A7%C3%A3o)  
 [Notificação](https://github.com/devbasetecnologia/devservicos/wiki/Notifica%C3%A7%C3%A3o)  
-[Publicidade](https://github.com/devbasetecnologia/devservicos/wiki/Publicidade)
-[Promoções](https://github.com/devbasetecnologia/devservicos/wiki/Promo%C3%A7%C3%B5es)  
+[Promoções](https://github.com/devbasetecnologia/devservicos/wiki/Promo%C3%A7%C3%B5es)    
+[Publicidade](https://github.com/devbasetecnologia/devservicos/wiki/Publicidade)  
+
 
 - [**Financeiro**](https://github.com/devbasetecnologia/devservicos/wiki/Financeiro)  
 [Menu Financeiro](https://github.com/devbasetecnologia/devservicos/wiki/Menu-Financeiro)  
