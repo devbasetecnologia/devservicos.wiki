@@ -70,7 +70,7 @@ Exemplo de uma notificação Push para enviar a todos os Clientes.
 Exemplo de recebimento da notificação Push no celular.
 Obs.: a aparência pode variar para cada tipo/modelo e configurações de cada celular.
 
-<img src="https://user-images.githubusercontent.com/73498763/124665587-4551c180-de83-11eb-8625-fc6cdc6663a8.png" width="350">
+<img src="https://user-images.githubusercontent.com/73498763/124665963-c446fa00-de83-11eb-9a40-d7c829fd9ec5.png" width="350">
 
 Ao tocar na notificação, o app será aberto automaticamente, e a notificação push sairá da área de mensagens do celular. (como qualquer outra notificação push)
 
