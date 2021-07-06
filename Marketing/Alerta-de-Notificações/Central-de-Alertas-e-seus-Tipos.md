@@ -5,7 +5,7 @@
 
 Central de alerta, mostra em tempo real as informações importantes relacionadas a clientes e prestadores que ocorrem no sistema, como por exemplo: Realização de recargas, envio de documentos, notificações no SAC, etc.
 
-Para acessar a Central de Alerta, clique no ícone com simbolo de um "sino" na parte superior da tela, dentro do login Admin. Abrirá uma caixa com uma lista, contendo as ultimas Notificações recebidas pelo sistema (conforme imagem de exemplo abaixo).
+Para acessar a Central de Alerta, clique no ícone com símbolo de um "sino" na parte superior da tela, dentro do login Admin. Abrirá uma caixa com uma lista, contendo as ultimas Notificações recebidas pelo sistema (conforme imagem de exemplo abaixo).
 - **Atenção:** A "central de alertas" tem um limite de 100 alertas. Caso atinja esse limite, os mais antigos não serão apresentados na central, mas continuarão visíveis no menu "Marketing > Alertas" durante sua validade (explicado mais abaixo).
 
 <img src="./.attachments/image-1545a443-bb09-4c6f-825d-7bf970e9e571.png">
@@ -36,24 +36,24 @@ O Cliente: '271 - ' fez mais de uma recarga no dia de hoje: '19/05/2020' "
 (envia motivo, ID e nome do prestador no alerta)
 Msg:
 "Prestador realizou uma recarga
-O prestador: '215 - Patric Motorista' realizou uma recarga."
+O prestador: '215 - Patric Prestador' realizou uma recarga."
 
 - Quando o prestador fizer uma alteração de cadastro 
 (envia motivo, ID e nome do cliente no alerta)
 Msg:
 "Veículo cadastrado pelo prestador
-O prestador: '215 - Patric Motorista' cadastrou um veículo para aprovação"
+O prestador: '215 - Patric Prestador' cadastrou um veículo para aprovação"
 
 - Referente ao Documento 
 Msg:
 "Cadastrado um novo documento
-O prestador: '215 - Patric Motorista' inseriu um novo documento para aprovação"
+O prestador: '215 - Patric Prestador' inseriu um novo documento para aprovação"
 
 - Quando o prestador fizer uma solicitação de emergência pelo botão de pânico 
 (envia motivo, ID e nome do cliente no alerta)
 Msg:
 "O prestador fez uma solicitação de emergência
-O prestador: '215 - Patric Motorista' fez uma chamada de emergência referente a solicitação nº '1941' e Cliente: '271 - ' "
+O prestador: '215 - Patric Prestador' fez uma chamada de emergência referente a solicitação nº '1941' e Cliente: '271 - ' "
 
 - Quando o cliente ou prestador enviar uma mensagem pelo SAC 
 (envia as informações do SAC, ID e nome no alerta)
@@ -65,7 +65,7 @@ O cliente: '271 - ' enviou uma mensagem para o SAC referente ao assunto: 'Tal' c
 Um cliente enviou uma mensagem para o SAC referente ao assunto: 'Tal' com a mensagem: 'Exemplo' "
 -Prestador Msg logado:
 "Nova mensagem para enviada para o SAC
-O prestador: '215 - Patric Motorista' enviou uma mensagem para o SAC referente ao assunto: 'Bom Dia' com a mensagem: 'Bom dia!!!' "
+O prestador: '215 - Patric Prestador' enviou uma mensagem para o SAC referente ao assunto: 'Bom Dia' com a mensagem: 'Bom dia!!!' "
 -Prestador Msg sem logar:
 "Nova mensagem para enviada para o SAC
 Um prestador enviou uma mensagem para o SAC referente ao assunto: 'Bom Dia' com a mensagem: 'Bom dia!!!' "
@@ -74,19 +74,19 @@ Um prestador enviou uma mensagem para o SAC referente ao assunto: 'Bom Dia' com 
 (envia motivo, ID e nome do cliente no alerta)
 -Cliente Msg:
 "O cliente criou uma nova ocorrência
-O cliente: '271 - ' criou uma nova ocorrência referente ao motivo: 'Motorista não é o mesmo do cadastro' com a mensagem: 'Exemplo' "
+O cliente: '271 - ' criou uma nova ocorrência referente ao motivo: 'Prestador não é o mesmo do cadastro' com a mensagem: 'Exemplo' "
 -Prestador Msg:
 "O prestador criou uma nova ocorrência
-O prestador: '215 - Patric Motorista' criou uma nova ocorrência referente ao motivo: 'Fui discriminado(a) ou assediado (a)' com a mensagem: 'Exemplo' "
+O prestador: '215 - Patric Prestador' criou uma nova ocorrência referente ao motivo: 'Fui discriminado(a) ou assediado (a)' com a mensagem: 'Exemplo' "
 
 - Quando o cliente ou prestador fizer uma avaliação com uma estrela só 
 (enviar motivo, ID e nome dos envolvidos no alerta)
 -Cliente Msg:
 "O prestador recebeu uma avaliação de 1 estrela
-O prestador: '215 - Patric Motorista' recebeu uma avaliação de 1 estrela do cliente: '271 - ' na solicitação nº '1939', com seguinte comentário: 'Apenas uma estrela' "
+O prestador: '215 - Patric Prestador' recebeu uma avaliação de 1 estrela do cliente: '271 - ' na solicitação nº '1939', com seguinte comentário: 'Apenas uma estrela' "
 -Prestador Msg:
 "O cliente recebeu uma avaliação de 1 estrela
-O cliente: '271 - ' recebeu uma avaliação de 1 estrela do motorista: '215 - Patric Motorista' na solicitação nº '1940', com seguinte comentário: 'Apenas uma estrela' "
+O cliente: '271 - ' recebeu uma avaliação de 1 estrela do Prestador: '215 - Patric Prestador' na solicitação nº '1940', com seguinte comentário: 'Apenas uma estrela' "
 
 - Quando o cliente criar uma solicitação de Itens Perdidos (devolução) 
 (envia motivo, ID, nome dos envolvidos, o item perdido e a observação do cliente no alerta)
