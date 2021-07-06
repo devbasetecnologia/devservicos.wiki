@@ -37,7 +37,7 @@ Após acessar esse menu, será apresentado a seguinte tela, para criação de um
 
 ![image](https://user-images.githubusercontent.com/73498763/98388508-a04fc200-2031-11eb-9880-bdd4fa9e2786.png)  
 
-1- ***ID:** Identificação. Campo preenchido de forma automática pelo sistema após finalizar (gravar) a campanha.
+1- **ID:** Identificação. Campo preenchido de forma automática pelo sistema após finalizar (gravar) a campanha.
 
 2- **Data/Hora Cadastro:** Data e hora que o cadastro da campanha foi realizado. Preenchido de forma automática pelo sistema após finalizar (gravar) a campanha.
 
