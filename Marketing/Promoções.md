@@ -162,11 +162,11 @@ Para exclusões basta ir na parte inferior da tela onde é exibida uma listagem 
 ## **Exemplo**
 Abaixo é um exemplo de como cupom é utilizado no app:
 
-<img src="./.attachments/image-bfb8e30c-7fb8-416a-887b-09400531c813.png">  
+![image](https://user-images.githubusercontent.com/73498763/125681016-a4a96872-dd16-4cba-a61f-0a4ebe36aa1e.png)  
 
 Após clicar no botão cupom, será aberta uma tela, onde o cliente poderá digitar o cupom desejado no campo "Cupom desconto" e depois clicar em aplicar.
 Caso, o cupom tenha sido criado na plataforma, marcando a opção **"Listar Cupom No APP"** (como explicado mais acima), o cliente conseguirá visualizar o cupom disponível nessa tela, bastando apenas clicar sobre ele, para que ele seja aplicado. Veja imagem abaixo:    
 
-<img src="https://user-images.githubusercontent.com/73498763/99678300-6c28c800-2a59-11eb-9fab-7d8c84781e05.png" width="350">
+<img src="https://user-images.githubusercontent.com/73498763/125681168-8e658469-c6de-4a4f-9efc-8762384de003.png" width="350">
 
 Ao clicar em aplicar o sistema ira fazer as validações dos filtros e datas/horas de validade e as vigências.
