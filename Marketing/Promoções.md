@@ -47,7 +47,7 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 2- **Hora Inicio Vigência**: Horário de inicio da vigência do uso do cupom. Este horário define a partir de que hora do "dia" que aquele cupom poderá ser aplicado.  
 
 3- **Hora Fim Vigência**: Horário do fim da vigência do uso do cupom. Este horário define até que hora do "dia" que aquele cupom poderá ser aplicado.
-**Obs: OS campos de vigência definem o intervalo de tempo de inicio e fim durante aquela dia ao qual poderá ser aplicado o cupom. Ex: No cupom cadastrado na imagem se fosse utilizar o cupom hoje ele só seria valido se eu o utiliza-se após as 4 da manha até as 22 da noite fora este horário o cupom não seria mais valido. (Esta vergência somente é valida dentro das datas e horários de validade do cupom.)**  
+**Obs: OS campos de vigência definem o intervalo de tempo de inicio e fim durante aquela dia ao qual poderá ser aplicado o cupom. 
 
 4- **Permitir que o cupom seja reutilizado pelo mesmo cliente**: Se marcado este campo e ter uma quantidade de uso preenchido o cupom poderá ser utilizado novamente pelo mesmo cliente respeitando a quantidade de uso.  
 
