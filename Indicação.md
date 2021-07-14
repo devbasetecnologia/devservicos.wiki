@@ -12,7 +12,7 @@
     + [Indicação PARA Cliente - Benefício "Crédito" adicionado ao saldo:](#indica--o-para-cliente---benef-cio--cr-dito--adicionado-ao-saldo-)
     + [Indicação PARA Prestador - Benefício "Isenção" no repasse:](#indica--o-para-prestador---benef-cio--isen--o--no-repasse-)
     + [Indicação PARA Prestador - Benefício "Crédito" adicionado ao saldo:](#indicação-para-prestador---benefício--crédito--adicionado-ao-saldo-)
-- [Indicação pelo app Cliente](#indicação-pelo-app-passageiro)
+- [Indicação pelo app Cliente](#indicação-pelo-app-Cliente)
 - [Indicação pelo app Prestador](#indicação-pelo-app-prestador)
 - [Histórico de Indicações](#Histórico-de-Indicações)
 
@@ -61,8 +61,8 @@ Após acessar esse menu, será apresentado a seguinte tela, para criação de um
 
 Os campos foram feitos para tentar facilitar o entendimento. Conforme vai sendo preenchido os campos, o sistema vai apresentando abaixo o que será considerado para cada campanha em questão (veja print de exemplo mais abaixo).  
 Como foi explicado nos campos acima, é possível criar campanhas individuais para cada Filial, Região, e até Cidade.   
-Além disso, o administrador pode criar 4 tipos diferentes de indicação, são eles: "DE Passageiro PARA Passageiro", "DE Passageiro PARA Prestador", "DE Prestador PARA Prestador" e "DE Prestador PARA Passageiro.  
-Em cada um desses tipos, é possível definir "Benefícios" diferentes para cada uma das partes envolvidas (passageiro e/ou prestador), conforme a "indicação" for utilizada.
+Além disso, o administrador pode criar 4 tipos diferentes de indicação, são eles: "DE Cliente PARA Cliente", "DE Cliente PARA Prestador", "DE Prestador PARA Prestador" e "DE Prestador PARA Cliente.  
+Em cada um desses tipos, é possível definir "Benefícios" diferentes para cada uma das partes envolvidas (Cliente e/ou Prestador), conforme a "indicação" for utilizada.
 
 - **Atenção:** O código de indicação que o sistema cria, **somente dará os benefícios para "quem indicou (DE)"**, se a pessoa que foi indicada **utilizar o código recebido ao fazer o cadastro no app e realizar uma solicitação**, de maneira que ela seja "finalizada". 
 - Já a pessoa **"que foi indicada (PARA)"**, ganhará o benefício logo **quando realizar o cadastro** se utilizar o código da indicação que recebeu.
@@ -124,18 +124,18 @@ Veja alguns exemplos abaixo:
 
 ![image](https://user-images.githubusercontent.com/73498763/98414149-9d68c780-2059-11eb-813e-efc174179018.png)
 
-# Indicação pelo app Passageiro
+# Indicação pelo app Cliente
 
-No Menu do app do passageiro, na parte superior, encontra-se o botão "Indique um amigo". Basta clicar nesse botão para verificar as opções disponíveis e informações dos benefícios dessa indicação.  
+No Menu do app do Cliente, na parte superior, encontra-se o botão "Indique um amigo". Basta clicar nesse botão para verificar as opções disponíveis e informações dos benefícios dessa indicação.  
 
 ![image](https://user-images.githubusercontent.com/73498763/98550011-4c83e980-227a-11eb-98c8-1c19d6925442.png)  
 
 Após clicar no botão, será apresentada as opções para indicação, conforme configurado em sua plataforma. 
-No exemplo abaixo, temos a indicação de um amigo (passageiro), ou a indicação de um professional (Prestador), bem como as informações referentes ao benefício que esse passageiro receberá se a indicação for utilizada:
+No exemplo abaixo, temos a indicação de um amigo (Cliente), ou a indicação de um professional (Prestador), bem como as informações referentes ao benefício que esse Cliente receberá se a indicação for utilizada:
 
 ![image](https://user-images.githubusercontent.com/73498763/98550107-71785c80-227a-11eb-93cc-4fdcc92ac206.png)  
 
-Nesse exemplo, clicamos sobre o botão "Gerar Código" no campo de "Indique para um amigo". Após clicar, o sistema irá gerar um Código, com a opção de compartilhar (conforme imagem abaixo). É possivel clicar no icone de compartilhamento, e depois selecionar a maneira que quer compartilhar esse código, por exemplo pelo "Whatsapp".  
+Nesse exemplo, clicamos sobre o botão "Gerar Código" no campo de "Indique para um amigo". Após clicar, o sistema irá gerar um Código, com a opção de compartilhar (conforme imagem abaixo). É possível clicar no ícone de compartilhamento, e depois selecionar a maneira que quer compartilhar esse código, por exemplo pelo "Whatsapp".  
 
 ![image](https://user-images.githubusercontent.com/73498763/98556837-40038f00-2282-11eb-963f-5370a3693829.png)
 
@@ -151,11 +151,11 @@ No Menu do app do prestador, na parte superior, encontra-se o botão "Indique um
 ![image](https://user-images.githubusercontent.com/73498763/98577193-57e70d00-229a-11eb-8c3a-983cb4e628ec.png)
 
 Após clicar no botão, será apresentada as opções para indicação, conforme configurado em sua plataforma. 
-No exemplo abaixo, temos a indicação de um amigo (passageiro), ou a indicação de um professional (Prestador), bem como as informações referentes ao benefício que esse prestador receberá se a indicação for utilizada:
+No exemplo abaixo, temos a indicação de um amigo (Cliente), ou a indicação de um professional (Prestador), bem como as informações referentes ao benefício que esse prestador receberá se a indicação for utilizada:
 
 ![image](https://user-images.githubusercontent.com/73498763/98578401-135c7100-229c-11eb-9bb8-d579e03158fb.png)
 
-Nesse exemplo, clicamos sobre o botão "Gerar Código" no campo de "Indique para um profissional". Após clicar, o sistema irá gerar um Código, com a opção de compartilhar (conforme imagem abaixo). É possivel clicar no icone de compartilhamento, e depois selecionar a maneira que quer compartilhar esse código, por exemplo pelo "Whatsapp". 
+Nesse exemplo, clicamos sobre o botão "Gerar Código" no campo de "Indique para um profissional". Após clicar, o sistema irá gerar um Código, com a opção de compartilhar (conforme imagem abaixo). É possível clicar no ícone de compartilhamento, e depois selecionar a maneira que quer compartilhar esse código, por exemplo pelo "Whatsapp". 
 
 ![image](https://user-images.githubusercontent.com/73498763/98578884-a7c6d380-229c-11eb-9d4d-434d18ab83dc.png)
 
