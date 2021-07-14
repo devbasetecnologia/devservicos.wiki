@@ -71,7 +71,7 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 
 Veja exemplo:  
   
-<img src="https://user-images.githubusercontent.com/73498763/99678300-6c28c800-2a59-11eb-9fab-7d8c84781e05.png" width="350">
+<img src=https://user-images.githubusercontent.com/73498763/99678300-6c28c800-2a59-11eb-9fab-7d8c84781e05.png>
   
 
 <br></br>
