@@ -40,7 +40,7 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 9- **Hora do Fim**: Horário de validade de uso do cupom, após a data e este horário não poderá mais ser aplicado o cupom.  
 
 
-<img src="https://user-images.githubusercontent.com/73498763/125678506-423208d2-12dc-4d2a-a152-73228bf6946e.png">
+<img src="https://user-images.githubusercontent.com/73498763/125678674-daba731f-8ee8-4fe2-85f2-9d667845a1a8.png" width="200">
 
 1- **Quantidade de Uso**: Campo para definir quantidade de vezes que o cupom gerado poderá ser utilizado. Caso este campo seja informado o mesmo cupom poderá ser utilizado a quantidade de vezes informado neste campo.  
 
