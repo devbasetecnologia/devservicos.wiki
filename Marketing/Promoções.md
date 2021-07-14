@@ -51,10 +51,10 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 
 4- **Permitir que o cupom seja reutilizado pelo mesmo cliente**: Se marcado este campo e ter uma quantidade de uso preenchido o cupom poderá ser utilizado novamente pelo mesmo cliente respeitando a quantidade de uso.  
 
-5- **Ignorar tarifa mínima ao aplicar desconto na solicitação**: Se o campo for marcado na criação do cupom, ao calcular o desconto sobre o valor da solicitação e este valor for menor que o definido na **"Tarifa Mínima"** na tela de configuração de [Serviços Por Região](https://github.com/devbasetecnologia/devservicos/wiki/Servi%C3%A7os-Por-Regi%C3%A3o) o sistema ira ignorar a tarifa minima configurada e cobrará o valor que foi calculado com desconto. Se não for marcado ele cobrará a tarifa minima definida.  
+5- **Ignorar tarifa mínima ao aplicar desconto na solicitação**: Se o campo for marcado na criação do cupom, ao calcular o desconto sobre o valor da solicitação e este valor for menor que o definido na **"Tarifa Mínima"** na tela de configuração de [Serviços Por Região](https://github.com/devbasetecnologia/devservicos/wiki/Servi%C3%A7os-Por-Regi%C3%A3o) o sistema ira ignorar a tarifa mínima configurada e cobrará o valor que foi calculado com desconto. Se não for marcado ele cobrará a tarifa mínima definida.  
 **Exemplo**
 
-- **Tarifa Minima: 5** 
+- **Tarifa Mínima: R$ 5,00** 
 - **Desconto fixo de R$ 2,00** 
 - **Valor da solicitação R$ 6,50**
 
@@ -67,7 +67,7 @@ Para acessar a tela de cadastro de promoção, menu "Marketing > Promoções.
 6- **Campanha**: Campo para informar em forma de texto uma descrição para uma campanha, campo informativo e só é necessário informar na geração em lote exemplificado abaixo nesta documentação.  
 
 
-7- **"Listar Cupom No APP"**: Marque esse campo, para que quando alguem for tentar utilizar um cupom, ele aparecerá na tela de cupom do app como disponivel para utilização. Bastando apenas clicar no cupom (sem precisar digitar). Isso desde que o cupom esteja apto para o cliente (região, horario, etc).  
+7- **"Listar Cupom No APP"**: Marque esse campo, para que quando alguém for tentar utilizar um cupom, ele aparecerá na tela de cupom do app como disponível para utilização. Bastando apenas clicar no cupom (sem precisar digitar). Isso desde que o cupom esteja apto para o cliente (região, horario, etc).  
 
 Veja exemplo:  
   
@@ -135,7 +135,7 @@ _**Obs: Verifique que os filtros de cliente, quantidade de uso e opção de marc
 4. Para geração em lote basta clicar no botão "Gerar" e o sistema gerará os cupons conforme o preenchimento.
 <img src="./.attachments/image-3619400e-d49a-4c74-8db2-b28ee36597d3.png">
 
- - Caso queira abortar a geração é so clicar no botão "Cancelar" que o sistema irá ocultar os campos e exibir os filtros ocultos novamente
+ - Caso queira abortar a geração é só clicar no botão "Cancelar" que o sistema irá ocultar os campos e exibir os filtros ocultos novamente
  
 <img src="./.attachments/image-30e274a7-708f-4704-9ace-1bd467e1676e.png">
 
