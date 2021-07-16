@@ -42,7 +42,7 @@ Cada movimentação que altera os saldos dos clientes, prestadores ou da platafo
 
 # Edição de Saldo ou Pagamento
 ---
-O administrador pode realizar a edição do saldo do prestador e do cliente diretamente através de seu cadastro, ou pode alterar o registro de pagamento da solicitação, para realizar alguma correção, e isso impactará no saldo do cliente e do motorista envolvido. Para mais detalhes, **[Clique Aqui](https://github.com/devbasetecnologia/devservicos/wiki/Edi%C3%A7%C3%B5es-de-saldo-e-de-pagamento)**
+O administrador pode realizar a edição do saldo do prestador e do cliente diretamente através de seu cadastro, ou pode alterar o registro de pagamento da solicitação, para realizar alguma correção, e isso impactará no saldo do cliente e do prestador envolvido. Para mais detalhes, **[Clique Aqui](https://github.com/devbasetecnologia/devservicos/wiki/Edi%C3%A7%C3%B5es-de-saldo-e-de-pagamento)**
 
 # Outras Informações Relevantes
 ---
@@ -80,7 +80,7 @@ Ao cadastrar o cartão, é feita uma verificação para garantir que o cartão �
 Contas abertas com CPF não poderão utilizar o Zero Auth.**
 
 Quando o cliente faz uma solicitação, é feita novamente esta verificação antes mesmo da solicitação ser criada. Caso o retorno da verificação seja autorizado, a solicitação é criada e liberado para o sistema.
-No momento da finalização da solicitação, quando o motorista clica no botão "**Finalizar Viagem**", o sistema cria uma transação de cobrança com o cartão em questão, que foi liberado pelo ZeroAuth.
+No momento da finalização da solicitação, quando o prestador clica no botão "**Finalizar Viagem**", o sistema cria uma transação de cobrança com o cartão em questão, que foi liberado pelo ZeroAuth.
 Na maioria dos casos, a transação é autorizada, a cobrança é feita e a plataforma tem o saldo creditado em sua conta da Cielo.
 Em alguns casos, a transação não é autorizada por limite do valor da solicitação indisponível (lembre-se, o ZeroAuth não verifica o saldo disponível do limite do cartão, apenas se possui um limite disponível). 
  - **Exemplo:** O cartão do cliente está válido, faturas em dia, no entanto, num caso hipotético onde o cliente possui um limite mensal de R$ 100,00 e para o mês atual o limite utilizado já ultrapassou dos R$ 90,00. Se a solicitação for finalizada com um valor de R$ 12,00, provavelmente a transação não será autorizada.
@@ -89,7 +89,7 @@ Nestes casos o sistema finaliza a solicitação, coloca o valor da solicitação
  - - **Cartão ZeroAuth:**
 Status de um cartão cadastrado que passou pelo ZeroAuth; 
 Um cartão que teve a última transação de pagamento de uma solicitação **Autorizada**;
-Nesse Status o sistema utiliza a verificação de ZeroAuth para liberar a solicitação, e caso o ZeroAuth retorne como Autorizado a solicitação é criada e um motorista poderá atendê-la. Ao finalizar a solicitação o sistema enviará para a Cielo uma transação com o valor da corrida finalizada para efetuar a cobrança.
+Nesse Status o sistema utiliza a verificação de ZeroAuth para liberar a solicitação, e caso o ZeroAuth retorne como Autorizado a solicitação é criada e um prestador poderá atendê-la. Ao finalizar a solicitação o sistema enviará para a Cielo uma transação com o valor da corrida finalizada para efetuar a cobrança.
 Caso a Cielo aprove a transação, o valor é capturado (cobrança efetivada) e estará disponível na conta da Cielo para a plataforma;
 Caso a Cielo **NÃO aprove** a transação, o sistema irá gravar o valor da solicitação não autorizada em forma de saldo negativo para o cliente, criar um registro de saldo pendente e adicional a isso, alterar o Status do Cartão para "**Cartão 1ª Chance**", e na próxima solicitação com este cartão, o sistema irá seguir a regra informada abaixo.
 
@@ -101,7 +101,7 @@ Se por algum motivo não for possível capturar a transação previamente aprova
 
 
 **Preciso utilizar o ZeroAuth?**
-R: As solicitações feitas pelo sistema dependem de muitas variáveis para serem atendidas, desde disponibilidade de motoristas, aceitação dos motoristas, recálculo de valores e etc. Em caso de recálculo, a transação que foi enviada inicialmente tem de ser cancelada e criada um nova. Em caso de cancelamento por qualquer motivo, como: motorista não aceitou, motorista aceitou e cancelou, cliente cancelou entre outros, a transação também precisa ser cancelada.
+R: As solicitações feitas pelo sistema dependem de muitas variáveis para serem atendidas, desde disponibilidade de prestador, aceitação dos prestadores, recálculo de valores e etc. Em caso de recálculo, a transação que foi enviada inicialmente tem de ser cancelada e criada um nova. Em caso de cancelamento por qualquer motivo, como: prestador não aceitou, prestador aceitou e cancelou, cliente cancelou entre outros, a transação também precisa ser cancelada.
 Esses cancelamentos e alterações nas solicitações podem fazer com que os cartões dos clientes caiam no sistema de Antifraude do Gateway de pagamento, e com isso o cartão pode ser bloqueado no Gateway como um todo, ou seja, corre o risco de ter suas transações não aprovadas até mesmo nas maquininhas (POS) da Cielo. 
 
 ***Atenção:** Essas são as explicações de como funciona o ZeroAuth. Porém, conforme informado mais acima, sugerimos deixar a função ZeroAuth desligada. Dessa forma a verificação do saldo será realizada na autorização.*
