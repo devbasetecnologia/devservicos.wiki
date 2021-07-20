@@ -46,12 +46,14 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 6- **Depende do Prestador:** Marcando essa opção, define se o pagamento aparece para todos os prestadores ou não.
 - Se este indicador **estiver marcado**, o tipo de pagamento estará disponível apenas para os prestadores que estiverem selecionados. Se **NÃO estiver marcado**, todos os prestadores terão este tipo de pagamento ativo.
 
-7- **Viagem:** Marque essa opção se esse tipo de pagamento será utilizado para solicitações do tipo "viagem".
+7- **Calcular Retorno Para Pagamento:** Marque essa opção se deseja...(finalizar)
 
-8- **Entrega:** Marque essa opção se esse tipo de pagamento será utilizado para solicitações do tipo "Entrega" (coleta x entrega). 
-- **Atenção:** se o tipo de pagamento for utilizado para entrega, ele não poderá utilizar a "Taxa Fixa", somente a "Taxa Percentual" (caso queira).
+8- **Serviços Profissionais:** Marque essa opção se esse ......(finalizar)  
 
-9- **Gravar:** Para incluir um novo registro, basta popular cada um dos campos, e **Gravar**.
+9- **Permitir Desabilitar o Tipo de Pagamento Pelo Prestador:** Selecionando esta opção como o nome já diz você permite que o Prestador desabilite o Tipo de pagamento que não deseja atender no momento, diretamente no App do Prestador.
+Ex: Atendimentos Noturnos quero receber apenas em Cartão App ou Máquininha, posso desabilitar a opção Dinheiro.
+
+10- **Gravar:** Para incluir um novo registro, basta popular cada um dos campos, e **Gravar**.
 
 
 ## **Relação de Tipos de pagamento**
