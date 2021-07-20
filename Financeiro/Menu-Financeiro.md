@@ -60,7 +60,7 @@ Ex: Atendimentos Noturnos quero receber apenas em Cartão App ou Máquininha, po
 No final da tela, existe uma Grid que lista os Serviços por Região já cadastrados. 
 - **Atenção:** Os registros que não tem o ícone de excluir, são obrigatórios no sistema, eles não devem ser editados, apenas inativados caso o administrador do sistema não queira utilizar esse tipo de pagamento.
 
-<img src="./.attachments/image-89fa6060-9be8-485a-bcf4-dee5131644e3.png">
+![image](https://user-images.githubusercontent.com/73498763/126344524-a7114102-d15a-43c7-aec2-0a78861b6944.png)  
 
 1- **Editar:** Clique nesse ícone, para editar um tipo de pagamento.
 
