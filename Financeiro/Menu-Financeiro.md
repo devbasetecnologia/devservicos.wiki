@@ -22,7 +22,8 @@ Através do menu **Financeiro > Bancos** é possível cadastrar os bancos que po
 Através do menu **Financeiro > Tipo de Pagamento**, é possível configurar quais são os tipos de pagamento aceitos pelo sistema para a realização de solicitações.
 Ao acessar a função, será apresentada uma tela em modo de inclusão de novo registro, com todos os campos em branco:
 
-<img src="https://user-images.githubusercontent.com/73498763/126340756-d2a152ac-0c3b-4a5e-8188-6e3560204459.png">
+![image](https://user-images.githubusercontent.com/73498763/126340756-d2a152ac-0c3b-4a5e-8188-6e3560204459.png)  
+
 
 1- **Descrição:** A Descrição aparecerá no aplicativo indicando qual é a forma de pagamento.
 
