@@ -46,7 +46,7 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 6- **Depende do Prestador:** Marcando essa opção, define se o pagamento aparece para todos os prestadores ou não.
 - Se este indicador **estiver marcado**, o tipo de pagamento estará disponível apenas para os prestadores que estiverem selecionados. Se **NÃO estiver marcado**, todos os prestadores terão este tipo de pagamento ativo.
 
-Campo Desativado - **Calcular Retorno Para Pagamento:** Opção desativada do DevServiços.
+**Campo Desativado** - **Calcular Retorno Para Pagamento:** Opção desativada do DevServiços.
 
 7- **Serviços Profissionais:** Marque essa opção se esse deseja habilitar este meio de pagamento para os Serviços Profissionais.  
 
