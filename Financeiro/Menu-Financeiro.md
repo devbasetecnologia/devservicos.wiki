@@ -48,7 +48,7 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 
 7- **Calcular Retorno Para Pagamento:** Marque essa opção se deseja...(finalizar)
 
-8- **Serviços Profissionais:** Marque essa opção se esse ......(finalizar)  
+8- **Serviços Profissionais:** Marque essa opção se esse deseja habilitar este meio de pagamento para os Serviços Profissionais.  
 
 9- **Permitir Desabilitar o Tipo de Pagamento Pelo Prestador:** Selecionando esta opção como o nome já diz você permite que o Prestador desabilite o Tipo de pagamento que não deseja atender no momento, diretamente no App do Prestador.
 Ex: Atendimentos Noturnos quero receber apenas em Cartão App ou Máquininha, posso desabilitar a opção Dinheiro.
