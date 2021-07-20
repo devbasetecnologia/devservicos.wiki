@@ -22,7 +22,7 @@ Através do menu **Financeiro > Bancos** é possível cadastrar os bancos que po
 Através do menu **Financeiro > Tipo de Pagamento**, é possível configurar quais são os tipos de pagamento aceitos pelo sistema para a realização de solicitações.
 Ao acessar a função, será apresentada uma tela em modo de inclusão de novo registro, com todos os campos em branco:
 
-![image](https://user-images.githubusercontent.com/73498763/126340756-d2a152ac-0c3b-4a5e-8188-6e3560204459.png)  
+![image](https://user-images.githubusercontent.com/73498763/126367273-2ce08b91-268f-400f-ad4e-1ddafb31a4d8.png)  
 
 
 1- **Descrição:** A Descrição aparecerá no aplicativo indicando qual é a forma de pagamento.
@@ -46,14 +46,14 @@ Dessa forma a plataforma "deixará" de receber esse valor (no caso receberá "a 
 6- **Depende do Prestador:** Marcando essa opção, define se o pagamento aparece para todos os prestadores ou não.
 - Se este indicador **estiver marcado**, o tipo de pagamento estará disponível apenas para os prestadores que estiverem selecionados. Se **NÃO estiver marcado**, todos os prestadores terão este tipo de pagamento ativo.
 
-7- **Calcular Retorno Para Pagamento:** Marque essa opção se deseja...(finalizar)
+ - **Calcular Retorno Para Pagamento:** Opção desativada do DevServiços.
 
-8- **Serviços Profissionais:** Marque essa opção se esse deseja habilitar este meio de pagamento para os Serviços Profissionais.  
+7- **Serviços Profissionais:** Marque essa opção se esse deseja habilitar este meio de pagamento para os Serviços Profissionais.  
 
-9- **Permitir Desabilitar o Tipo de Pagamento Pelo Prestador:** Selecionando esta opção como o nome já diz você permite que o Prestador desabilite o Tipo de pagamento que não deseja atender no momento, diretamente no App do Prestador.
-Ex: Atendimentos Noturnos quero receber apenas em Cartão App ou Máquininha, posso desabilitar a opção Dinheiro.
+8- **Permitir Desabilitar o Tipo de Pagamento Pelo Prestador:** Selecionando esta opção como o nome já diz você permite que o Prestador desabilite o Tipo de pagamento que não deseja atender no momento, diretamente no App do Prestador.
+Ex: Atendimentos Noturnos o prestador quer receber apenas em Cartão App ou Máquininha de Cartão, ele pode desabilitar a opção Tipo de pagamento Dinheiro, caso esta opção estava marcada.
 
-10- **Gravar:** Para incluir um novo registro, basta popular cada um dos campos, e **Gravar**.
+9- **Gravar:** Para incluir um novo registro, basta popular cada um dos campos, e **Gravar**.
 
 
 ## **Relação de Tipos de pagamento**
