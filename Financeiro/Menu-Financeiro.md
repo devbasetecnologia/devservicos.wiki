@@ -97,9 +97,9 @@ Através do menu **Financeiro > Configurar Acertos**, é possível acessar a tel
 
 10- **Pós Pago - Dias Tolerância:** Permite que o prestador pague a quantidade de dias configurada após a data de vencimento. Por exemplo: Se um prestador tem vencimento mensal para dia 20, e o campo **Pós Pago - Dias Tolerância** estiver com um valor de 3, o prestador poderá pagar até o dia 24.
 
-11- **Pré-Pago - Valor Mínimo para Saque:** Campo que é configurado um limite mínimo para o prestador Pré-Pago solicitar Saque do Saldo de sua Carteira.
+11- **Pré-Pago - Valor Mínimo para Saque:** Campo de configuração de limite mínimo para o prestador Pré-Pago solicitar Saque do Saldo de sua Carteira direto para a Plataforma.
 
-12- **Pós-Pago - Valor Mínimo para Saque:** Campo que é configurado um limite mínimo para o prestador Pós-Pago solicitar Saque do Saldo de sua Carteira.
+12- **Pós-Pago - Valor Mínimo para Saque:** Campo de configuração de limite mínimo para o prestador Pós-Pago solicitar Saque do Saldo de sua Carteira direto para a Plataforma.
 
 
 # Tipo de Pagamento Acerto
