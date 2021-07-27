@@ -22,13 +22,13 @@ Neste documento serão detalhadas as formas de consultar este histórico e tamb�
 # Visualização do Saldo
 ---
 ## App do Cliente
-O cliente pode visualizar seu sado através do menu, escolhendo opção **Forma de Pagamento** e tocando sobre o valor de seu saldo atual.  
+O cliente pode visualizar seu saldo através do menu, escolhendo opção **Forma de Pagamento** e tocando sobre o valor de seu saldo atual.  
  
 <img src="./.attachments/image-6eedc64b-5513-425a-9290-24b2e141c41e.png" width="240">   <img src="./.attachments/image-0c1aee46-3fea-46d1-9876-493312a58ada.png" width="240">  <img src="./.attachments/image-dabd87f9-0a66-41bd-afab-1af787fcf6e1.png" width="240">
 
 
 ## App do Prestador
-O prestador pode visualizar seu sado através do menu, escolhendo opção **Financeiro** e tocando sobre o valor de seu saldo atual.  
+O prestador pode visualizar seu saldo através do menu, escolhendo opção **Financeiro** e tocando sobre o valor de seu saldo atual.  
  
 <img src="./.attachments/image-e89c705c-c5bd-4560-a579-7d4a54d14d28.png" width="240">   <img src="./.attachments/image-f445b2cd-e927-4c80-9665-096cb61ccd8c.png" width="240">  <img src="./.attachments/image-d7c9d5e5-b6c8-4536-953f-da61fbfff6ad.png" width="240">
 
