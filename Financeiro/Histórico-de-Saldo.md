@@ -44,7 +44,7 @@ No vídeo a baixo há uma breve demonstração das funcionalidades da tela.
 
 ### Marcar movimentações do prestador como confirmadas
 
-Quando é feito um acerto por período, as movimentações que foram pagas naquele período são marcadas como **Confirmado**. Caso seja necessário marcar alguma solicitação que não foi realizada o acerto, ou que o acerto foi realizado de outra forma e ela precisa ser marcada como confirmada, é possível fazer issto pela tela **Financeiro > Hist. Saldo Motorista**.
+Quando é feito um acerto por período, as movimentações que foram pagas naquele período são marcadas como **Confirmado**. Caso seja necessário marcar alguma solicitação que não foi realizada o acerto, ou que o acerto foi realizado de outra forma e ela precisa ser marcada como confirmada, é possível fazer issto pela tela **Financeiro > Hist. Saldo Profissional**.
 Para isso basta clicar no botão **Marcar Confirmado** ou **Desmarcar Confirmado**, e isso fará com que **todas as movimentações filtradas** sejam marcadas/desmarcadas como confirmado.  
 
 <img src="./.attachments/image-9e243b36-8791-4a9b-9f19-02e5742c0753.png">
@@ -63,7 +63,7 @@ As alterações marcadas como confirmadas não aparecem no relatório financeiro
   - **8 - Edição de Pagamento**: Credita saldo ao cliente quando o administrador edita o pagamento de uma solicitação, alterando o valor total da mesma, e atribui a ela um valor **menor** do que o atual (somente para solicitações com tipo de pagamento via app. Ex: cartão, faturado e pago com saldo da carteira).
   - **20 - Cancelamento Administrador**: Credita saldo para cliente quando o administrador cancela uma solicitação finalizada que foi paga com saldo;
  **OU** uma solicitação cancelada pelo cliente ou prestador em que a taxa de cancelamento foi debitada do cliente e **não** foi paga pelo cartão de crédito. 
-    - **Exemplo:** Cliente teve sua solicitação cancelada pelo motorista e ficou como o saldo negativo injustamente. O administrador cancela esta solicitação pelo painel e esta taxa de cancelamento é devolvida ao cliente.
+    - **Exemplo:** Cliente teve sua solicitação cancelada pelo profissional e ficou como o saldo negativo injustamente. O administrador cancela esta solicitação pelo painel e esta taxa de cancelamento é devolvida ao cliente.
   - **23 - Solicitação Finalizada - Saldo Pendente**: Credita o valor do Saldo Pendente (de uma corrida anteriormente cancelada ou que tenha gerado saldo negativo para o cliente) para o cliente quando uma solicitação é finalizada.
     - **Exemplo:** O cliente cancelou uma solicitação e foi multado com a taxa de cancelamento de **R$ 5,00**, seu saldo ficou **R$ -5,00**.
 Na próxima solicitação deste cliente este valor foi pago como saldo pendente. Uma solicitação que custaria **R$ 10,00** cobrou **R$ 15,00** devido ao saldo pendente. No momento do pagamento dessa solicitação o cliente volta a ter o saldo **R$ 0,00**.  
