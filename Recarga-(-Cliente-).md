@@ -30,4 +30,4 @@ Após gravar o cliente terá este valor adicionado ao seu saldo.
 
 Caso o saldo esteja negativo anteriormente, a tela irá trazer automaticamente a operação preenchida como **Adicionar ao Saldo** e o valor suficiente para **zerar** o saldo, podendo ser alterado para o valor que o administrador desejar
 
-Esta movimentação ira criar um registro na tabela de saldo do cliente com o Motivo Saldo: **2 - Recarga**, mais informações podem ser encontradas no link a seguir: [Histórico de Saldo](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/36/Hist%C3%B3rico-de-Saldo)
+Esta movimentação ira criar um registro na tabela de saldo do cliente com o Motivo Saldo: **2 - Recarga**, mais informações podem ser encontradas no link a seguir: [Histórico de Saldo](https://github.com/devbasetecnologia/devservicos/wiki//Hist%C3%B3rico-de-Saldo?anchor=painel-do-administrador)
