@@ -4,7 +4,7 @@
 É possível fazer a recarga para o Cliente tanto pelo aplicativo quanto pela área do administrador. Abaixo encontra-se um passo a passo de como se adicionar um valor ao saldo do cliente através da recarga.
 # APP
 ---
-Para que a opção **"Adicionar Saldo"** esteja presente no app do passageiro (conforme mostrado mais abaixo), primeiramente é necessário acessar o menu **"Financeiro > Tipo de pagamento acerto"**, e marcar a opção **"Utiliza Recarga Cliente" dentro do tipo "Cartão de Crédito"**.
+Para que a opção **"Adicionar Saldo"** esteja presente no App do Cliente (conforme mostrado mais abaixo), primeiramente é necessário acessar o menu **"Financeiro > Tipo de pagamento acerto"**, e marcar a opção **"Utiliza Recarga Cliente" dentro do tipo "Cartão de Crédito"**.
 
 <img src="./.attachments/image-cf6fd1e2-8c79-4369-b8ee-b28336f94981.png">
 
