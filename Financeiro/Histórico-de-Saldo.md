@@ -38,7 +38,7 @@ O administrador pode visualizar os históricos do saldo do cliente, do prestador
 <img src="./.attachments/image-7db8aa3c-ec1e-4b6a-8764-1a45ee07f373.png">  
 
 Cada uma das telas tem uma lista do histórico de saldo da entidade escolhida onde é possível se filtrar a data desejada, os participantes da movimentação qual o pedido ou pagamento que gerou este registro etc. 
-No vídeo a baixo há uma breve demonstração das funcionalidades da tela.
+No vídeo abaixo há uma breve demonstração das funcionalidades da tela.  
  
 
 ![historicosaldo](https://user-images.githubusercontent.com/73498763/130140732-3f6138fc-c80a-41ca-ab97-3417768cb81e.gif)
