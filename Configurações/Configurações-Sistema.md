@@ -34,7 +34,7 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 4- **Sessão minutos prestador:**(legado - Sem utilidade);  
 
-5- **Tentativas solicitação:** Quantidade de vezes em que o Serviço de envio de chamadas tenta enviar a solicitação para um prestador (quantos motoristas o sistema deve chamar até atingir o status **Excedeu Tentativas**);
+5- **Tentativas solicitação:** Quantidade de vezes em que o Serviço de envio de chamadas tenta enviar a solicitação para um prestador (quantos prestadores o sistema deve chamar até atingir o status **Excedeu Tentativas**);
 
 6- **Timeout aceite solicitação:** Tempo (em segundos) em que a solicitação aguarda uma resposta (se aceita ou rejeita) do prestador. Depois deste período, a solicitação é enviada para outro. **OBS: NUNCA DEIXE ESTE CAMPO COM VALOR ABAIXO DE 15 SEGUNDOS**;
 
@@ -92,7 +92,7 @@ Tempo (em minutos) após o horário agendado, que o prestador poderá iniciar a 
 <img src="./.attachments/image-7fc4627e-1c43-46fd-a65e-2e77c08afe1a.png">
 
 - Quantidade de prestadores próximos: O número informado nesse campo, representa a quantidade máxima de imagens de veículos que aparecerão próximos da origem da solicitação, caso haja essa quantidade de prestadores online. 
-Se o número de prestadores online nessa região e raio informado for menor do que o valor que consta nesse campo, o sistema mostrará o valor real de motoristas online.
+Se o número de prestadores online nessa região e raio informado for menor do que o valor que consta nesse campo, o sistema mostrará o valor real de prestadores online.
 (Recomendamos não definir um valor muito alto nesse campo, para não gerar lentidão nos aparelhos dos passageiros ao consultar. Lembre-se, quanto mais informações geradas na tela do celular, maior o consumo de memória).
 **Sugerimos utilizar até 20 prestadores nesse campo.**
 
@@ -116,7 +116,7 @@ Se o número de prestadores online nessa região e raio informado for menor do q
 
 <img src="./.attachments/image-2ebf8207-7e39-4f61-a7f5-2c52c132702e.png" width="250">
 
-2- **Tela Encontrar passageiro:** No app do motorista, isso decide se mostra os botões "Encontrar o passageiro" e "Cheguei no local de origem" antes do botão "Iniciar viagem";
+2- **Tela Encontrar passageiro:** No app do prestador, isso decide se mostra os botões "Encontrar o passageiro" e "Cheguei no local de origem" antes do botão "Iniciar viagem";
 
 3- **Foto do cliente Obrigatória:** No aplicativo do cliente, durante o cadastro é obrigatório informar uma imagem para o perfil para completar o cadastro;
 
@@ -179,7 +179,7 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
  
 16- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "13" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/54/Configura%C3%A7%C3%B5es-Sistema?anchor=**campos-diversos**), veja mais acima;
 
-17- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao motorista ter acesso ao número de telefone do passageiro (veja abaixo);
+17- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao prestador ter acesso ao número de telefone do passageiro (veja abaixo);
 
 <img src="./.attachments/image-d57f62a3-a56a-49b1-a214-691b666ffe9c.png" width="250">.... <img src="./.attachments/image-52bd4141-a373-4c29-bba6-183609be3dc8.png" width="250">
 
