@@ -5,7 +5,7 @@
 
 # Introdução
 
-O administrador pode realizar a edição do saldo do prestador e do cliente diretamente através de seu cadastro, ou pode alterar o registro de pagamento da solicitação, para realizar alguma correção, e isso impactará no saldo do cliente e do motorista envolvido.
+O administrador pode realizar a edição do saldo do prestador e do cliente diretamente através de seu cadastro, ou pode alterar o registro de pagamento da solicitação, para realizar alguma correção, e isso impactará no saldo do cliente e do prestador envolvido.
 
 # Edição de Saldo - Cliente
 Para editar o saldo do cliente basta, através do menu **Clientes > Listar**, selecionar o cliente desejado, clicar em **Ações > Alterar Cadastro**, digitar o saldo desejado no campo **Saldo** e **Gravar**.
