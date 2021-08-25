@@ -23,6 +23,4 @@ Você verá três campos para alteração, coloque os valores desejados e clique
 Para mais detalhes sobre histórico de saldo [Clique Aqui](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/36/Hist%C3%B3rico-de-Saldo).
 No vídeo abaixo veja um exemplo da edição do pagamento.
 
-![lwEjaUa6tR.gif](/.attachments/lwEjaUa6tR-e9313f7f-921b-4e30-9906-4c11e8fc3487.gif)
-
 ![edicaopagamento](https://user-images.githubusercontent.com/73498763/130862538-215a3d8d-ee92-45af-b30b-3b8ca2fa8452.gif)
