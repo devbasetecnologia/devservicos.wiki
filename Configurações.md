@@ -11,7 +11,7 @@ O sistema possui um menu onde é possível realizar as configurações de vário
 
 ## **Submenus do menu "Configurações"**
 
-- Sistema: Tela para configurar inúmeras funcionalidades e parâmetros, que tem impacto a nível de sistema, verifique o tópico [**"Configurações Sistema"**](/Configurações/Configurações-Sistema), para mais informações.
+- Sistema: Tela para configurar inúmeras funcionalidades e parâmetros, que tem impacto a nível de sistema, verifique o tópico [**"Configurações Sistema"**](https://github.com/devbasetecnologia/devservicos/wiki/Configura%C3%A7%C3%B5es-Sistema), para mais informações.
 
 - Apis/Integrações: Sub-menu, exclusivo para configurar as API´s que fazem as integrações no sistema. Normalmente, essas configurações são realizadas pela equipe DevBase, e após cadastradas, essas informações não precisam ser alteradas. Verifique o tópico [**"Menu Config. APIs Integrações"**](/Configurações/Menu-Config.-APIs%2DIntegrações) para mais informações.
 
