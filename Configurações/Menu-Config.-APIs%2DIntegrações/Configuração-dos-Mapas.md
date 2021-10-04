@@ -1,8 +1,6 @@
 - [**Configuração dos Mapas**](#configuração-dos-mapas)
   * [**Tela "Config Maps"**](#tela-config-maps)
 
-![image](https://user-images.githubusercontent.com/73498763/135905189-b53ca7e4-9b9c-4c6e-8e97-f5a6605ea628.png)  
-
 
 # **Configuração dos Mapas**
 
@@ -11,6 +9,7 @@ Caso queira ver como criar uma conta para utilizar essas API´s, acesse a tela [
 
 Abaixo segue um resumo do que cada função faz, e para que serve.
 
+![image](https://user-images.githubusercontent.com/73498763/135905189-b53ca7e4-9b9c-4c6e-8e97-f5a6605ea628.png)  
 
 
 ## **Tela "Config Maps"**
