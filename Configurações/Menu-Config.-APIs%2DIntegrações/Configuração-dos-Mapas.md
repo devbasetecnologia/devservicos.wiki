@@ -40,22 +40,24 @@ Isso é **DESCONSIDERADO** para Places API Google, devido a cobrança deles ser 
 
 7- **Modo Previsão Viagem**: Calculo de atualização do tempo estimado de chegada do motorista durante a viagem. Deve estar preenchido com o valor "F" para que funcione corretamente. Alteraremos esse valor se necessário.
 
-8- **GeoCode Google Contigência**: Marque essa opção para que utilize a API de GeoCode do Google, caso a API GeoCode que foi informada acima fique indisponível por algum motivo fora de nosso controle. Trata-se apenas para casos de contingência.
+8- **Configuração da Filial**:  Escolha a Filial que deseja configurar as informações das Apis de Mapa.
 
-9- **GeoCode Mapa Nativo Android**: Marque essa opção, para que o app utilize o mapa nativo do Android para utilização do GeoCode, caso o android em questão tenha um nativo.
+9- **Consulta Directions Viagem Meio**: Realiza uma nova consulta no Directions para atualizar a previsão exibida no aplicativo do cliente a cada metade de tempo faltante. Ex: em uma corrida de 10 minutos, o sistema fará uma consulta aos 5 minutos, depois aos 2,5 minutos, depois aos 1,25 minutos e assim sucessivamente. Caso desmarcada esta opção, o sistema utiliza cálculos matemáticos pra dar a previsão. A previsão matemática pode não ser realista em alguns casos, porém gera uma economia considerável.
 
-10- **Directions Google Contigência**: Marque essa opção para que utilize a API de Directions do Google, caso a API Directions que foi informada acima fique indisponível por algum motivo fora de nosso controle. Trata-se apenas para casos de contingência.
-
-11- **GeoCode Mapa Nativo iOS**: Marque essa opção, para que o app utilize o mapa nativo do iOS (iphone) para utilização do GeoCode, caso o iphone em questão tenha um nativo.
-
-12- **Consulta Directions Viagem Meio**: Realiza uma nova consulta no Directions para atualizar a previsão exibida no aplicativo do cliente a cada metade de tempo faltante. Ex: em uma corrida de 10 minutos, o sistema fará uma consulta aos 5 minutos, depois aos 2,5 minutos, depois aos 1,25 minutos e assim sucessivamente. Caso desmarcada esta opção, o sistema utiliza cálculos matemáticos pra dar a previsão. A previsão matemática pode não ser realista em alguns casos, porém gera uma economia considerável.
-
-13- **Consulta Directions Viagem Final**: Realiza uma nova consulta no Directions para atualizar a previsão exibida no aplicativo do cliente no último mínuto da viagem. 
+10- **Consulta Directions Viagem Final**: Realiza uma nova consulta no Directions para atualizar a previsão exibida no aplicativo do cliente no último mínuto da viagem. 
 Ex: em uma corrida de 10 minutos, o sistema fará uma contagem regressiva, sem utilizar a reconsulta e no último minuto fará uma consulta de directions, para atualizar a previsão e oferecer uma informação mais realista para o cliente. Caso desmarcada esta opção, o sistema utiliza cálculos matemáticos pra dar a previsão. A previsão matemática pode não ser realista em alguns casos, porém gera uma economia considerável.
 
-14- **Consulta PlacesDevBase**: Marque esse opção para sempre realizar uma Consulta ao Places da DevBase. Trata-se de um repositório, com os endereços que já foram utilizado em sua plataforma e ficaram gravados em uma base de dados, para otimizar as consultas e diminuir os custos gerados por pesquisas que são mais utilizadas.
+11- **Consulta PlacesDevBase**: Marque esse opção para sempre realizar uma Consulta ao Places da DevBase. Trata-se de um repositório, com os endereços que já foram utilizado em sua plataforma e ficaram gravados em uma base de dados, para otimizar as consultas e diminuir os custos gerados por pesquisas que são mais utilizadas.
 
-15- **Gravar**: Botão para Salvar as alterações realizadas na tela.
+12- **GeoCode Google Contigência**: Marque essa opção para que utilize a API de GeoCode do Google, caso a API GeoCode que foi informada acima fique indisponível por algum motivo fora de nosso controle. Trata-se apenas para casos de contingência.
+
+13- **Directions Google Contigência**: Marque essa opção para que utilize a API de Directions do Google, caso a API Directions que foi informada acima fique indisponível por algum motivo fora de nosso controle. Trata-se apenas para casos de contingência.
+
+14- **GeoCode Mapa Nativo Android**: Marque essa opção, para que o app utilize o mapa nativo do Android para utilização do GeoCode, caso o android em questão tenha um nativo.
+
+15- **GeoCode Mapa Nativo iOS**: Marque essa opção, para que o app utilize o mapa nativo do iOS (iphone) para utilização do GeoCode, caso o iphone em questão tenha um nativo.
+
+16- **Gravar**: Botão para Salvar as alterações realizadas na tela.
 
 - **Atenção:** Conforme explicado mais acima, recomendamos utilizar o Google somente no campo "Places". 
 - A utilização do Google nos demais campos, pode gerar maiores gastos devido a quantidade de consultas que será realizada na conta. 
