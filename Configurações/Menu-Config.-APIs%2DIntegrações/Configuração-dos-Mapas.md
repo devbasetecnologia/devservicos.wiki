@@ -14,6 +14,9 @@ Abaixo segue um resumo do que cada função faz, e para que serve.
 
 Para acessar a tela de configuração dos mapas da sua plataforma, utilize o menu "Configurações > APIs/Integrações > Configurações Maps".
 
+![image](https://user-images.githubusercontent.com/73498763/135903634-ecb7dc50-1b34-4d21-b6fd-8711c4c5eb3f.png)  
+
+
 <img src="./.attachments/image-f408244d-bbcb-4622-956d-22ab8547bc53.png" width="200">
 
 Após acessar esse menu, será apresentada a tela de "Configuração do Sistema dos Mapas", conforme abaixo:
