@@ -16,8 +16,6 @@ Para acessar a tela de configuração dos mapas da sua plataforma, utilize o men
 
 
 
-<img src="./.attachments/image-f408244d-bbcb-4622-956d-22ab8547bc53.png" width="200">
-
 Após acessar esse menu, será apresentada a tela de "Configuração do Sistema dos Mapas", conforme abaixo:
 
 <img src="./.attachments/image-0874ee19-655d-4869-a543-0f71180b4c55.png">
