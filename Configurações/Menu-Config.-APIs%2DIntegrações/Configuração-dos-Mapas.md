@@ -22,7 +22,8 @@ Após acessar esse menu, será apresentada a tela de "Configuração do Sistema 
 
 <img src="./.attachments/image-0874ee19-655d-4869-a543-0f71180b4c55.png">
 
-![image](https://user-images.githubusercontent.com/73498763/135904066-7fc61f77-72bc-4cd3-9ffa-bfa2fa60a134.png)
+![image](https://user-images.githubusercontent.com/73498763/135904743-0799104a-56fa-46b3-b7ce-c0130f462bec.png)  
+
 
 1- **Directions**: Função responsável por fornecer as rotas. É o serviço que calcula o tempo, a distância e as direções entre as localizações.
 
