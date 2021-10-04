@@ -1,6 +1,9 @@
 - [**Configuração dos Mapas**](#configuração-dos-mapas)
   * [**Tela "Config Maps"**](#tela-config-maps)
 
+![image](https://user-images.githubusercontent.com/73498763/135905189-b53ca7e4-9b9c-4c6e-8e97-f5a6605ea628.png)  
+
+
 # **Configuração dos Mapas**
 
 Trata-se da tela onde é possível definir quais mapas serão utilizados para cada funcionalidade dentro do sistema e apps. Trabalhamos com 3 APIs de mapas: Google, HERE e Mapbox (conforme orientado quando a customização foi realizada). 
