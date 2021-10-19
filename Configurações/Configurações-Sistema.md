@@ -182,7 +182,7 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 21- **Exibe Chat Admin no App:** 
 
-22- **Faz Zero Auth:**
+22- **Faz Zero Auth:** Zero Auth é um tipo de autenticação somente para utilização com a Cielo ... mas não recomendamos utilizar mais, devido a grande quantidade de problemas que estava "trazendo" para os donos de plataforma ... como por exemplo "fraudes" em cartões (já que a Cielo faz uma autenticação com valo ZERO no cartão) (Atenção) Deixe a opção desligada.
 
 23- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de clientes via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
 
@@ -192,11 +192,19 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 26- **Endereço prestador obrigatório:** Exige o preenchimento do endereço do prestador durante o cadastro pelo aplicativo;
 
-27- **Exibe tipo de Pagamento:** 
+27- **Exibe tipo de Pagamento:** Exibe qual a forma de pagamento 
 
 28- **Utiliza Parcerias:**
 
-29- **Utiliza Tarifa Dinâmica:**  
+29- **Utiliza Tarifa Dinâmica:**  Habilita 
+
+30- **Exibe Retirar Saldo (prestador):**
+
+31- **Utiliza Indicação:**
+
+32- **Utiliza Serviço de Venda:**
+
+
 
 
 
