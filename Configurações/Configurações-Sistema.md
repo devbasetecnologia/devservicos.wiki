@@ -119,9 +119,57 @@ Se o número de prestadores online nessa região e raio informado for menor do q
 
 <img src="./.attachments/image-2ebf8207-7e39-4f61-a7f5-2c52c132702e.png" width="250">
 
+2- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao prestador ter acesso ao número de telefone do passageiro (veja abaixo);
+
+<img src="./.attachments/image-d57f62a3-a56a-49b1-a214-691b666ffe9c.png" width="250">.... <img src="./.attachments/image-52bd4141-a373-4c29-bba6-183609be3dc8.png" width="250">
+
+
+3- **Documento prestador obrigatório:** Exige o envio dos documentos do prestador durante o cadastro pelo aplicativo;
+
+4- **Utiliza Validação por SMS:** Validação de número de celular através do envio de um código de validação por SMS.
+Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Marktel está correto e se existe pacote de créditos SMS, ativar a validação sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!
+
+5- **Valida CPF na Receita:** Valida o CPF do cliente e do prestador na receita federal.
+
+6- **Janela Tarifa Dinâmica:** Exibe Janela Tarifa Dinâmica.
+
+7- **Utiliza Suspensão:** Habilita o campo para configurações de Suspensões.
+
+8- **Utiliza Profissional:** Habilita o campo para configurações dos Profissionais.
+
+9- **Valor Prestador Visível:** Exibe o valor que o prestador terá direito ou irá ganhar na solicitação na tela de chamada (veja abaixo);
+
+<img src="./.attachments/image-289b6366-9062-45d9-96a1-5cdb6d1a2016.png" width="250">
+
+10- **Foto do cliente Obrigatória:** No aplicativo do cliente, durante o cadastro é obrigatório informar uma imagem para o perfil para completar o cadastro;
+
+11- **Exibir tipo serviço horizontal:** Exibe as categorias horizontalmente, criando uma scroll bar caso ultrapasse os limites da tela. Caso não esteja marcado, todas as categorias são exibidas de forma empilhadas na tela, com no máximo 3 serviços por linha;
+
+
+- **Exibir Tipo Serviço Horizontal: Marcado**
+
+<img src="./.attachments/image-6bd49ce5-3ce0-472a-8acc-0a11109c85de.png" width="250"> 
+
+- **Exibir Tipo Serviço Horizontal: Desmarcado**
+
+<img src="./.attachments/image-e674a0dc-1449-40ae-bec4-47a7da2b54ce.png" width="250">
+
+12- **Utiliza Login por Facebook no app**  Define se o botão de login por Facebook, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
+
+13- **Lista serviço comum para cliente conveniado:** Um cliente conveniado a uma empresa por padrão não tem acesso a visualizar e fazer pedidos para outros serviços (categoria). Quando esta opção está marcada, o cliente vinculado a uma empresa conveniada terá acesso aos serviços comuns, como **X**, **Select** e **Black**;  
+
+14- **Tarifa Dinâmica na tela de Aceitar:**  
+
+15- **Utiliza Black List:**  
+
+16- **Exibe Prestadores em Lista ou Card:**  
+
+
+
+
 2- **Tela Encontrar passageiro:** No app do prestador, isso decide se mostra os botões "Encontrar o passageiro" e "Cheguei no local de origem" antes do botão "Iniciar viagem";
 
-3- **Foto do cliente Obrigatória:** No aplicativo do cliente, durante o cadastro é obrigatório informar uma imagem para o perfil para completar o cadastro;
+
 
 4- **Permite informar destino depois:** No aplicativo do passageiro, exibe a opção de informar o destino depois. Nesse caso, clicando nessa opção é possível iniciar uma solicitação sem informar o endereço de destino. (Veja imagem abaixo)
 
@@ -135,34 +183,18 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 <img src="./.attachments/image-76565ecf-f959-49a3-a360-fdb56271a578.png" width="250">
 
-5- **Valida CPF na Receita:** Valida o CPF do cliente e do prestador na receita federal.
 
 - **Obs:** Antes de ativar essa validação, verifique se o cadastro no serviço [www.cpfcnpj.com.br](https://www.cpfcnpj.com.br) está correto e se existe pacote de créditos para consulta, ativar a validação sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!
 
-6- **Valor Prestador Visível:** Exibe o valor que o prestador terá direito ou irá ganhar na solicitação na tela de chamada (veja abaixo);
 
-<img src="./.attachments/image-289b6366-9062-45d9-96a1-5cdb6d1a2016.png" width="250">
 
 7- **Abrir rota automático:** Quando aperta no botão "Iniciar corrida" ou de chegou ao destino de parada, abre o app de mapa direto ou janela para escolher entre eles (de acordo com config do aparelho). Se não tiver marcado, não faz nada;
 
 8- **Conta bancária obrigatória:** Exige o preenchimento da conta bancária do prestador durante o cadastro pelo aplicativo;
 
-9- **Exibir tipo serviço horizontal:** Exibe as categorias horizontalmente, criando uma scroll bar caso ultrapasse os limites da tela. Caso não esteja marcado, todas as categorias são exibidas de forma empilhadas na tela, com no máximo 3 serviços por linha;
 
 
-- **Exibir Tipo Serviço Horizontal: Marcado**
 
-<img src="./.attachments/image-6bd49ce5-3ce0-472a-8acc-0a11109c85de.png" width="250"> 
-
-- **Exibir Tipo Serviço Horizontal: Desmarcado**
-
-<img src="./.attachments/image-e674a0dc-1449-40ae-bec4-47a7da2b54ce.png" width="250">
-
-
-10- **Utiliza Validação por SMS:** Validação de número de celular através do envio de um código de validação por SMS.
-Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Marktel está correto e se existe pacote de créditos SMS, ativar a validação sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!
-
-11- **Valor Visível:** Valor total da solicitação visível para o prestador na tela de chamada (veja abaixo);
 
 <img src="./.attachments/image-f69fe379-79f0-4972-9eff-5d8050faaeae.png" width="250">
  
@@ -172,7 +204,6 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 14- **Exibe Chat**: Exibe botão de chat para prestador e cliente durante a solicitação;
 
-15- **Utiliza Login por Facebook no app**  Define se o botão de login por Facebook, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
  
 20- **Utiliza Login pelo Google no app:** Define se o botão de login pelo Google, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
 
@@ -182,13 +213,8 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
  
 16- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "13" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/54/Configura%C3%A7%C3%B5es-Sistema?anchor=**campos-diversos**), veja mais acima;
 
-17- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao prestador ter acesso ao número de telefone do passageiro (veja abaixo);
 
-<img src="./.attachments/image-d57f62a3-a56a-49b1-a214-691b666ffe9c.png" width="250">.... <img src="./.attachments/image-52bd4141-a373-4c29-bba6-183609be3dc8.png" width="250">
 
-18- **Documento prestador obrigatório:** Exige o envio dos documentos do prestador durante o cadastro pelo aplicativo;
-
-19- **Lista serviço comum para cliente conveniado:** Um cliente conveniado a uma empresa por padrão não tem acesso a visualizar e fazer pedidos para outros serviços (categoria). Quando esta opção está marcada, o cliente vinculado a uma empresa conveniada terá acesso aos serviços comuns, como **X**, **Select** e **Black**;  
 
 ??- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de clientes via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
 
