@@ -109,7 +109,7 @@ Se o número de prestadores online nessa região e raio informado for menor do q
 
 ## **Checks diversos**
 
-<img src="./.attachments/image-a95973f6-7379-4e41-8bbd-c2cf4ccf1a97.png">  
+<img src="./.attachments/image-a95973f6-7379-4e41-8bbd-c2cf4ccf1a97.png">  (apagar imagem depois)
 
 ![image](https://user-images.githubusercontent.com/73498763/137549813-1325874e-d19d-4749-bcef-00c36fe77633.png)  
 
