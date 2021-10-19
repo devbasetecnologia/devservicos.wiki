@@ -193,6 +193,26 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 26- **Endereço prestador obrigatório:** Exige o preenchimento do endereço do prestador durante o cadastro pelo aplicativo;
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-----------------------------------------------------
+
+Sem utilidade ----retirar depois...
+
+
 2- **Tela Encontrar passageiro:** No app do prestador, isso decide se mostra os botões "Encontrar o passageiro" e "Cheguei no local de origem" antes do botão "Iniciar viagem";
 
 
