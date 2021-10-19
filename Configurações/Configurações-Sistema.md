@@ -107,9 +107,8 @@ Se o número de prestadores online nessa região e raio informado for menor do q
 <img src="./.attachments/image-1bb8b54f-78b5-4b8e-9302-87b427faabb2.png" width="350">
 
 
-## **Checks diversos**
+## **Checks Diversos**
 
-<img src="./.attachments/image-a95973f6-7379-4e41-8bbd-c2cf4ccf1a97.png">  (apagar imagem depois)
 
 ![image](https://user-images.githubusercontent.com/73498763/137549813-1325874e-d19d-4749-bcef-00c36fe77633.png)  
 
@@ -221,58 +220,3 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 
 -----------------------------------------------------
-
-Sem utilidade ----retirar depois...
-
-
-2- **Tela Encontrar passageiro:** No app do prestador, isso decide se mostra os botões "Encontrar o passageiro" e "Cheguei no local de origem" antes do botão "Iniciar viagem";
-
-
-
-4- **Permite informar destino depois:** No aplicativo do passageiro, exibe a opção de informar o destino depois. Nesse caso, clicando nessa opção é possível iniciar uma solicitação sem informar o endereço de destino. (Veja imagem abaixo)
-
-- **Atenção:** Esse campo **não pode ser usado quando a opção "Valor Pré calculado" esteja marcada** dentro do Serviço por Região. Pois o serviço com "valor pré calculado", utilizará o valor que foi estimado, conforme o destino informado na hora que é feita a solicitação. 
-Se o passageiro marcar "Informar destino depois", não haverá destino informado, e com isso o valor da distância ficará "0" (zero).
-  **Resumindo**, para o funcionamento correto do sistema, o admin precisa escolher:
-=> Deixar como "NÃO pre-calculado" (Opção "Valor pré calculado" DESMARCADA), ou;
-=> NÃO informar destino depois (Opção "Permite informar destino depois" DESMARCADO).
-
-- A opção **"Valor pré calculado"** fica em "Configurações > Serviços > Serviços por Região", dentro de cada serviço. Veja o tópico [Serviços por Região](/SERVIÇOS/Serviços-Por-Região).
-
-<img src="./.attachments/image-76565ecf-f959-49a3-a360-fdb56271a578.png" width="250">
-
-
-- **Obs:** Antes de ativar essa validação, verifique se o cadastro no serviço [www.cpfcnpj.com.br](https://www.cpfcnpj.com.br) está correto e se existe pacote de créditos para consulta, ativar a validação sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!
-
-
-
-7- **Abrir rota automático:** Quando aperta no botão "Iniciar corrida" ou de chegou ao destino de parada, abre o app de mapa direto ou janela para escolher entre eles (de acordo com config do aparelho). Se não tiver marcado, não faz nada;
-
-
- 
-12- **Exibe botão rota:** Exibe o botão redondo para abrir app de mapa ou janela para escolher entre eles (de acordo com config do aparelho);
-
-
-
- 
-
- 
-
-
-
-
-
-
-### **Fluxo de consulta na abertura dos aplicativos (Splash)**
-
->> se instalação nova ou atualização (ou sharedpreferences foi limpo) <<
-- verifica se precisa atualizar -> chama config sistema e espera retorno;
-- se retorno ok: continua a abrir o app;
-- se erro: chama config sistema novamente (até 10 tentativas), ainda deu erro, mostra msg: **_Não foi possível carregar as configurações. Verifique sua conexão de internet._**
-- tente novamente reinicia todo o fluxo;
-
->> se abertura da mesma versão <<
-- verifica se precisa atualizar e chama config sistema em paralelo;
-- não espera retorno e segue a vida;
-
-.
