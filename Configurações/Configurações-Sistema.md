@@ -164,7 +164,33 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 16- **Exibe Prestadores em Lista ou Card:**  
 
+17- **Valor Visível:** Valor total da solicitação visível para o prestador na tela de chamada (veja abaixo);
 
+<img src="./.attachments/image-f69fe379-79f0-4972-9eff-5d8050faaeae.png" width="250">
+
+18- **Conta bancária obrigatória:** Exige o preenchimento da conta bancária do prestador durante o cadastro pelo aplicativo;
+
+<img src="./.attachments/image-f69fe379-79f0-4972-9eff-5d8050faaeae.png" width="250">
+
+19- **Exibe Chat**: Exibe botão de chat para prestador e cliente durante a solicitação;
+
+20- **Utiliza Login pelo Google no app:** Define se o botão de login pelo Google, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
+
+- Tela com as opções de login Facebook e Google:
+
+<img src="./.attachments/image-0c7bc219-a57a-4413-b8d0-00be7f55b677.png" width="250">
+
+21- **Exibe Chat Admin no App:** 
+
+22- **Faz Zero Auth:**
+
+23- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de clientes via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
+
+24- **Permite Prestador alterar tipo de Pagamento:
+
+25- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "13" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/54/Configura%C3%A7%C3%B5es-Sistema?anchor=**campos-diversos**), veja mais acima;
+
+26- **Endereço prestador obrigatório:** Exige o preenchimento do endereço do prestador durante o cadastro pelo aplicativo;
 
 
 2- **Tela Encontrar passageiro:** No app do prestador, isso decide se mostra os botões "Encontrar o passageiro" e "Cheguei no local de origem" antes do botão "Iniciar viagem";
@@ -190,33 +216,20 @@ Se o passageiro marcar "Informar destino depois", não haverá destino informado
 
 7- **Abrir rota automático:** Quando aperta no botão "Iniciar corrida" ou de chegou ao destino de parada, abre o app de mapa direto ou janela para escolher entre eles (de acordo com config do aparelho). Se não tiver marcado, não faz nada;
 
-8- **Conta bancária obrigatória:** Exige o preenchimento da conta bancária do prestador durante o cadastro pelo aplicativo;
 
-
-
-
-
-<img src="./.attachments/image-f69fe379-79f0-4972-9eff-5d8050faaeae.png" width="250">
  
 12- **Exibe botão rota:** Exibe o botão redondo para abrir app de mapa ou janela para escolher entre eles (de acordo com config do aparelho);
 
-13- **Endereço prestador obrigatório:** Exige o preenchimento do endereço do prestador durante o cadastro pelo aplicativo;
 
-14- **Exibe Chat**: Exibe botão de chat para prestador e cliente durante a solicitação;
 
  
-20- **Utiliza Login pelo Google no app:** Define se o botão de login pelo Google, estará disponível nos apps do cliente e do prestador. (Obs: Antes de ativar essa funcionalidade, verifique se os dados necessários já foram fornecidos e devidamente configurados na plataforma; ativar sem a satisfação destes pré-requisitos irá causar problemas no funcionamento do aplicativo!)
 
-- Tela com as opções de login Facebook e Google:
-
-<img src="./.attachments/image-0c7bc219-a57a-4413-b8d0-00be7f55b677.png" width="250">
  
-16- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "13" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/54/Configura%C3%A7%C3%B5es-Sistema?anchor=**campos-diversos**), veja mais acima;
 
 
 
 
-??- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de clientes via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
+
 
 ### **Fluxo de consulta na abertura dos aplicativos (Splash)**
 
