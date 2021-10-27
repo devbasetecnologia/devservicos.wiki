@@ -155,9 +155,9 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 13- **Lista serviço comum para cliente conveniado:** Um cliente conveniado a uma empresa por padrão não tem acesso a visualizar e fazer pedidos para outros serviços (categoria). Quando esta opção está marcada, o cliente vinculado a uma empresa conveniada terá acesso aos serviços comuns, como **X**, **Select** e **Black**;  
 
-14- **Tarifa Dinâmica na tela de Aceitar:**  
+14- **Tarifa Dinâmica na tela de Aceitar:**  Habilita a opção que mostra a tarifa dinâmica na tela de aceitar do prestador.
 
-15- **Utiliza Black List:**  
+15- **Utiliza Black List:**  Habilita a opção para Black List (onde cliente|prestador podem pedir para não atender ou não ser atendido por um certo prestador|cliente).
 
 16- **Exibe Prestadores em Lista ou Card:**  
 
@@ -177,29 +177,29 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 <img src="./.attachments/image-0c7bc219-a57a-4413-b8d0-00be7f55b677.png" width="250">
 
-21- **Exibe Chat Admin no App:** 
+21- **Exibe Chat Admin no App:**  
 
 22- **Faz Zero Auth:** Zero Auth é um tipo de autenticação somente para utilização com a Cielo ... mas não recomendamos utilizar mais, devido a grande quantidade de problemas que estava "trazendo" para os donos de plataforma ... como por exemplo "fraudes" em cartões (já que a Cielo faz uma autenticação com valo ZERO no cartão) (Atenção) Deixe a opção desligada.
 
 23- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de clientes via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
 
-24- **Permite Prestador alterar tipo de Pagamento:
+24- **Permite Prestador alterar tipo de Pagamento:  Ativando esta opção damos possibilidade do prestador escolher as formas de pagamento que o mesmo deseja "receber" ou "não receber" dos Clientes.
 
 25- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "13" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/54/Configura%C3%A7%C3%B5es-Sistema?anchor=**campos-diversos**), veja mais acima;
 
 26- **Endereço prestador obrigatório:** Exige o preenchimento do endereço do prestador durante o cadastro pelo aplicativo;
 
-27- **Exibe tipo de Pagamento:**  Exibe qual a forma de pagamento 
+27- **Exibe tipo de Pagamento:**  Exibe qual a forma de pagamento no momento do aceite do prestador.
 
-28- **Utiliza Parcerias:**
+28- **Utiliza Parcerias:**  Habilitando esta opção você da permissão do Menu Parcerias.
 
-29- **Utiliza Tarifa Dinâmica:**  Habilita 
+29- **Utiliza Tarifa Dinâmica:**  Habilitando esta opção você pode utilizar a Tarifa Dinâmica.
 
-30- **Exibe Retirar Saldo(prestador):**  
+30- **Exibe Retirar Saldo (prestador):**  
 
-31- **Utiliza Indicação:**  
+31- **Utiliza Indicação:**  Habilitando esta opção você da possibilidade dos prestadores e clientes utilizarem a indicação do sistema, e assim pode oferecer benefícios ao prestadores e clientes.
 
-32- **Utiliza Serviço de Venda:**  
+32- **Utiliza Serviço de Venda:**  Habilitando esta opção você pode utilizar o Serviço de Venda.
 
 
 
