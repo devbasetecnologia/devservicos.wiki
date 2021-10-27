@@ -96,7 +96,8 @@ Se o número de prestadores online nessa região e raio informado for menor do q
 (Recomendamos não definir um valor muito alto nesse campo, para não gerar lentidão nos aparelhos dos clientes ao consultar. Lembre-se, quanto mais informações geradas na tela do celular, maior o consumo de memória).
 **Sugerimos utilizar até 20 prestadores nesse campo.**
 
-<img src="./.attachments/image-caa378f6-a53c-4415-992a-576bc051f1f1.png">
+![image](https://user-images.githubusercontent.com/73498763/139141883-532bbf0e-2147-43f7-877e-df66b97138d7.png)  
+
 
 - Raio de prestadores Próximos: O número informado nesse campo, representa o raio de distancia em KMs, baseado na origem da solicitação, que as imagens dos veículos serão apresentados no mapa do aplicativo do cliente.
 (Novamente recomendamos não definir um valor muito alto nesse campo, para não gerar lentidão nos aparelhos dos clientes ao consultar).
