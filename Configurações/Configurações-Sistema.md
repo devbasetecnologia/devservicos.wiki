@@ -189,17 +189,17 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 26- **Endereço prestador obrigatório:** Exige o preenchimento do endereço do prestador durante o cadastro pelo aplicativo;
 
-27- **Exibe tipo de Pagamento:** Exibe qual a forma de pagamento 
+27- **Exibe tipo de Pagamento:**  Exibe qual a forma de pagamento 
 
 28- **Utiliza Parcerias:**
 
 29- **Utiliza Tarifa Dinâmica:**  Habilita 
 
-30- **Exibe Retirar Saldo (prestador):**
+30- **Exibe Retirar Saldo(prestador):**  
 
-31- **Utiliza Indicação:**
+31- **Utiliza Indicação:**  
 
-32- **Utiliza Serviço de Venda:**
+32- **Utiliza Serviço de Venda:**  
 
 
 
