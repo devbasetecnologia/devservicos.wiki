@@ -50,16 +50,16 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 12- **Aceitar solicitação em viagem KM:** Distância (em KM) do fim da solicitação atual em que o prestador poderá receber novas solicitações. Exemplo, com o valor "1" nesse campo, quando faltar 1 km (ou menos) de distancia para finalizar a corrida em andamento, o prestador estará apto a atender outras solicitações. Acima do KM informado, o sistema não enviará outras solicitações. Recomendamos deixar o valor desse campo sempre baixo;
 
-13- **Qtde dias avaliação obrigatória:** Quantidade de dias em que o aplicativo obriga o passageiro a avaliar uma solicitação. (Ex: Se o campo estiver com 5, durante os 5 dias seguintes da solicitação o aplicativo irá solicitar a avaliação da última solicitação assim que o aplicativo for aberto, não sendo possível efetuar nova solicitação caso o passageiro não avalie. No sexto dia a avaliação deixa de ser obrigatória). Esse campo deve estar preenchido pelo menos com "1" (dia), não deixe o valor "0" (zero). 
+13- **Qtde dias avaliação obrigatória:** Quantidade de dias em que o aplicativo obriga o cliente a avaliar uma solicitação. (Ex: Se o campo estiver com 5, durante os 5 dias seguintes da solicitação o aplicativo irá solicitar a avaliação da última solicitação assim que o aplicativo for aberto, não sendo possível efetuar nova solicitação caso o cliente não avalie. No sexto dia a avaliação deixa de ser obrigatória). Esse campo deve estar preenchido pelo menos com "1" (dia), não deixe o valor "0" (zero). 
 **Caso não queria obrigar a avaliação, desmarque a opção "Avaliação Obrigatória"** nos "Checks diversos" conforme explicado mais abaixo;
 
 14- **Cliente Padrão:** Usuário padrão do sistema, utilizado pela tela de Novo Pedido para efetuar chamadas a partir do painel web pelo administrador. Ver documentação completa em [Inclusões de Solicitação - Painel Adm](/Inclusão-de-Solicitações-%2D-Painel-Adm);
 
 15- **Nome do app:** Nome do aplicativo utilizado para preencher os e-mails enviados pelo Sistema;
 
-16- **Link app android:** Link do aplicativo Android (passageiro) para preencher o e-mail de comunicado de mudança de aplicativo;
+16- **Link app android:** Link do aplicativo Android (cliente) para preencher o e-mail de comunicado de mudança de aplicativo;
 
-17- **Link app iOS:** Link do aplicativo iOS (passageiro) para preencher o e-mail de comunicado de mudança de aplicativo;
+17- **Link app iOS:** Link do aplicativo iOS (cliente) para preencher o e-mail de comunicado de mudança de aplicativo;
 
 18- **Telefone de contato:** Número do telefone para contato com o serviço de atendimento ao cliente da plataforma, que será disponibilizado na opção Fale Conosco;
 
@@ -93,18 +93,15 @@ Tempo (em minutos) após o horário agendado, que o prestador poderá iniciar a 
 
 - Quantidade de prestadores próximos: O número informado nesse campo, representa a quantidade máxima de imagens de veículos que aparecerão próximos da origem da solicitação, caso haja essa quantidade de prestadores online. 
 Se o número de prestadores online nessa região e raio informado for menor do que o valor que consta nesse campo, o sistema mostrará o valor real de prestadores online.
-(Recomendamos não definir um valor muito alto nesse campo, para não gerar lentidão nos aparelhos dos passageiros ao consultar. Lembre-se, quanto mais informações geradas na tela do celular, maior o consumo de memória).
+(Recomendamos não definir um valor muito alto nesse campo, para não gerar lentidão nos aparelhos dos clientes ao consultar. Lembre-se, quanto mais informações geradas na tela do celular, maior o consumo de memória).
 **Sugerimos utilizar até 20 prestadores nesse campo.**
 
 <img src="./.attachments/image-caa378f6-a53c-4415-992a-576bc051f1f1.png">
 
-- Raio de prestadores Próximos: O número informado nesse campo, representa o raio de distancia em KMs, baseado na origem da solicitação, que as imagens dos veículos serão apresentados no mapa do aplicativo do passageiro.
-(Novamente recomendamos não definir um valor muito alto nesse campo, para não gerar lentidão nos aparelhos dos passageiros ao consultar).
-**Sugerimos não ultrapassar de 5 kms.**
+- Raio de prestadores Próximos: O número informado nesse campo, representa o raio de distancia em KMs, baseado na origem da solicitação, que as imagens dos veículos serão apresentados no mapa do aplicativo do cliente.
+(Novamente recomendamos não definir um valor muito alto nesse campo, para não gerar lentidão nos aparelhos dos clientes ao consultar).
+**Sugerimos não ultrapassar de 100 kms.**
 
-**Exemplo de como é apresentado no app do passageiro.**
-
-<img src="./.attachments/image-1bb8b54f-78b5-4b8e-9302-87b427faabb2.png" width="350">
 
 
 ## **Checks Diversos**
@@ -118,7 +115,7 @@ Se o número de prestadores online nessa região e raio informado for menor do q
 
 <img src="./.attachments/image-2ebf8207-7e39-4f61-a7f5-2c52c132702e.png" width="250">
 
-2- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao prestador ter acesso ao número de telefone do passageiro (veja abaixo);
+2- **Exibe celular do cliente:** Durante uma chamada, através do detalhe da solicitação em andamento, permite ao prestador ter acesso ao número de telefone do cliente (veja abaixo);
 
 <img src="./.attachments/image-d57f62a3-a56a-49b1-a214-691b666ffe9c.png" width="250">.... <img src="./.attachments/image-52bd4141-a373-4c29-bba6-183609be3dc8.png" width="250">
 
