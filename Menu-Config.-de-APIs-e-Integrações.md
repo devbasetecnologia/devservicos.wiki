@@ -3,7 +3,7 @@
 # **APIs/Integrações**
 
 Trata-se de um sub-menu, dentro de "configurações", exclusivo para configurar as API´s que fazem as integrações no sistema.
-Normalmente, essas configurações são realizadas pela equipe DevBase, e após cadastradas, essas informações **não precisam ser alteradas**, a menos que seja alterado algo por parte da empresa terceira, exemplo: conta cielo, conta do SMS (marktel, otimatel), ou conta dos Mapas (here, mapbox)
+Normalmente, essas configurações são realizadas pela equipe DevBase, e após cadastradas, essas informações **não precisam ser alteradas**, a menos que seja alterado algo por parte da empresa terceira, exemplo: conta cielo, conta do SMS (marktel, otimatel), ou conta dos Mapas (here, mapbox).
 
 Menu: "Configurações > Apis/Integrações"
 
