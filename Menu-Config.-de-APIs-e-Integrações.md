@@ -12,7 +12,9 @@ Menu: "Configurações > Apis/Integrações"
 Dentro desse menu, contém os seguintes items para configuração.
 
 - **API Pagamentos:** Trata-se da tela onde é configurada as chaves para integração da conta de pagamento com o sistema, referente ao pagamento Cartão de Crédito pelo APP. 
-Atualmente somente é possivel utilizar a integração com a Cielo. Mais explicações no tópico [Configuração de Pagamento](https://github.com/devbasetecnologia/devservicos/wiki/Configuração-de-Pagamento).
+Atualmente é possível utilizar a integração com a Cielo e a Pagar.me. Mais explicações no tópico [Configuração de Pagamento - Cielo](https://github.com/devbasetecnologia/devservicos/wiki/Configuração-de-Pagamento).  
+Mais explicações no tópico [Configuração de Pagamento - Pagar.me](https://github.com/devbasetecnologia/devmobility/wiki/Pagar.Me-Recebimento-via-App-com-Cart%C3%A3o-de-Cr%C3%A9dito).
+
 
 - **Configurações Maps:** Trata-se da tela onde é configurado e definida quais APIs serão utilizadas em cada configuração referente ao mapa (Directions, Places, Geocode). Mais informações no tópico [Configuração dos Mapas](https://github.com/devbasetecnologia/devservicos/wiki/Nova-Tela-_-Configura%C3%A7%C3%A3o-Mapas).
 
