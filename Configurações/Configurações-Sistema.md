@@ -183,7 +183,7 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 23- **Utiliza Validação por Email:** Ao ativar essa opção, o sistema exigirá a validação do e-mail para novos cadastros de clientes via aplicativo. Será enviado para o cliente um e-mail com link de verificação, para que o cadastro seja possível.
 
-24- **Permite Prestador alterar tipo de Pagamento:  Ativando esta opção damos possibilidade do prestador escolher as formas de pagamento que o mesmo deseja "receber" ou "não receber" dos Clientes.
+24- **Permite Prestador alterar tipo de Pagamento:**  Ativando esta opção damos possibilidade do prestador escolher as formas de pagamento que o mesmo deseja "receber" ou "não receber" dos Clientes.
 
 25- **Avaliação Obrigatória:** Exige avaliação obrigatória após o término de uma solicitação. Esta opção está interligada e também utiliza a configuração "13" (***Qtde dias avaliação obrigatória***) dos [campos diversos](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/54/Configura%C3%A7%C3%B5es-Sistema?anchor=**campos-diversos**), veja mais acima;
 
@@ -195,7 +195,7 @@ Obs: Antes de ativar essa validação, verifique se o cadastro no serviço Markt
 
 29- **Utiliza Tarifa Dinâmica:**  Habilitando esta opção você pode utilizar a Tarifa Dinâmica.
 
-30- **Exibe Retirar Saldo (prestador):**  
+30- **Exibe Retirar Saldo (prestador):**    
 
 31- **Utiliza Indicação:**  Habilitando esta opção você da possibilidade dos prestadores e clientes utilizarem a indicação do sistema, e assim pode oferecer benefícios ao prestadores e clientes.
 
