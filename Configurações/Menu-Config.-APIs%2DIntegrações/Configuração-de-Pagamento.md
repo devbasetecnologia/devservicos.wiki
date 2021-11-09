@@ -27,7 +27,7 @@ Após clicar no icone de editar, será apresentado a tela conforme imagem abaixo
 
 <img src="./.attachments/image-0812da1e-fbd7-430d-bb37-4ac89a24170e.png">
 
-**Atenção: Para a Cielo, somente os campos "Gateway Merchant" e "Gateway ApiKey" serão necessários. 
+**Atenção: Para a Cielo e Pagar.me, somente os campos "Gateway Merchant" e "Gateway ApiKey" serão necessários. 
 Os outros campos somente estão disponíveis para outros gateways quando estiverem liberados na plataforma futuramente (sem previsão).**
 
 1- **"Configurações de Pagamento"**: Nos campos "superiores" é possivel cadastrar as configurações referente ao pagamento que será utilizado na plataforma. Mais abaixo será possivel cadastrar as configurações de Filiais separadamente (caso seja necessário).
