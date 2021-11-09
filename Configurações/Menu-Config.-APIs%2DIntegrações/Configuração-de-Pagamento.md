@@ -17,8 +17,7 @@ Para configurar, acesse o menu: **"Configurações > APIs/Integrações > API Pa
 
 ## Gravar Configuração de Pagamento 
 
- Tela para configuração das chaves do Gateway de Pagamento Cielo, inclusive com chaves diferentes para cada filial, se configuradas. 
-**Atenção: OS OUTROS GATEWAYS CADASTRADOS AINDA NÃO ESTÃO INTEGRADOS E NÃO FUNCIONAM NO SISTEMA, SOMENTE A OPÇÃO CIELO ESTÁ DISPONÍVEL PARA UTILIZAÇÃO**
+ Tela para configuração das chaves do Gateway de Pagamento Cielo ou Pagar.me, inclusive com chaves diferentes para cada filial, se configuradas. 
 
 Após acessar o menu, será apresentada uma tela conforme a imagem abaixo, com os tipos de APIs. Para alterar ou incluir para uma nova filial, clique no ícone de "Editar", trata-se do ícone que representa uma "pequena caneta", na linha da API desejada (nesse caso Cielo).
 
