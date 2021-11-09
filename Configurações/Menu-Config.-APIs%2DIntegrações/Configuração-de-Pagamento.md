@@ -2,7 +2,8 @@
 
 # **Introdução**
 
-O sistema permite que seja cadastrado vários Gateways de Pagamento (se necessário), com chaves diferentes para cada filial. Trata-se da conta Cielo para utilização no app dos pagamentos via Cartão de Crédito.
+O sistema permite que seja cadastrado vários Gateways de Pagamento (se necessário), com chaves diferentes para cada filial. Trata-se da conta Cielo para utilização no app dos pagamentos via Cartão de Crédito.  
+  
 Temos também o Gateway de pagamento Pagar.me onde você administrador entra em contato com eles para se cadastrar e depois disso nos passa o login e senha para configurarmos sua plataforma.
 
 Primeiramente é necessário ter um conta Cielo, caso ainda não possua, verifique [a documentação, clicando aqui](https://github.com/devbasetecnologia/devservicos/wiki/Recebimento-via-App-com-Cart%C3%A3o-de-Cr%C3%A9dito).
