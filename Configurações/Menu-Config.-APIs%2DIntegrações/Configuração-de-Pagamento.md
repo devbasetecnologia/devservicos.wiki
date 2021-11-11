@@ -11,7 +11,8 @@ Caso já tenha uma conta Cielo, você precisará das informações que constam n
 
 Para configurar, acesse o menu: **"Configurações > APIs/Integrações > API Pagamentos"**
 
-![image](https://user-images.githubusercontent.com/73498763/105883042-2520fb00-5fe5-11eb-99ea-0323f9fb6e74.png)  
+![image](https://user-images.githubusercontent.com/73498763/141345795-9fba478d-d30c-4d96-b47a-a08745aa804c.png)
+  
 
 
 
