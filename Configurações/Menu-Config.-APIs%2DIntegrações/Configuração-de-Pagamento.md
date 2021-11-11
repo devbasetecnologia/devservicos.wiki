@@ -7,7 +7,9 @@ O sistema permite que seja cadastrado vários Gateways de Pagamento (se necessá
 Temos também o Gateway de pagamento Pagar.me onde você administrador entra em contato com eles para se cadastrar e depois disso nos passa o login e senha para configurarmos sua plataforma.
 
 Primeiramente é necessário ter um conta Cielo, caso ainda não possua, verifique [a documentação, clicando aqui](https://github.com/devbasetecnologia/devservicos/wiki/Recebimento-via-App-com-Cart%C3%A3o-de-Cr%C3%A9dito).
-Caso já tenha uma conta Cielo, você precisará das informações que constam no e-mail de "Boas Vindas". 
+Caso já tenha uma conta Cielo, você precisará das informações que constam no e-mail de "Boas Vindas".  
+
+Ou se for o Gateway Pagar.me precisamos que nos envie por e-mail o login e senha da conta que colhemos as informações na conta e configuramos sua plataforma.
 
 Para configurar, acesse o menu: **"Configurações > APIs/Integrações > API Pagamentos"**
 
