@@ -75,7 +75,7 @@ Uma tela para geração de relatório de forma mais simples com foco na exporta�
 
   **ATENÇÃO, O MENU FOI ALTERADO E VÁRIAS TELAS FORAM REPOSICIONADAS PARA MELHOR AGRUPAMENTO E LOCALIZAÇÃO:**
   - Criado um item no menu chamado DASHBOARDS e as telas Dashboard, Dashboard Prestadores, Dashboard Clientes    e Faturamento Plataforma foram movidas para dentro dele;
-  - Criado um item no menu chamado CADASTROS e as telas Administradores, Filiais, Regiões, Places, Tipos de Documento, Veículos, Categoria Mercadoria, Horários de Entrega, Feriados e CEPs Não Atendidos foram movidas para dentro dele;
+  - Criado um item no menu chamado CADASTROS e as telas Administradores, Filiais, Regiões, Tipos de Documento, Veículos, Categoria Mercadoria, Horários de Entrega, Feriados e CEPs Não Atendidos foram movidas para dentro dele;
   - Criado um item no menu chamado GESTÃO DE RELACIONAMENTOS e as telas Ocorrências, Avaliações e SAC foram movidas para dentro dele;
   - Criado um item no menu chamado MARKETING e as telas Alertas, Banner de Notificações, Notificação, Promoções e Publicidade foram movidas para dentro dele;
   - Criado um SUBMENU no menu CONFIGURAÇÕES chamado API/INTEGRAÇÕES e as telas API Pagamentos, Configurações Maps, Maps API e SMS API foram movidas para dentro dele;
@@ -273,7 +273,6 @@ Uma tela para geração de relatório de forma mais simples com foco na exporta�
 3 - Cadastro e login com google e Facebook;
 **Obs: para ativar login com Facebook consulte os pré-requisitos na [documentação](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/11/Entreg%C3%A1veis-Para-Customiza%C3%A7%C3%A3o?anchor=**cadastro%2Flogin-usando-a-conta-do-facebook-nos-apps**);**
 4 - Possibilidade de alterar destino durante a corrida;
-5 - Consulta de endereços na tabela Places (Tabela onde são armazenados os destinos já utilizados, para reutilizar e diminuir os custos com API de maps). Caso o endereço procurado não esteja gravado, o aplicativo muda a busca para a API de Places configurada e quando finalizar o endereço é gravado na tabela, para reutilização posterior;
 
 ## Novidades nesta versão - App prestador:
 1 - Campo para informar tipo da conta bancária (poupança ou conta corrente);
@@ -300,7 +299,7 @@ Uma tela para geração de relatório de forma mais simples com foco na exporta�
 8 - Histórico Saldo Cliente (extrato das transações que compõe o saldo) ([documentação](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/36/Hist%C3%B3rico-de-Saldo));
 9 - Histórico Saldo Pendente (extrato das transações em que falta receber do cliente ou pagar para o prestador) ([documentação](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/36/Hist%C3%B3rico-de-Saldo));
 10 - Histórico Saldo Plataforma (extrato das transações em que a plataforma arca com algum custo - desconto de recargas, solicitações com promoção e etc) ([documentação](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/56/Menu-Financeiro?anchor=hist%C3%B3ricos));
-11 - Places (Tabela onde são armazenados os destinos já utilizados, para reutilizar e diminuir os custos com API de maps);
+  
 12 - Fat. Plataforma (Tela onde ficarão os dados sobre a cobrança da mensalidade da DevBase com a plataforma, boletos faturas);
 13 - Dashboard (clientes online nos últimos 10 minutos);
 14 - Inclusão do perfil de administradores "Financeiro";
