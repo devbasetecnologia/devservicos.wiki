@@ -16,7 +16,7 @@
 [Meus Dados](https://github.com/devbasetecnologia/devservicos/wiki/Meus-Dados)  
 [Administradores](https://github.com/devbasetecnologia/devservicos/wiki/Administradores)  
 [Filiais e Regiões](https://github.com/devbasetecnologia/devservicos/wiki/Filiais-e-Regiões)  
-[Places](https://github.com/devbasetecnologia/devservicos/wiki/PLACES)  
+   
 [Tipos de Documentos](https://github.com/devbasetecnologia/devservicos/wiki/Tipos-de-Documentos)  
 [Grupos](https://github.com/devbasetecnologia/devservicos/wiki/Grupos)  
 [Feriados](https://github.com/devbasetecnologia/devservicos/wiki/Feriados-(-Cadastro-e-configura%C3%A7%C3%A3o-))  
