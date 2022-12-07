@@ -18,7 +18,8 @@ Para acessar a tela de configuração dos mapas da sua plataforma, utilize o men
 
 Após acessar esse menu, será apresentada a tela de "Configuração do Sistema dos Mapas", conforme abaixo:
 
-<img src="./.attachments/image-6679d742-d70e-4708-a596-36453f54fbca.png">
+![image](https://user-images.githubusercontent.com/73498763/206193945-214c010e-40ab-4745-af78-4aea8ba67bd5.png)
+  
 
 1- **Configurações da Filial:** Selecione aqui a filial que deseja configurar. Por padrão, o sistema sempre apresentará a Matriz assim que acessar a tela (ou seja, a primeira filial que foi criada).
 
@@ -47,7 +48,6 @@ Isso é **DESCONSIDERADO** para Places API Google, devido a cobrança deles ser 
 12- **Consulta Directions Viagem Final**: Realiza uma nova consulta no Directions para atualizar a previsão exibida no aplicativo do cliente no último mínuto da viagem. 
 Ex: em uma corrida de 10 minutos, o sistema fará uma contagem regressiva, sem utilizar a reconsulta e no último minuto fará uma consulta de directions, para atualizar a previsão e oferecer uma informação mais realista para o cliente. Caso desmarcada esta opção, o sistema utiliza cálculos matemáticos pra dar a previsão. A previsão matemática pode não ser realista em alguns casos, porém gera uma economia considerável.
 
-13- **Consulta PlacesDevBase**: Marque esse opção para sempre realizar uma Consulta ao Places da DevBase. Trata-se de um repositório, com os endereços que já foram utilizado em sua plataforma e ficaram gravados em uma base de dados, para otimizar as consultas e diminuir os custos gerados por pesquisas que são mais utilizadas.
 
 14- **GeoCode Google Contigência**: Marque essa opção para que utilize a API de GeoCode do Google, caso a API GeoCode que foi informada acima fique indisponível por algum motivo fora de nosso controle. Trata-se apenas para casos de contingência.
 
