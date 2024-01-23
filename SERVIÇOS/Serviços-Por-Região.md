@@ -98,12 +98,12 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 <img src="./.attachments/image-68dbde86-694b-4f8f-870d-9cb716af772b.png">
 
 
-1- **Tarifa Mínima**: valor mínimo a ser cobrado do cliente em uma corrida. Caso o valor calculado pelo sistema seja inferior ao valor definido nesse parâmetro, será cobrado, ao invés disso, o valor da Tarifa Mínima.
+1- **Tarifa Mínima**: valor mínimo a ser cobrado do cliente em um Serviço. Caso o valor calculado pelo sistema seja inferior ao valor definido nesse parâmetro, será cobrado, ao invés disso, o valor da Tarifa Mínima.
 - **Atenção:** a Tarifa Mínima é sempre a última verificação na hora do cálculo de uma solicitação. Ou seja, se a somatória da distância, tempo, parada adicional, etc, ficarem abaixo da tarifa mínima, o sistema cobrará o valor dela.
 
 2- **Tarifa 2 Sobre Tarifa Mínima**: Fator multiplicador a ser aplicado sobre a tarifa mínima em horário noturno. Por ex, um fator de 1,15 aumentará a tarifa mínima em 15%
 
-3- **Preço Base**: É o valor-base, inicial, que é cobrado em toda corrida.
+3- **Preço Base**: É o valor-base, inicial, que é cobrado em todo Serviço.
 
 4- **Tarifa 2 Sobre Preço Base**: Fator multiplicador a ser aplicado sobre o preço base em horário noturno. Por ex, um fator de 1,13 aumentará o preço base em 13%
 
