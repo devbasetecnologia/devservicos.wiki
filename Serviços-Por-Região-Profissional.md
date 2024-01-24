@@ -17,11 +17,11 @@ A definição das particularidades de cada tipo de serviço, incluindo todas as 
 - **Atenção:** Os "Serviços por região", são criados automaticamente pelo sistema, sempre que é cadastrada uma nova "Região", ou um novo "Serviço". 
 Para mais informações, consulte os tópicos sobre [SERVIÇOS](https://github.com/devbasetecnologia/devservicos/wiki//SERVIÇOS), e também sobre [Filiais e Regiões](https://github.com/devbasetecnologia/devservicos/wiki/Filiais-e-Regiões).
 
-O caminho para acessar esse cadastro é: **Configurações > Serviços > Serviços por Região**
+O caminho para acessar esse cadastro é: **Configurações > Serviços por Região > Profissional**
 
 <img src="./.attachments/image-89031d1f-a5f2-4ed5-a636-3d1cf2dd2090.png" width="200">
 
-Esse cadastro é importante, pois concentra muitas configurações que impactam diretamente no funcionamento da plataforma. Aqui são definidas a maioria das regras para o cálculo do valor da corrida, e outras configurações que mudam o comportamento do aplicativo para o usuário e para o prestador (raio de atendimento, regras para cobrança de cancelamento, cobrança de retirada em longas distâncias, etc)
+Esse cadastro é importante, pois concentra muitas configurações que impactam diretamente no funcionamento da plataforma. Aqui são definidas a maioria das regras para o cálculo do valor do Serviço, e outras configurações que mudam o comportamento do aplicativo para o usuário e para o Profissional (raio de atendimento, regras para cobrança de cancelamento, cobrança de retirada em longas distâncias, etc)
 
 Ao acessar a função, será apresentada uma tela em modo de inclusão de novo registro, com todos os campos em branco (sem valor), como mostrado mais abaixo.  
 
