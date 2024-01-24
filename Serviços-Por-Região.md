@@ -17,9 +17,9 @@ A definição das particularidades de cada tipo de serviço, incluindo todas as 
 - **Atenção:** Os "Serviços por região", são criados automaticamente pelo sistema, sempre que é cadastrada uma nova "Região", ou um novo "Serviço". 
 Para mais informações, consulte os tópicos sobre [SERVIÇOS](https://github.com/devbasetecnologia/devservicos/wiki//SERVIÇOS), e também sobre [Filiais e Regiões](https://github.com/devbasetecnologia/devservicos/wiki/Filiais-e-Regiões).
 
-O caminho para acessar esse cadastro é: **Configurações > Serviços por Região > Profissional**
+O caminho para acessar esse cadastro é: **Configurações > Serviços por Região > Profissional** ou **Configurações > Serviço por Região > Viagem/Devolução**
 
-<img src="./.attachments/image-89031d1f-a5f2-4ed5-a636-3d1cf2dd2090.png" width="200">
+![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/3a657a97-f00d-41ee-a596-754b3a378522)
 
 Esse cadastro é importante, pois concentra muitas configurações que impactam diretamente no funcionamento da plataforma. Aqui são definidas a maioria das regras para o cálculo do valor do Serviço, e outras configurações que mudam o comportamento do aplicativo para o usuário e para o Profissional (raio de atendimento, regras para cobrança de cancelamento, cobrança de retirada em longas distâncias, etc)
 
