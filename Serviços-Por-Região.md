@@ -54,26 +54,26 @@ Para incluir um novo registro, caso ele tenha sido excluído conforme explicado 
 
 4- **Região**: Região do parâmetro Item de Serviço.
 
-5- **Minutos de Antecedência Agendamento**: Parâmetro apenas para serviço conveniado. Define com quantos minutos de antecedência para iniciar a chamada de prestadores para realizar o atendimento da solicitação.
+5- **Minutos de Antecedência Agendamento**: Parâmetro apenas para serviço conveniado. Define com quantos minutos de antecedência é realizado a chamada/toque para o profissional para realizar o atendimento.
 
-6- **Raio Atendimento**: Permite definir a distância do raio de atendimento em KMs. Esse raio é baseado na origem da solicitação (passageiro). Sempre que é feita uma solicitação, o sistema procura os motoristas on-line disponíveis no raio de atendimento definido nesse campo. Caso não encontre, o status da solicitação ficará como "Fora do raio de atendimento". Esse raio é medido em linha reta em relação a origem.
+6- **Raio Atendimento**: Permite definir a distância do raio de atendimento em KMs. Esse raio é baseado na origem da solicitação (Passageiro). Sempre que é feita uma solicitação, o sistema procura os Profissionais on-line disponíveis no raio de atendimento definido nesse campo. Caso não encontre, o status da solicitação ficará como "Fora do raio de atendimento". Esse raio é medido em linha reta em relação a origem.
 
 7- **Tempo para Expirar o Aceite da Solicitação**: Neste campo define o tempo que o Profissional tem para aceitar o Serviço.
 
 8- **Tempo para Expirar o Aceite da Solicitação Agendada**: Neste campo define o tempo que o Profissional tem para aceitar o Serviço que foi agendado pelo cliente.
 
-9- **Status**: Permite ativar ou desativar o serviço para essa filial/região. Apenas serviços ativos  aparecem para os passageiros no aplicativo.
+9- **Status**: Permite ativar ou desativar o serviço para essa filial/região. Apenas serviços ativos aparecem para os passageiros no aplicativo.
 
 10- **Data/Hora Cadastro**: Exibe a Data e hora da realização do cadastro automaticamente.
 
-11- **Exibe Cliente**: Mostra o nome do cliente para o prestador, na tela de aceitação de corrida.
+11- **Exibe Cliente**: Mostra o nome do cliente para o profissional, na tela de aceitação do serviço.
 
 12- **Exibe Mensagem PopUp**: Muda a forma como o serviço será exibido para o passageiro no aplicativo, na lista de serviços disponíveis:
 Irá aparecer uma mensagem em cima dos ícones dos serviços disponíveis. Quando o usuário clicar em cima do nome do serviço (X, nesse exemplo), será aberta uma janela PopUp com a mensagem que tiver cadastrada no parâmetro Mensagem.
 
 <img src="./.attachments/image-84a89d1d-c993-472a-9d08-66fb8033b1bd.png" width="300">
 
-13- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
+13- **Exibe Endereço**: Mostra os endereços dos serviços para os profissionais, na tela de aceitação do serviço.
 
 14- **Utiliza Tabela Dinâmica**: Marque essa opção, caso tenha configurado uma Tarifa dinâmica para essa região, e queira ativá-la nesse serviço por região. Trata-se das regras de precificação que podem ser cadastradas. Para mais informações, consulte as orientações sobre [Tabela Dinâmica, ou clique aqui.](https://github.com/devbasetecnologia/devservicos/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-))  
 
