@@ -33,11 +33,11 @@ No final da tela, existe uma Grid que lista os Serviços por Região já cadastr
 No canto direito estão os comandos (1) editar e (2) excluir.   
 Recomendamos nunca excluir um serviço por região, pois ele pode ter criado vinculos em outras tabelas. Apenas edite esses serviços, e caso não queira mais utilizar algum deles, mude o status dele para "Inativo" (após clicar para "Editar").
   
-![image](https://user-images.githubusercontent.com/73498763/101907214-ff58a780-3b98-11eb-92a6-cdbdc8e769d1.png)
+![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/24c02f3e-47b5-4f13-94d6-1b920b07b88a)
 
 ## **Gravar Serviço por Região**
 
-![image](https://user-images.githubusercontent.com/73498763/101904835-39c04580-3b95-11eb-983a-ae50fb17418c.png)  
+![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/b39bfb82-6b5c-4d65-a0cf-a74893284249)
 
 
 - **Lembrando novamente:** Quando um novo serviço é criado, o sistema já **"replica"** esses serviços para cada região **automaticamente**, ou seja, o sistema cria os "Serviços por região", bastando apenas acessar essa tela e configurá-los conforme sua necessidade (através do icone de "editar"). 
@@ -50,43 +50,32 @@ Para incluir um novo registro, caso ele tenha sido excluído conforme explicado 
 
 2- **Serviço**: Selecionar o tipo de serviço cadastrado.
 
-3- **Filial**: Filial do parâmetro Item de Serviço
+3- **Filial**: Filial do parâmetro Item de Serviço.
 
-4- **Região**: Região do parâmetro Item de Serviço
+4- **Região**: Região do parâmetro Item de Serviço.
 
 5- **Minutos de Antecedência Agendamento**: Parâmetro apenas para serviço conveniado. Define com quantos minutos de antecedência para iniciar a chamada de prestadores para realizar o atendimento da solicitação.
 
 6- **Raio Atendimento**: Permite definir a distância do raio de atendimento em KMs. Esse raio é baseado na origem da solicitação (passageiro). Sempre que é feita uma solicitação, o sistema procura os motoristas on-line disponíveis no raio de atendimento definido nesse campo. Caso não encontre, o status da solicitação ficará como "Fora do raio de atendimento". Esse raio é medido em linha reta em relação a origem.
 
-7- **Status**: Permite ativar ou desativar o serviço para essa filial/região. Apenas serviços ativos  aparecem para os passageiros no aplicativo.
+7- **Tempo para Expirar o Aceite da Solicitação**: Neste campo define o tempo que o Profissional tem para aceitar o Serviço.
 
-8- **Data/Hora Cadastro**: Exibe a Data e hora da realização do cadastro automaticamente.
+8- **Tempo para Expirar o Aceite da Solicitação Agendada**: Neste campo define o tempo que o Profissional tem para aceitar o Serviço que foi agendado pelo cliente.
 
-9- **Exibe Cliente**: Mostra o nome do cliente para o prestador, na tela de aceitação de corrida.
+9- **Status**: Permite ativar ou desativar o serviço para essa filial/região. Apenas serviços ativos  aparecem para os passageiros no aplicativo.
 
-10- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
+10- **Data/Hora Cadastro**: Exibe a Data e hora da realização do cadastro automaticamente.
 
-11- **Exibe Mensagem PopUp**: Muda a forma como o serviço será exibido para o passageiro no aplicativo, na lista de serviços disponíveis:
+11- **Exibe Cliente**: Mostra o nome do cliente para o prestador, na tela de aceitação de corrida.
+
+12- **Exibe Mensagem PopUp**: Muda a forma como o serviço será exibido para o passageiro no aplicativo, na lista de serviços disponíveis:
 Irá aparecer uma mensagem em cima dos ícones dos serviços disponíveis. Quando o usuário clicar em cima do nome do serviço (X, nesse exemplo), será aberta uma janela PopUp com a mensagem que tiver cadastrada no parâmetro Mensagem.
-
 
 <img src="./.attachments/image-84a89d1d-c993-472a-9d08-66fb8033b1bd.png" width="300">
 
-12- **Corrida Prestador** (Maçaneta): Esse parâmetro permite ao prestador iniciar uma corrida, mesmo sem que um cliente realize uma solicitação (conhecido também como "maçaneta"). 
-Quando o parâmetro estiver marcado, o aplicativo do prestador apresentará um botão "Abrir Corrida".
-
-<img src="./.attachments/image-6be89fe1-ff10-47ff-b8e7-10d09410d8f2.png" width="300">
-
-13- **Valor Combinado**: Atenção: Essa opção funciona apenas se a opção "Corrida prestador" estiver marcada. Ao marcar esse parâmetro, o prestador tem a opção de definir um valor para a Corrida prestador (maçaneta). O aplicativo mostrará o botão "Valor Combinado". Se preferir não definir o valor, o prestador ainda poderá clicar em "Calcular Valor", que o sistema realizará o cálculo normalmente. 
-
-<img src="./.attachments/image-210bd99c-fd96-41d7-b65f-71d3b9b30c79.png" width="300">
+13- **Exibe Endereço**: Mostra os endereços da corrida para o prestador, na tela de aceitação de corrida.
 
 14- **Utiliza Tabela Dinâmica**: Marque essa opção, caso tenha configurado uma Tarifa dinâmica para essa região, e queira ativá-la nesse serviço por região. Trata-se das regras de precificação que podem ser cadastradas. Para mais informações, consulte as orientações sobre [Tabela Dinâmica, ou clique aqui.](https://github.com/devbasetecnologia/devservicos/wiki/Tabela-Din%C3%A2mica-(-Cadastrar-Tarifa-))  
-
-
-15- **Iniciar Coleta ao Aceitar**: (somente para o serviço do tipo "Entrega") Marque essa opção, se quiser que logo após o prestador aceitar a coleta, o app abra automaticamente a opção de para realizar a coleta. Dessa forma o motorista não precisará ir até o menu de "coletas" no app e iniciar a corrida.
-***Por padrão, caso essa opção não esteja marcada, quando o motorista recebe a solicitação de um serviço de entrega, ele precisa aceitar e depois acessar o menu Coletas no app para iniciar.***
-  
 
 
 ## **Detalhamento dos Parâmetros**
