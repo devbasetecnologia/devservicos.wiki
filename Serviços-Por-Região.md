@@ -19,7 +19,7 @@ Para mais informações, consulte os tópicos sobre [SERVIÇOS](https://github.c
 
 O caminho para acessar esse cadastro é: **Configurações > Serviços por Região > Profissional** ou **Configurações > Serviço por Região > Viagem/Devolução**
 
-![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/3a657a97-f00d-41ee-a596-754b3a378522)
+![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/be5d1e08-e052-49c0-93ad-00b7a37990b3)
 
 Esse cadastro é importante, pois concentra muitas configurações que impactam diretamente no funcionamento da plataforma. Aqui são definidas a maioria das regras para o cálculo do valor do Serviço, e outras configurações que mudam o comportamento do aplicativo para o usuário e para o Profissional (raio de atendimento, regras para cobrança de cancelamento, cobrança de retirada em longas distâncias, etc)
 
