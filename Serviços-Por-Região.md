@@ -100,7 +100,9 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 - Em um exemplo de configuração, temos os seguintes parâmetros:
 
 Tarifa Mínima: R$25,00
+
 Preço Base: R$4,00
+
 Preço por Minuto: R$3,00
 
 - Com base nesses parâmetros, o valor do Serviço seria:
