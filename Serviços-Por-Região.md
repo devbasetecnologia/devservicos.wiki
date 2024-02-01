@@ -105,11 +105,11 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 
 -Preço por Minuto: R$3,00
 
-**Serviço 1: 11 minutos**.
+***SERVIÇO 1: 11 minutos***.
 Valor calculado pelo sistema: (R$4,00) + (11 minutos * R$3,00) = R$37,00
 Valor final do Serviço: R$37,00
 
-**Serviço 2: 5 minutos**.
+***SERVIÇO 2: 5 minutos***.
 Valor calculado pelo sistema: (R$4,00) + (5 minutos * R$3,00) = R$19,00.
 Valor final do Serviço: R$25,00 pois a somatória ficou abaixo da Tarifa Mínima.
 
