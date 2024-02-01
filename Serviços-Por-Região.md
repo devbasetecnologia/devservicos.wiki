@@ -81,11 +81,11 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 
 ## **Parâmetros para Cálculo do Valor da Corrida**
 
-<img src="./.attachments/image-68dbde86-694b-4f8f-870d-9cb716af772b.png">
+![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/da051a7b-5c79-407c-a5bb-c1da12c9f721)
 
 
 1- **Tarifa Mínima**: valor mínimo a ser cobrado do cliente em um Serviço. Caso o valor calculado pelo sistema seja inferior ao valor definido nesse parâmetro, será cobrado, ao invés disso, o valor da Tarifa Mínima.
-- **Atenção:** a Tarifa Mínima é sempre a última verificação na hora do cálculo de uma solicitação. Ou seja, se a somatória da distância, tempo, parada adicional, etc, ficarem abaixo da tarifa mínima, o sistema cobrará o valor dela.
+- **Atenção:** a Tarifa Mínima é sempre a última verificação na hora do cálculo de um serviço. Ou seja, se a somatória de Preço Base, tempo, taxa fixa, etc, ficarem abaixo da tarifa mínima, o sistema cobrará o valor dela.
 
 2- **Tarifa 2 Sobre Tarifa Mínima**: Fator multiplicador a ser aplicado sobre a tarifa mínima em horário noturno. Por ex, um fator de 1,15 aumentará a tarifa mínima em 15%
 
@@ -93,30 +93,25 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 
 4- **Tarifa 2 Sobre Preço Base**: Fator multiplicador a ser aplicado sobre o preço base em horário noturno. Por ex, um fator de 1,13 aumentará o preço base em 13%
 
-5- **Preço por km**: valor por km rodado pelo motorista.
+5- **Preço por Minuto**: valor por minuto decorrido desde o início do serviço até o momento da finalização por parte do profissional.
 
-6- **Tarifa 2 Sobre Preço por km**: Fator multiplicador a ser aplicado sobre o preço por km em horário noturno. Por ex, um fator de 1,25 aumentará o preço por km em 25%
-
-7- **Preço por Minuto**: valor por minuto decorrido desde o início da viagem até o momento da finalização por parte do motorista.
-
-8- **Tarifa 2 Sobre Preço por Minuto**: Fator multiplicador a ser aplicado sobre o preço por minuto em horário noturno. Por ex, um fator de 1,04 aumentará o preço por minuto em 4%.
+6- **Tarifa 2 Sobre Preço por Minuto**: Fator multiplicador a ser aplicado sobre o preço por minuto em horário noturno. Por ex, um fator de 1,04 aumentará o preço por minuto em 4%.
 
 - Em um exemplo de configuração, temos os seguintes parâmetros:
 
-Preço Mínimo: 12,00
-Preço Base: 4,00
-Preço por km: 1,05
-Preço por Minuto: 0,75
+Tarifa Mínima: R$25,00
+Preço Base: R$4,00
+Preço por Minuto: R$3,00
 
-- Com base nesses parâmetros, o valor da viagem seria:
+- Com base nesses parâmetros, o valor do Serviço seria:
 
-**Viagem 1: 4,5 km, 11 minutos**.
-Valor calculado pelo sistema: (4,00) + (4,5 * 1,05) + (11 * 0,75) = 16,975
-Valor final da corrida: 16,97
+**Serviço 1: 11 minutos**.
+Valor calculado pelo sistema: (R$4,00) + (11 minutos * R$3,00) = R$37,00
+Valor final do Serviço: R$37,00
 
-**Viagem 2: 2,5 km, 5 minutos**.
-Valor calculado pelo sistema: (4,00) + (2,5 * 1,05) + (5 * 0,75) = 10,375
-Valor final da corrida: 12,00
+**Serviço 2: 5 minutos**.
+Valor calculado pelo sistema: (R$4,00) + (5 minutos * R$3,00) = R$19,00.
+Valor final do Serviço: R$25,00 pois a somatória ficou abaixo da Tarifa Mínima.
 
 
 9- **Tipo de Repasse**: Define a modalidade de repasse de valor para a plataforma: Porcentagem ou Valor Fixo.
