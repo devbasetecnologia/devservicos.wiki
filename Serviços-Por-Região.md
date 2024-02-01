@@ -68,10 +68,7 @@ Para incluir um novo registro, caso ele tenha sido excluído conforme explicado 
 
 11- **Exibe Cliente**: Mostra o nome do cliente para o profissional, na tela de aceitação do serviço.
 
-12- **Exibe Mensagem PopUp**: Muda a forma como o serviço será exibido para o passageiro no aplicativo, na lista de serviços disponíveis:
-Irá aparecer uma mensagem em cima dos ícones dos serviços disponíveis. Quando o usuário clicar em cima do nome do serviço (X, nesse exemplo), será aberta uma janela PopUp com a mensagem que tiver cadastrada no parâmetro Mensagem.
-
-<img src="./.attachments/image-84a89d1d-c993-472a-9d08-66fb8033b1bd.png" width="300">
+12- **Exibe Mensagem PopUp**: (LEGADO)
 
 13- **Exibe Endereço**: Mostra os endereços dos serviços para os profissionais, na tela de aceitação do serviço.
 
