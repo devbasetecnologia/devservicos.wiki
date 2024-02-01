@@ -97,15 +97,13 @@ A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros
 
 6- **Tarifa 2 Sobre Preço por Minuto**: Fator multiplicador a ser aplicado sobre o preço por minuto em horário noturno. Por ex, um fator de 1,04 aumentará o preço por minuto em 4%.
 
-- Em um exemplo de configuração, temos os seguintes parâmetros:
+**EXEMPLO**:
 
-Tarifa Mínima: R$25,00
+-Tarifa Mínima: R$25,00
 
-Preço Base: R$4,00
+-Preço Base: R$4,00
 
-Preço por Minuto: R$3,00
-
-- Com base nesses parâmetros, o valor do Serviço seria:
+-Preço por Minuto: R$3,00
 
 **Serviço 1: 11 minutos**.
 Valor calculado pelo sistema: (R$4,00) + (11 minutos * R$3,00) = R$37,00
