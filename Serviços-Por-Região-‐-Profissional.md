@@ -1,7 +1,7 @@
 - [**Serviços Por Região**](#serviços-por-região)
   * [**Gravar Serviço por Região**](#gravar-serviço-por-região)
   * [**Detalhamento dos Parâmetros**](#detalhamento-dos-parâmetros)
-  * [**Parâmetros para Cálculo do Valor da Corrida**](#parâmetros-para-cálculo-do-valor-da-corrida)
+  * [**Parâmetros para Cálculo do Valor do Serviço**](#parâmetros-para-cálculo-do-valor-do-servico)
   * [**Retirada/Retorno**](#retiradaretorno)
   * [**Cancelamento**](#cancelamento)
   * [**Recálculo do Valor da Corrida**](#recálculo-do-valor-da-corrida)
@@ -79,7 +79,7 @@ Para incluir um novo registro, caso ele tenha sido excluído conforme explicado 
 
 A seguir, será apresentada uma descrição detalhada de cada um dos parâmetros constantes no cadastro de Serviços por Região.
 
-## **Parâmetros para Cálculo do Valor da Corrida**
+## **Parâmetros para Cálculo do Valor do Serviço**
 
 ![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/da051a7b-5c79-407c-a5bb-c1da12c9f721)
 
