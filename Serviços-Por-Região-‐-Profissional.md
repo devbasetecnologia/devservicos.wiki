@@ -121,15 +121,17 @@ Dessa forma caso o Serviço de R$20,00 e esteja definido com um repasse de 10%, 
 **(Obs: também é possível configurar valores/percentuais de repasse adicionais nos cadastros de [Grupos](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/13/Grupos) e [Tipos de Pagamento](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/56/Menu-Financeiro?anchor=tipo-pagamento)**
 
 
-9- **Taxa Fixa**: Valor definido aqui também será adicionado ao valor total no cálculo do valor da viagem. Útil para adicionar valores como impostos, etc.
+9- **Taxa Fixa**: Valor definido aqui também será adicionado ao valor total no cálculo do valor do Serviço. Útil para adicionar valores como impostos, etc.
 
-10- **Taxa Percentual**: Semelhante à Taxa Fixa, porém é um percentual a ser aplicado em cima do valor total da viagem (gerando um novo valor total).
+10- **Taxa Percentual**: Semelhante à Taxa Fixa, porém é um percentual a ser aplicado em cima do valor total do Serviço (gerando um novo valor total).
 
 11- **Fator Valor Fixo Faixa de Preço Cidade**: Funciona como a Tarifa 2 sobre o valor fixo da Faixa de preço cidade. Fator multiplicador a ser aplicado sobre o "Valor Fixo Faixa de Preço Cidade" em horário noturno. Por ex, um fator de 1,13 aumentará esse valor fixo em 13%.
 
 12- **Fator Valor Adicional Faixa de Preço Cidade**: Funciona como a Tarifa 2 sobre o valor adicional da Faixa de preço cidade. Fator multiplicador a ser aplicado sobre o "Valor Adicional Faixa de Preço Cidade" em horário noturno. Por ex, um fator de 1,15 aumentará esse valor adicional em 15%.
 
-13- **Tempo Estimado para o Serviço (Minutos)**:
+13- **Tempo Estimado para o Serviço (Minutos)**: Neste campo define o valor "estimado" do Serviço, sendo apresentado como sugestão ao selecionar "Outros", podendo ser editado caso o cliente desejar.
+
+![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/f7317bfd-3be4-469b-b285-4dfd9df593d1)
 
 
 ## **Retirada/Retorno**
