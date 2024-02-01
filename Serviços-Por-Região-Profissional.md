@@ -1,7 +1,7 @@
 - [**Serviços Por Região**](#serviços-por-região)
   * [**Gravar Serviço por Região**](#gravar-serviço-por-região)
   * [**Detalhamento dos Parâmetros**](#detalhamento-dos-parâmetros)
-  * [**Parâmetros para Cálculo do Valor do Serviço**](##parâmetros-para-cálculo-do-valor-do-serviço)
+  * [**Parâmetros para Cálculo do Valor do Serviço**](#parâmetros-para-cálculo-do-valor-do-serviço)
   * [**Retirada/Retorno**](#retiradaretorno)
   * [**Cancelamento**](#cancelamento)
   * [**Recálculo do Valor da Corrida**](#recálculo-do-valor-da-corrida)
