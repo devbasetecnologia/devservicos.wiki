@@ -116,8 +116,9 @@ Valor final do Serviço: R$25,00 pois a somatória ficou abaixo da Tarifa Mínim
 
 7- **Tipo de Repasse**: Define a modalidade de repasse de valor para a plataforma: Porcentagem ou Valor Fixo.
   
-8- **Valor do Repasse**: Aqui é definido qual o valor do repasse. Funciona de acordo com o que foi definido no parâmetro Tipo de Repasse: se no campo Valor do Repasse estiver definido o valor 10, e no campo Tipo de Repasse estiver como Porcentagem, o repasse será 10% do valor total da corrida. Se Tipo de Repasse for Valor Fixo, o repasse será de 10 reais, independente do valor da corrida.    
-Dessa forma caso o Serviço de R$20,00 e esteja definido com um repasse de 10%, R$18,00 vai para o profissional e R$2,00 para a plataforma.    
+8- **Valor do Repasse**: Aqui é definido qual o valor do repasse. Funciona de acordo com o que foi definido no parâmetro Tipo de Repasse: se no campo Valor do Repasse estiver definido o valor 10, e no campo Tipo de Repasse estiver como Porcentagem, o repasse será 10% do valor total da corrida. Se Tipo de Repasse for Valor Fixo, o repasse será de 10 reais, independente do valor da corrida.
+**EXEMPLO:** Caso o Serviço de R$20,00 e esteja definido com um repasse de 10%, R$18,00 vai para o profissional e R$2,00 para a plataforma.    
+
 **(Obs: também é possível configurar valores/percentuais de repasse adicionais nos cadastros de [Grupos](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/13/Grupos) e [Tipos de Pagamento](https://dev.azure.com/devbasetecnologia/cluber/_wiki/wikis/cluber.wiki/56/Menu-Financeiro?anchor=tipo-pagamento)**
 
 
