@@ -173,20 +173,20 @@ Valor final do Serviço: R$25,00 pois a somatória ficou abaixo da Tarifa Mínim
 
 ## **Faixas de Preço**
 
-<img src="./.attachments/image-47473524-0b29-4594-8a53-05b9bc83c68e.png">
+![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/c8409501-dd75-4575-a835-875565334aae)
 
-31. **Faixas de Preço**: A faixa de preços por km serve para configurar valores para as corridas, só que ao invés de KM e minuto, permite colocar valores fixos para faixas de KM:
+31. **Faixas de Preço**: A faixa de preço serve para configurar valores para os Serviços, nele você defini quanto será cobrado de Tempo caso a corrida de uma quantidade de horas X até Y:
 
 * Exemplo:
-de 0,01 a 2 KM = R$ 5,00
-de 2,01 a 4 KM = R$ 10,00
-de 4,01 a 6 KM = R$ 15,00
+de 0,01 a 30 minutos = R$ 30,00
+de 31 minutos a 60 minutos = R$ 60,00
+de 61 minutos a 90 minutos = R$ 90,00
 
-**Obs:** a "tarifa mínima" ainda é considerada e o "preço base" também, então por exemplo, se a faixa estiver R$ 5,00 e o "preço base" R$ 2,50, o valor da corrida será R$ 7,50;  
+**Obs:** a "tarifa mínima" ainda é considerada e o "preço base" também, então por exemplo, se a faixa estiver R$ 30,00 e o "preço base" R$ 6,00, o valor do Serviço será R$ 36,00;  
 
 **Deixando zerada, conta o que já está configurado?**
-R: Sim, se tiver faixa de preços configurada e a corrida cair numa faixa da tabela, o sistema cobrará pelo valor definido na faixa. 
-Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
+R: Sim, se tiver faixa de preços configurada e o Serviço cair numa faixa da tabela, o sistema cobrará pelo valor definido na faixa. 
+Se não tiver, ou se não cair em uma faixa, o cálculo será pelo Preço por Minuto;
 
 
 ## **Tipos de Pagamento**
