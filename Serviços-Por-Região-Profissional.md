@@ -194,15 +194,9 @@ Caso o motorista cancele uma solicitação e esteja próximo do endereço de ori
 ## **Outros Dados**
 ***Atenção - Alguns Campos atualmente obsoletos.***
 
-<img src="./.attachments/image-4d4a76b5-3672-45c6-ae0f-bf555ca70384.png">
+![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/0754904f-73cc-4445-b9cc-78de4a285240)
 
-1- **Custo km**: Campo meramente informativo. ***Atualmente esse campo não é utilizado no sistema.***
-
-2- **Mensagem**: Mensagem que aparece no aplicativo, quando marcado o indicador PopUp. ***Atualmente esse campo não é utilizado no sistema.***
-
-3- **Valor Limite para Ignorar Zero Auth**: Não obrigatório. Se informado, trata-se do valor máximo que o zero auth será realizado. Exemplo: Se informado 15 reais, transações acima desse valor não serão feitas com "ZeroAuth", ou seja, será com transação direta, que verifica o saldo na autorização.
-**Atenção: Sugerimos deixar a função ZeroAuth sempre desligada. Para que a verificação do saldo seja realizada na autorização**
-
+1- **Mensagem**: [LEGADO]
 
 ===============
 ## **Faixas de Preço**
