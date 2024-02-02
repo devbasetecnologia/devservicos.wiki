@@ -124,9 +124,9 @@ Valor final do Serviço: R$25,00 pois a somatória ficou abaixo da Tarifa Mínim
 
 10- **Taxa Percentual**: Semelhante à Taxa Fixa, porém é um percentual a ser aplicado em cima do valor total do Serviço (gerando um novo valor total).
 
-11- **Fator Valor Fixo Faixa de Preço Cidade**: Funciona como a Tarifa 2 sobre o valor fixo da Faixa de preço cidade. Fator multiplicador a ser aplicado sobre o "Valor Fixo Faixa de Preço Cidade" em horário noturno. Por ex, um fator de 1,13 aumentará esse valor fixo em 13%.
+11- **Fator Valor Fixo Faixa de Preço Cidade**: Funciona como a Tarifa 2 sobre o valor fixo da Faixa de preço cidade. Fator multiplicador a ser aplicado sobre o "Valor Fixo Faixa de Preço Cidade" em horário noturno. Por ex, um fator de 1,13 aumentará esse valor fixo em 13%. [LEGADO]
 
-12- **Fator Valor Adicional Faixa de Preço Cidade**: Funciona como a Tarifa 2 sobre o valor adicional da Faixa de preço cidade. Fator multiplicador a ser aplicado sobre o "Valor Adicional Faixa de Preço Cidade" em horário noturno. Por ex, um fator de 1,15 aumentará esse valor adicional em 15%.
+12- **Fator Valor Adicional Faixa de Preço Cidade**: Funciona como a Tarifa 2 sobre o valor adicional da Faixa de preço cidade. Fator multiplicador a ser aplicado sobre o "Valor Adicional Faixa de Preço Cidade" em horário noturno. Por ex, um fator de 1,15 aumentará esse valor adicional em 15%. [LEGADO]
 
 13- **Tempo Estimado para o Serviço (Minutos)**: Neste campo define o valor "estimado" do Serviço, sendo apresentado como sugestão ao selecionar "Outros", podendo ser editado caso o cliente desejar.
 
@@ -159,7 +159,7 @@ Valor final do Serviço: R$25,00 pois a somatória ficou abaixo da Tarifa Mínim
 
 28.	**Recalcular para Valor Menor que o Estimado**: Se esse indicador for marcado, o sistema irá ignorar o Valor mínimo da corrida que foi estimado inicialmente na tela do aplicativo do cliente.
 * Exemplo: 
-**Se o indicador estiver "Desmarcado"** - Caso seja estimado 10 minutos e levar para a finalização do serviço 5 minutos, o sistema irá cobrar os 10 minutos estimados inicialmente.
+**Se o indicador estiver "Desmarcado"** - Caso seja estimado 10 minutos e levar para a finalização do serviço 5 minutos, o sistema irá cobrar os 10 minutos estimados inicialmente.    
 **Se o indicador for "Marcado"** -  Caso seja estimado 10 minutos e levar para a finalização do serviço 5 minutos, o sistema irá ignorar o valor estimado, e recalculará com o Tempo que efetivamente levou (nesse caso apenas 5 minutos).
 
 ## **Outros Dados**
@@ -169,7 +169,7 @@ Valor final do Serviço: R$25,00 pois a somatória ficou abaixo da Tarifa Mínim
 
 1- **Mensagem**: [LEGADO]
 
-===============
+
 ## **Faixas de Preço**
 
 <img src="./.attachments/image-47473524-0b29-4594-8a53-05b9bc83c68e.png">
@@ -187,52 +187,16 @@ de 4,01 a 6 KM = R$ 15,00
 R: Sim, se tiver faixa de preços configurada e a corrida cair numa faixa da tabela, o sistema cobrará pelo valor definido na faixa. 
 Se não tiver, ou se não cair em uma faixa, o cálculo será por km e minuto;
 
-<img src="./.attachments/image-8635fbd5-60ef-4592-8aa6-d3bc9a07f8e4.png">
 
-32.	**Tipos de Pagamento**: Aqui devem ser selecionados quais tipos de pagamento são válidos para esse tipo de serviço, nesta filial/região.
+## **Tipos de Pagamento**
 
-33.	**Gravar**: Este botão deve ser pressionado para confirmar qualquer alteração feita no cadastro.
-
-## **Faixa Preço Cidade**
-
-<img src="./.attachments/image-1f5a2ced-28f1-43e5-b3dd-091d03a59b3e.png">
-
-34. **ID**: O código identificador, ele é gerado automaticamente pelo sistema.
-
-35. **De Estado**: Selecione o Estado de origem. Obrigatório para filtrar as cidades desse estado. 
-
-36. **Até Estado**: Selecione o Estado de Destino. Obrigatório para filtrar as cidades desse estado. 
-
-37. **De Cidade**: Selecione a Cidade de origem. O sistema somente apresentará as cidades que a Região definida no Serviço por Região atende, ou seja, somente as cidades da regiões que a sua plataforma está operando (conforme definido na tela Regiões).
-
-38. **Até Cidade**: Selecione a Cidade de Destino. O sistema somente apresentará as cidades que existem no Estado selecionado acima.
-
-39. **Valor Fixo**: Nesse campo é possivel definir um valor fixo para o trajeto entre as cidades escolhidas. Os valores definidos nos Serviços por Região, serão desconsiderados nesse caso.
-
-40. **Valor Adicional (Pedágio)**: Nesse campo é possivel definir um valor adicional para o trajeto entre as cidades escolhidas. Os valores definidos nesse campo serão adicionados ao valor final da corrida, conforme estipulado nos Serviços por Região. Esse é o campo ideal para definir valores como o Pedágio entre cidades.
-
-41.	**Gravar**: Este botão deve ser pressionado para confirmar qualquer alteração feita no cadastro.
+![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/3d57b141-f52a-468e-9e58-ff99ae76312f)
 
 
-## **Parametros para Cálculo de Espera**
-*(FUNÇÃO ATUALMENTE EM DESENVOLVIMENTO, NÃO DISPONIVEL PARA USO NO SISTEMA)
+1 - **Tipos de Pagamento**: Aqui devem ser selecionados quais tipos de pagamento são válidos para esse tipo de serviço, nesta filial/região.
 
-<img src="./.attachments/image-bffd9485-7522-4fa2-b751-c78649ef335c.png">
+2 - **Gravar Tipo de Pagamento**: Este botão deve ser pressionado para confirmar qualquer alteração feita no cadastro.
 
-**(FUNÇÃO ATUALMENTE EM DESENVOLVIMENTO, NÃO DISPONIVEL PARA USO NO SISTEMA)**
 
-42. **Tolerância Espera**: Defina nesse campo o Tempo em minutos de Tolerância da Espera. 
--Exemplo: "5", nesse caso após 5 minutos de espera, será aplicada a multa para o passageiro.
-
-43. **Multa Espera**: Coloque nesse campo o valor em reais, que será cobrado na multa caso o tempo de tolerância espera seja ultrapassado. 
--Exemplo: "10,00", nesse caso o sistema cobrará o valor adicional na solicitação de 10 reais, caso seja ultrapassado o tempo de espera definido no campo **"Tolerância Espera"**. A multa é cobrada do passageiro apenas uma vez.
-
-44. **Preço Espera**: Esse campo se trata do Valor (em reais) que será cobrado por minuto adicional, após o Tempo de Tolerancia Espera ser ultrapassado.
--Exemplo: valor "1,00", nesse caso será cobrado R$ 1,00 (a mais) a cada minuto de espera.
--Explicando: Supomos que a Tolerância foi definida com 2 minutos, e a espera dure 3 minutos. Nesse cenário seria cobrado R$ 1,00 adicional a cada minuto de espera, ou seja, R$ 3,00.
-
-45. **Tarifa 2 Sobre Preço Espera**: Trata-se do Fator multiplicador a ser aplicado sobre o "Preço Espera" e sobre a "Multa" também em **"horário noturno"**. Por ex, um fator de 1,04 aumentará o preço de espera por minuto em 4% e também a multa em 4%.
-
-.
 
 
