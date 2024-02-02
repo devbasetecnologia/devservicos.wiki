@@ -6,6 +6,7 @@
   * [**Recálculo do Valor da Corrida**](#recálculo-do-valor-da-corrida)
   * [**Outros Dados**](#outros-dados)
   * [**Faixas de Preço**](#faixas-de-preço)
+  * [**Tipos de Pagamento**](#tipos-de-pagamento)
 
 
 # **Serviços Por Região**
