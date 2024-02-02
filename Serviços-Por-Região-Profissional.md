@@ -147,34 +147,20 @@ Valor final do Serviço: R$25,00 pois a somatória ficou abaixo da Tarifa Mínim
 
 ## **Recálculo do Valor da Corrida**
 
-<img src="./.attachments/image-f2094d33-0f76-4996-ab7a-7c8b65d2e178.png">
+![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/82bde5e4-bca6-4eaf-a696-71f975be6ac4)
 
+1 - **Percentual Tolerância de Tempo**: Estabelece quantos minutos o Serviço deve ultrapassar o tempo estimado inicialmente pelo sistema para que o seja efetuado o recálculo do componente valor tempo, no valor total do Serviço. Ou seja, somente após ultrapassar o valor percentual informado, que será efetuado o recálculo. Se não for informado, o recálculo será efetuado normalmente.
 
-
-25.	**Percentual Tolerância de Distância**: Estabelece quantos km a corrida deve ultrapassar a distância estimada inicialmente pelo sistema para que seja efetuado o recálculo do componente valor distância, no valor total da corrida. Ou seja, somente após ultrapassar o valor percentual informado, que será efetuado o recálculo. Se não for informado, o recálculo será efetuado normalmente.
-
-26.	**Percentual Tolerância de Tempo**: Estabelece quantos minutos a corrida deve ultrapassar o tempo estimado inicialmente pelo sistema para que o seja efetuado o recálculo do componente valor tempo, no valor total da corrida. Ou seja, somente após ultrapassar o valor percentual informado, que será efetuado o recálculo. Se não for informado, o recálculo será efetuado normalmente.
-
-27.	**Valor Pré Calculado**: Se esse indicador for marcado, será cobrado do cliente sempre o valor que for exibido inicialmente no aplicativo. O valor jamais será recalculado, independentemente de qualquer outra configuração de tolerância ou afins. *(veja exceção mais abaixo)*
-
-- **Atenção:** O "Valor pré calculado", **não pode ser usado quando a opção "informar o destino depois" esteja marcada**. Pois o serviço com "valor pré calculado", utilizará o valor que foi estimado, conforme o destino informado na hora que é feita a solicitação. Se o passageiro marcar "Informar destino depois", não haverá destino informado, e com isso o valor da distância ficará "0" (zero).
-  **Resumindo**, para o funcionamento correto do sistema, o admin precisa escolher:
-=> Deixar como "NÃO pre-calculado" (Opção "Valor pré calculado" DESMARCADA), ou;
-=> NÃO informar destino depois (Opção "Informar destino depois" DESMARCADO).
-
-- A opção **"Permite Informar destino depois"** fica em "Configurações > Sistema". Veja o tópico [Configurações Sistema](/Configurações/Configurações-Sistema).
-- ***Exceção***: Caso o cliente queira **alterar o destino, ou acrescentar paradas** durante uma corrida, o sistema não cobrará mais o valor que foi estimado (se a opção estiver marcada), e a corrida será recalculada. O passageiro será informado no app (conforme imagem abaixo), que o preço da corrida pode ser alterado, e o prestador também receberá a mensagem dizendo que o trajeto foi alterado. 
-
-<img src="./.attachments/image-ca3260a2-c2c2-48f9-81bd-e8859c75bcef.png" width="350">
+2 - **Valor Pré Calculado**: Se esse indicador for marcado, será cobrado do cliente sempre o valor que for exibido inicialmente no aplicativo. O valor jamais será recalculado, independentemente de qualquer outra configuração de tolerância ou afins. *(veja exceção mais abaixo)*
  
-- **Importante:** Se a opção "Valor pré calculado" estiver marcada, **os campos "Distância Estimada" e "Distância Total"**, dentro do detalhe da solicitação, **apresentarão sempre a mesma informação** (baseado no que foi estimado inicialmente). O mesmo acontece para os campos do **Tempo (Estimado e Total)**. Pois conforme informado mais acima, o valor que será cobrado na solicitação será sempre o estimado. Veja imagem abaixo de exemplo:
+- **Importante:** Se a opção "Valor pré calculado" estiver marcada, **os campos "Tempo Estimada" e "Tempo Total"**, dentro do detalhe da solicitação, **apresentarão sempre a mesma informação** (baseado no que foi estimado inicialmente). Veja imagem abaixo de exemplo:
 
-<img src="./.attachments/image-1cbb63d4-7288-4017-abf3-c62812f1a7a4.png">
+![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/5a4162c8-b97f-4726-8fd2-27b5015a2a8a)
 
-28.	**Recalcular para Valor Menor que o Estimado**: Se esse indicador for marcado, o sistema irá ignorar o Valor mínimo da corrida que foi estimado inicialmente na tela do app do passageiro.
+28.	**Recalcular para Valor Menor que o Estimado**: Se esse indicador for marcado, o sistema irá ignorar o Valor mínimo da corrida que foi estimado inicialmente na tela do aplicativo do cliente.
 * Exemplo: 
-**Se o indicador estiver "Desmarcado"** - Caso seja estimado 10 Km e o passageiro percorrer apenas 1 Km, o sistema irá cobrar os 10 Km.
-**Se o indicador for "Marcado"** -  Caso seja estimado 10 Km e o passageiro percorrer apenas 1 Km, o sistema irá ignorar o valor estimado, e recalculará com a Kilometragem que foi efetivamente percorrida (nesse caso apenas 1 Km).
+**Se o indicador estiver "Desmarcado"** - Caso seja estimado 10 minutos e levar para a finalização do serviço 5 minutos, o sistema irá cobrar os 10 minutos estimados inicialmente.
+**Se o indicador for "Marcado"** -  Caso seja estimado 10 minutos e levar para a finalização do serviço 5 minutos, o sistema irá ignorar o valor estimado, e recalculará com o Tempo que efetivamente levou (nesse caso apenas 5 minutos).
 
 ## **Outros Dados**
 ***Atenção - Alguns Campos atualmente obsoletos.***
