@@ -135,30 +135,15 @@ Valor final do Serviço: R$25,00 pois a somatória ficou abaixo da Tarifa Mínim
 
 ## **Cancelamento**
 
+![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/8149e279-1c3e-42e6-a618-78872a0c9933)
 
+***OBS: Prestador = Profissional***
 
-<img src="./.attachments/image-be4a5d18-d482-493b-99a1-e18ed20e23b0.png">
-
-20.	**Tipo de Taxa de Cancelamento (Cliente/Prestador)**: Escolher entre "Porcentagem" ou "Valor Fixo". Note que existe um campo para Cliente e um para Prestador. Porém, não são obrigatórios, escolha apenas no qual será cobrado multa de cancelamento de solicitação, seguindo os demais critérios dos outros campos (ver abaixo)
+1 e 3 - **Tipo de Taxa de Cancelamento (Cliente/Profissional)**: Escolher entre "Porcentagem" ou "Valor Fixo". Note que existe um campo para Cliente e um para Profissional. Porém, não são obrigatórios, escolha apenas no qual será cobrado multa de cancelamento de solicitação, seguindo os demais critérios dos outros campos (ver abaixo)
  
-21.	**Percentual de Taxa de Cancelamento (Cliente/Prestador)**: Funciona de acordo com o que for definido no parâmetro Tipo de Taxa de Cancelamento: se no campo Valor da Taxa de Cancelamento estiver definido o valor 5, e no campo Tipo de Taxa de Cancelamento estiver como Porcentagem, o Valor da Taxa de Cancelamento será 5% do valor da corrida. Se Tipo de Taxa de Cancelamento for Valor Fixo, o Valor da Taxa de Cancelamento será de 5 reais, independente do valor da corrida. Note que existe um campo para Cliente e um para Prestador. Configure conforme sua necessidade.
+2 e 4 - **Percentual de Taxa de Cancelamento (Cliente/Profissional)**: Funciona de acordo com o que for definido no parâmetro Tipo de Taxa de Cancelamento: se no campo Valor da Taxa de Cancelamento estiver definido o valor 5, e no campo Tipo de Taxa de Cancelamento estiver como Porcentagem, o Valor da Taxa de Cancelamento será 5% do valor da corrida. Se Tipo de Taxa de Cancelamento for Valor Fixo, o Valor da Taxa de Cancelamento será de R$5,00, independente do valor da corrida. Note que existe um campo para Cliente e um para Profissional. Configure conforme sua necessidade.
 
-22.	**Tempo para Aplicar Taxa de Cancelamento**: Tempo de tolerância em minutos que deve ser ultrapassado para que seja cobrada a taxa de cancelamento do cliente. Esse tempo é considerado apenas para o **cliente (passageiro)**, não se aplica para o prestador.
-
-23.	**Distância para Aplicar taxa de Cancelamento**: Distância em km do endereço de origem da solicitação para aplicar a taxa de cancelamento. Considerado apenas para o **Prestador**. 
-Se esse campo **não estiver preenchido**, **NÃO** será considerado a opção "Cliente não encontrado no endereço de origem", conforme explicado mais abaixo.
-Caso o prestador cancele uma solicitação, e ele esteja **acima da distância informada** nesse campo (ou seja, longe da origem), a taxa será aplicada para o prestador. 
-Caso o prestador cancele uma solicitação, e ele esteja **abaixo da distância informada** nesse campo (ou seja, próximo da origem), será apresentada uma opção "Cliente não encontrado no endereço de origem" (veja mais abaixo), e caso ele marque, a taxa será aplicada para o cliente. Se ele não marcar, NÃO será aplicado a multa para ambos.
-
-- Os campos não são obrigatórios, é possivel informar apenas um dos campos se desejar.
-
-- **Cliente não encontrado no endereço de origem**: Somente presente no app do Prestador. 
-Caso o motorista cancele uma solicitação e esteja próximo do endereço de origem (ou seja, abaixo da distância informada no campo "Distância para aplicar taxa de cancelamento"), será apresentada uma opção "cliente não encontrado no endereço de origem" (veja imagem mais abaixo): 
- -- Se ele marcar essa opção, o sistema irá cobrar multa do cliente, desde que esteja configurado nos campos conforme explicado acima.
- -- Se ele não marcar essa opção, quando ele cancelar, não será cobrado multa do cliente, e o app do cliente vai continuar procurando outros motoristas (para solicitações via app). 
-**Atenção:** se for uma solicitação criada pela web, o sistema não continuará procurando por outro motorista após o cancelamento. Essa função está disponível apenas para solicitações criadas pelos apps.
-
-<img src="./.attachments/image-f39b8c1b-0c14-471a-9c6e-cea369fbbb78.png" width="350">
+5 - **Antecedência Permitida para Cancelamento**: Tempo em minutos para realizar o cancelamento com antecedência para não cobrar a taxa de cancelamento do cliente. Esse tempo é considerado apenas para o **cliente**, não se aplica para o Profissional.
 
 ## **Recálculo do Valor da Corrida**
 
