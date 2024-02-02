@@ -2,13 +2,11 @@
   * [**Gravar Serviço por Região**](#gravar-serviço-por-região)
   * [**Detalhamento dos Parâmetros**](#detalhamento-dos-parâmetros)
   * [**Parâmetros para Cálculo do Valor do Serviço**](#parâmetros-para-cálculo-do-valor-do-serviço)
-  * [**Retirada/Retorno**](#retiradaretorno)
   * [**Cancelamento**](#cancelamento)
   * [**Recálculo do Valor da Corrida**](#recálculo-do-valor-da-corrida)
   * [**Outros Dados**](#outros-dados)
   * [**Faixas de Preço**](#faixas-de-preço)
-  * [**Faixa Preço Cidade**](#faixa-preço-cidade)
-  * [**Parametros para Cálculo de Espera**](#parametros-para-cálculo-de-espera)
+
 
 # **Serviços Por Região**
 
@@ -134,34 +132,6 @@ Valor final do Serviço: R$25,00 pois a somatória ficou abaixo da Tarifa Mínim
 
 ![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/f7317bfd-3be4-469b-b285-4dfd9df593d1)
 
-
-## **Retirada/Retorno**
-
-<img src="./.attachments/image-7f531512-ac42-4247-adb2-f5ee9c217774.png">
-
-1- **Distância Retirada Passageiro**: Define a partir de quantos km será cobrada uma taxa de retirada para o passageiro (que será adicionada ao valor estimado da corrida).
-
-2- **Valor por km Retirada Passageiro**: Custo por km a ser calculado caso a corrida se enquadre nas condições para cobrança pela retirada do passageiro. Obs.: é calculado o valor em cima de toda a distância percorrida para retirada do passageiro. Ex. Supondo que o parâmetro Distancia Retirada Passageiro seja 5 km, e uma corrida tenha uma distância de retirada de 6 km, será calculado o adicional em cima dos 6 km, não do 1 que excedeu.
-
-3- **Porcentagem Retorno Prestador**: Percentual a ser adicionado no valor da corrida, caso se enquadre na regra definida para Distância de Retorno do Prestador.
-
-4- **Distância Retorno Prestador**: Define a partir de quantos km totais de corrida será cobrada uma taxa de retorno do prestador (que será adicionada ao valor estimado da corrida).
-
-5- **Cobrar Retirada do Passageiro**: Indica se será cobrada a retirada do passageiro (de acordo com as regras e valores informados nos parâmetros relativos a essa cobrança).
-
-6- **Cobrar Retorno Prestador**: Indica se será cobrado o retorno do prestador (de acordo com as regras e valores informados nos parâmetros relativos a essa cobrança).
-
-- **Atenção:** A cobrança da retirada é realizada somente se a distância do prestador, que estiver mais próximo no momento em que o cliente faz a solicitação, ultrapasse a distância definida para a retirada.
-- ***Exemplificando:*** se o primeiro prestador a ser acionado, estiver a uma distância menor que a distância configurada para a cobrança de retirada, a estimativa que é passada para o cliente não levará em consideração o valor de retirada.
-Caso o prestador mais próximo não atender a solicitação e ela for enviada para outro prestador, e esse prestador esteja a uma distância maior que a configurada para a cobrança de retirada, o sistema não irá alterar o valor para o cliente, pois o valor já foi apresentado para o cliente e portanto não pode ter o preço de sua solicitação alterado por conta disso.
-
-- Dentro do **Detalhe da solicitação**, é possivel visualizar a distância para retirada que foi considerada e também o prestador utilizado para esse cálculo, através do botão do **"Cód. Simulação"**. Fica acima do "Analisar rota no mapa". Veja imagem abaixo:
-
-<img src="./.attachments/image-339a3c99-b109-4401-8379-ca8df4e28743.png" width="300">
-
-- Exemplo da Tela "Detalhe da Simulação", com as informações "Distância para Retirada do Passageiro" e o "Prestador" que foi utilizado para o cálculo no momento da simulação:
-
-<img src="./.attachments/image-63f7af09-6fa2-404a-b599-3f87f0b22019.png">
 
 ## **Cancelamento**
 
