@@ -45,7 +45,7 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 8- **Email SAC:** Email para contato com a plataforma, utilizado pelo sistema para informar qual conta deve receber os e-mail de ocorrências e atendimento (Fale Conosco);
 
-9- **Email contas a receber:** (legado - sem utilidade);
+9- **Email Financeiro:** (legado - sem utilidade);
 
 10- **Tempo Serviço GPS:** Tempo (em segundos) em que o aplicativo do prestador envia o posicionamento para o servidor. **OBS: NUNCA DEIXE ESTE CAMPO COM VALOR ABAIXO DE 5 SEGUNDOS**
 
