@@ -25,6 +25,8 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 ## **Campos diversos**
 <img src="./.attachments/image-70bdf223-1846-4466-9e32-5b8df09b9713.png">
+![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/14382222-df60-4255-9aa5-7707505b2e58)
+
 
 1- **Contato:** Email para contato com a plataforma, exibido em templates de e-mail;
 
@@ -48,28 +50,42 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 11- **Tempo Serviço WebJob:** Tempo (em segundos) em que o servidor verifica as solicitações existentes e as envia para os prestadores. **OBS: NUNCA DEIXE ESTE CAMPO COM VALOR ABAIXO DE 12 SEGUNDOS**; 
 
-12- **Aceitar solicitação em viagem KM:** Distância (em KM) do fim da solicitação atual em que o prestador poderá receber novas solicitações. Exemplo, com o valor "1" nesse campo, quando faltar 1 km (ou menos) de distancia para finalizar a corrida em andamento, o prestador estará apto a atender outras solicitações. Acima do KM informado, o sistema não enviará outras solicitações. Recomendamos deixar o valor desse campo sempre baixo;
+12- **Cliente Padrão:** Usuário padrão do sistema, utilizado pela tela de Novo Pedido para efetuar chamadas a partir do painel web pelo administrador. Ver documentação completa em [Inclusões de Solicitação - Painel Adm](/Inclusão-de-Solicitações-%2D-Painel-Adm);
 
-13- **Qtde dias avaliação obrigatória:** Quantidade de dias em que o aplicativo obriga o cliente a avaliar uma solicitação. (Ex: Se o campo estiver com 5, durante os 5 dias seguintes da solicitação o aplicativo irá solicitar a avaliação da última solicitação assim que o aplicativo for aberto, não sendo possível efetuar nova solicitação caso o cliente não avalie. No sexto dia a avaliação deixa de ser obrigatória). Esse campo deve estar preenchido pelo menos com "1" (dia), não deixe o valor "0" (zero). 
-**Caso não queria obrigar a avaliação, desmarque a opção "Avaliação Obrigatória"** nos "Checks diversos" conforme explicado mais abaixo;
+13- **Administrador Padrão (Chat Web):** É definido qual o Administrador que estará aparecendo o nome nas mensagens para os Clientes e Prestadores nas solicitações.
 
-14- **Cliente Padrão:** Usuário padrão do sistema, utilizado pela tela de Novo Pedido para efetuar chamadas a partir do painel web pelo administrador. Ver documentação completa em [Inclusões de Solicitação - Painel Adm](/Inclusão-de-Solicitações-%2D-Painel-Adm);
+14- **Link app android:** Link do aplicativo Android (cliente) para preencher o e-mail de comunicado de mudança de aplicativo;
 
-15- **Nome do app:** Nome do aplicativo utilizado para preencher os e-mails enviados pelo Sistema;
+15- **Link app iOS:** Link do aplicativo iOS (cliente) para preencher o e-mail de comunicado de mudança de aplicativo;
 
-16- **Link app android:** Link do aplicativo Android (cliente) para preencher o e-mail de comunicado de mudança de aplicativo;
+16- **Telefone de contato:** Número do telefone para contato com o serviço de atendimento ao cliente da plataforma, que será disponibilizado na opção Fale Conosco;
 
-17- **Link app iOS:** Link do aplicativo iOS (cliente) para preencher o e-mail de comunicado de mudança de aplicativo;
+17- **Nome do app:** Nome do aplicativo utilizado para preencher os e-mails enviados pelo Sistema;
 
-18- **Telefone de contato:** Número do telefone para contato com o serviço de atendimento ao cliente da plataforma, que será disponibilizado na opção Fale Conosco;
-
-19- **Imagem Template E-mail:** Imagem exibida nos templates de e-mail que são enviados para os clientes e prestadores: recibo, redefinição de senha e etc;
+18- **Imagem Template E-mail:** Imagem exibida nos templates de e-mail que são enviados para os clientes e prestadores: recibo, redefinição de senha e etc;
 
 - **Atenção:** Não existe tamanho exato definido. Porém, recomendamos que a imagem não seja muito grande (tanto em Dimensão, como em tamanho), e assim evitar que ela não seja "carregada" no e-mail enviado ao cliente. 
 - O ideal é que as **dimensões tenha aproximadamente 300x300 ou 400x400** (se for imagem quadrada). Se for uma imagem retangular, tente **evitar que ela passe essas dimensões** na altura, ou na largura.
 - **Além das dimensões, é muito importante evitar usar imagens "pesadas"**, ou seja, com muitos KB (KBytes) ou MB (MegaBytes), pois isso também pode causar demora ao carregar para o cliente. **Utilize imagens com poucos "KBs"** (KBytes). Veja imagens de exemplo abaixo: *(quadrada e retangular)*
 
 <img src="./.attachments/image-61223a88-8bfe-4679-949f-3d946dd43e9e.png" width="250">  ...  <img src="./.attachments/image-7bdae762-8bb4-49a1-8cea-0a72ffb851a8.png" width="270">
+
+12- **Aceitar solicitação em viagem KM:** Distância (em KM) do fim da solicitação atual em que o prestador poderá receber novas solicitações. Exemplo, com o valor "1" nesse campo, quando faltar 1 km (ou menos) de distancia para finalizar a corrida em andamento, o prestador estará apto a atender outras solicitações. Acima do KM informado, o sistema não enviará outras solicitações. Recomendamos deixar o valor desse campo sempre baixo;
+
+13- **Qtde dias avaliação obrigatória:** Quantidade de dias em que o aplicativo obriga o cliente a avaliar uma solicitação. (Ex: Se o campo estiver com 5, durante os 5 dias seguintes da solicitação o aplicativo irá solicitar a avaliação da última solicitação assim que o aplicativo for aberto, não sendo possível efetuar nova solicitação caso o cliente não avalie. No sexto dia a avaliação deixa de ser obrigatória). Esse campo deve estar preenchido pelo menos com "1" (dia), não deixe o valor "0" (zero). 
+**Caso não queria obrigar a avaliação, desmarque a opção "Avaliação Obrigatória"** nos "Checks diversos" conforme explicado mais abaixo;
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ## **Configurações Agendamento**
