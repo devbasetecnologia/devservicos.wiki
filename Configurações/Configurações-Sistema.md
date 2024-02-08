@@ -71,35 +71,13 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 
 <img src="./.attachments/image-61223a88-8bfe-4679-949f-3d946dd43e9e.png" width="250">  ...  <img src="./.attachments/image-7bdae762-8bb4-49a1-8cea-0a72ffb851a8.png" width="270">
 
-12- **Aceitar solicitação em viagem KM:** Distância (em KM) do fim da solicitação atual em que o prestador poderá receber novas solicitações. Exemplo, com o valor "1" nesse campo, quando faltar 1 km (ou menos) de distancia para finalizar a corrida em andamento, o prestador estará apto a atender outras solicitações. Acima do KM informado, o sistema não enviará outras solicitações. Recomendamos deixar o valor desse campo sempre baixo;
 
-13- **Qtde dias avaliação obrigatória:** Quantidade de dias em que o aplicativo obriga o cliente a avaliar uma solicitação. (Ex: Se o campo estiver com 5, durante os 5 dias seguintes da solicitação o aplicativo irá solicitar a avaliação da última solicitação assim que o aplicativo for aberto, não sendo possível efetuar nova solicitação caso o cliente não avalie. No sexto dia a avaliação deixa de ser obrigatória). Esse campo deve estar preenchido pelo menos com "1" (dia), não deixe o valor "0" (zero). 
+![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/41e82a56-abd6-49c1-9828-a662f1c93dfa)
+
+
+
+ **Qtde dias avaliação obrigatória:** Quantidade de dias em que o aplicativo obriga o cliente a avaliar uma solicitação. (Ex: Se o campo estiver com 5, durante os 5 dias seguintes da solicitação o aplicativo irá solicitar a avaliação da última solicitação assim que o aplicativo for aberto, não sendo possível efetuar nova solicitação caso o cliente não avalie. No sexto dia a avaliação deixa de ser obrigatória). Esse campo deve estar preenchido pelo menos com "1" (dia), não deixe o valor "0" (zero). 
 **Caso não queria obrigar a avaliação, desmarque a opção "Avaliação Obrigatória"** nos "Checks diversos" conforme explicado mais abaixo;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## **Configurações Agendamento**
-
-<img src="./.attachments/image-1b4735dd-c181-4cfb-9104-9ef371352841.png">
-
-Configuração Assumir Agendamento:
- - **1** - Não Permite o Prestador assumir um agendamento: neste caso o agendamento é feito pelo painel admin, que pode ou não escolher um prestador responsável para atender a solicitação em questão. Caso o responsável por criar o pedido não escolha um prestador responsável, o sistema escolherá automaticamente o prestador apto para atender a solicitação e o enviará a solicitação como uma corrida normal;
- - **2** - Permite a um prestador assumir agendamento: neste caso o agendamento é feito pelo painel admin, que pode ou não escolher um prestador responsável para atender a solicitação em questão. Caso o responsável por criar o pedido não escolha um prestador responsável, a solicitação será listada para todos os prestadores em condições de atender a solicitação, e um deles poderá assumir a responsabilidade por essa solicitação agendada;
- - **3** - Prestador pode iniciar diretamente a corrida agendada sem precisa antes assumir o agendamento: neste caso o agendamento é feito pelo painel admin, que pode ou não escolher um prestador responsável para atender a solicitação em questão. Caso o responsável por criar o pedido não escolha um prestador responsável, a solicitação será listada para todos os prestadores em condições de atender a solicitação, e um deles poderá iniciar a solicitação a partir da tela de agendamento, mesmo sem tê-la assumido;
-
-- **Minutos de tolerância para iniciar corrida após o horário agendado**
-Tempo (em minutos) após o horário agendado, que o prestador poderá iniciar a corrida diretamente pela tela de agendamento. Este tempo configurado impacta nas 3 opções anteriores. Nas opções 1 e 2 caso o prestador seja o responsável pela solicitação tendo sido escolhido pelo criador da solicitação ou tendo assumido posteriormente, e na opção 3 independentemente de ser o responsável;
 
 
 ## **Carros apresentados no Mapa do cliente**
@@ -119,6 +97,46 @@ Se o número de prestadores online nessa região e raio informado for menor do q
 - Raio de prestadores Próximos: O número informado nesse campo, representa o raio de distancia em KMs, baseado na origem da solicitação, que as imagens dos veículos serão apresentados no mapa do aplicativo do cliente.
 (Novamente recomendamos não definir um valor muito alto nesse campo, para não gerar lentidão nos aparelhos dos clientes ao consultar).
 **Sugerimos não ultrapassar de 100 kms.**
+
+- **Minutos de tolerância para iniciar corrida após o horário agendado**
+Tempo (em minutos) após o horário agendado, que o prestador poderá iniciar a corrida diretamente pela tela de agendamento. Este tempo configurado impacta nas 3 opções anteriores. Nas opções 1 e 2 caso o prestador seja o responsável pela solicitação tendo sido escolhido pelo criador da solicitação ou tendo assumido posteriormente, e na opção 3 independentemente de ser o responsável;
+
+
+## **Parâmetros para aplicar a Taxa de Cancelamento**
+
+![image](https://user-images.githubusercontent.com/73498763/117462679-474fe080-af25-11eb-8442-946a9c43e641.png)  
+
+- **Cancelamento Distância que o Prestador Deve Andar Até Passageiro:** Informe nesse campo a distância em KMs, que o prestador deve se locomover em relação ao passageiro, para que a Taxa de cancelamento, por parte do passageiro, seja aplicada. O prestador precisa se locomover (percorrer) no mínimo a distância informada nesse campo, EM DIREÇÃO AO PASSAGEIRO, para que a taxa de cancelamento seja aplicada no passageiro, caso o passageiro cancele a solicitação.  
+Caso o passageiro cancele, e o prestador não percorreu a distância informada (em sua direção), a taxa não será aplicada.  
+Essa configuração visa minimizar os casos de taxa que são aplicadas, quando o motorista "não foi até o passageiro", ou mesmo esteja demorando para ir até ele.  
+- Lembrando que o prestador precisar percorrer essa distância, em sentido ao ponto de origem (baseado no momento em que ele aceito), se ele não andar, ou andar "em sentido oposto" por exemplo, a taxa não será aplicada também.  
+**Atenção:** Além disso, também deve ser considerado o TEMPO para aplicar a taxa no cliente, que é configurado dentro de cada serviço por região. Ou seja, o sistema considera o a DISTANCIA desse campo e o TEMPO do serviço por região, para aplicar (ou não) a taxa de cancelamento.
+
+
+![image](https://user-images.githubusercontent.com/73498763/117462978-8ed66c80-af25-11eb-9a87-11d5b8381fec.png)  
+
+- **Distância Máxima Prestador Até Passageiro Exibe Cliente Não Encontrado:** Informe nesse campo a distância máxima em KMs, que o prestador precisa estar em relação a origem da solicitação (local de embarque do passageiro), para que seja exibido a opção "cliente não encontrado" ao prestador, quando ele cancelar a solicitação, evitando assim que ele (prestador) receba a taxa por cancelamento.
+
+
+
+
+
+
+
+
+## **Configurações Agendamento**
+
+<img src="./.attachments/image-1b4735dd-c181-4cfb-9104-9ef371352841.png">
+
+Configuração Assumir Agendamento:
+ - **1** - Não Permite o Prestador assumir um agendamento: neste caso o agendamento é feito pelo painel admin, que pode ou não escolher um prestador responsável para atender a solicitação em questão. Caso o responsável por criar o pedido não escolha um prestador responsável, o sistema escolherá automaticamente o prestador apto para atender a solicitação e o enviará a solicitação como uma corrida normal;
+ - **2** - Permite a um prestador assumir agendamento: neste caso o agendamento é feito pelo painel admin, que pode ou não escolher um prestador responsável para atender a solicitação em questão. Caso o responsável por criar o pedido não escolha um prestador responsável, a solicitação será listada para todos os prestadores em condições de atender a solicitação, e um deles poderá assumir a responsabilidade por essa solicitação agendada;
+ - **3** - Prestador pode iniciar diretamente a corrida agendada sem precisa antes assumir o agendamento: neste caso o agendamento é feito pelo painel admin, que pode ou não escolher um prestador responsável para atender a solicitação em questão. Caso o responsável por criar o pedido não escolha um prestador responsável, a solicitação será listada para todos os prestadores em condições de atender a solicitação, e um deles poderá iniciar a solicitação a partir da tela de agendamento, mesmo sem tê-la assumido;
+
+
+
+
+
 
 
 
