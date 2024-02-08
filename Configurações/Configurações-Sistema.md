@@ -26,7 +26,7 @@ Obs: Para um envio de e-mails massivo indicamos a contratação da plataforma tr
 ## **Campos diversos**
 <img src="./.attachments/image-70bdf223-1846-4466-9e32-5b8df09b9713.png">
 
-![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/14382222-df60-4255-9aa5-7707505b2e58)
+![image](https://github.com/devbasetecnologia/devservicos/assets/73498763/48c35f09-e3e2-4eba-b244-6c10329025d9)
 
 
 1- **Contato:** Email para contato com a plataforma, exibido em templates de e-mail;
